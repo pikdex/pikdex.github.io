@@ -1,5 +1,7 @@
+/* одна верхняя строка с поиском, разделы полосами, все покемоны на одной странице, новые вопросы. Классы q-. Грузится последним */
 "use strict";
 
+/* --- новые вопросы: из правил самой игры (Rule.csv, OpenSystem.csv) --- */
 A5.forEach(x => { x[5] = x[5].replace(/^Покеболы$/, "Парадоксы"); });
 A5.push(
   ["grow", "Что такое Z-кристаллы и зачем они?", "Восемь кристаллов, которые открывают звёзды выше 19.", ["Сначала четыре лунных: натуры, очищения, пламени и грома. Они открывают 20, 21, 22 и 23★. Дальше Абсолютная Луна на 24★, и покемон получает Z-приём.", "Потом четыре солнечных: жизни, разума, силы и неба. Это 25, 26, 27 и 28★. За ними Абсолютное Солнце на 29★.", "Ставят их строго по порядку. До первого нужно семь покемонов на 19★."], "stars", "Цена каждой звезды", "з кристалл z зет приём луна солнце ультра"],
@@ -60,13 +62,15 @@ PAIRS.push(["zekrom", "reshiram"], ["solgaleo", "lunala"], ["zacian", "zamazenta
   const PH = !!window.PHONE, APP = document.getElementById("app"), T = (e, q) => e.target.closest && e.target.closest(q);
   HEADS.mons = HEADS.mons || ["Покемоны", "Все на одной странице", "arena_7.jpg", "lunala", "50% 50%"];
 
+  /* Эш по пояс, Пикачу целиком в кадре */
   if (G9S.ash) G9S.ash.f = [-68, 290, 548.2];
 
+  /* --- верхняя строка: логотип, разделы, поиск. Подразделы раскрываются под своим разделом --- */
   const TOP = [["start", "Новичку", [["start/first", "Первая команда"], ["start/open", "Что когда открывается"], ["fight", "Как идёт бой и какой тип сильнее"]]],
     ["mons", "Покемоны", [["mons", "Все покемоны"], ["compare", "Сравнить двоих"]]],
     ["go/gear", "Прокачка", [["gear", "Снаряжение"], ["stars", "Звёзды"], ["nature", "Развитие"], ["go/favor", "Всей команде"], ["go/rotom", "Ротом"], ["expo", "Коллекция"]]],
     ["go/loot", "Где взять", [["events", "Магазины"], ["catch", "Ловля"], ["swap", "Красные нити"], ["donate", "Донат"]]],
-    ["go/modes", "Режимы", [["tower", "Башня Небожителя"], ["nightmare", "Кошмар"], ["bosses", "Боссы"], ["pvp", "PvP"], ["igroki", "Игроки"], ...(1 ? [["gildii", "Гильдии"]] : []), ["coronet", "Гора Корони"], ["cave", "Пещера"], ["museum", "Матрёшки"], ["fish", "Рыбалка"], ["fishdex", "Рыбодекс"]]],
+    ["go/modes", "Режимы", [["tower", "Башня Небожителя"], ["nightmare", "Кошмар"], ["bosses", "Боссы"], ["pvp", "PvP"], ["coronet", "Гора Корони"], ["cave", "Пещера"], ["museum", "Матрёшки"], ["fish", "Рыбалка"], ["fishdex", "Рыбодекс"]]],
     ["go/events", "Ивенты", []], ["ans", "Вопросы", []], ["codes", "Коды", []]];
   const TC = [["#0b5aa8", "fly"], ["#4d3ccf", "mewp"], ["#a3472a", "snor"], ["#1672b8", "fest"], ["#5a1450", "etern"], ["#2f2a9e", "gengar"], ["#17694a", "picnic"], ["#b3202e", "fest"]];
   const own = () => { const [a, b] = route(), k = a === "go" ? "go/" + (b || "") : a; if (k === "go/events") return "go/events"; if (k === "mon") return "mons"; if (/^(ans|mega)$/.test(k)) return "ans"; if (/^(teams|squad)$/.test(k)) return "start"; const t = TOP.find(x => x[0] === k || x[2].some(y => y[0] === k)); return t ? t[0] : {mons: "mons", gear: "go/gear", loot: "go/loot", modes: "go/modes"}[secOf(k)] || ""; };
@@ -80,10 +84,12 @@ PAIRS.push(["zekrom", "reshiram"], ["solgaleo", "lunala"], ["zacian", "zamazenta
   new MutationObserver(top).observe(APP, {childList: true, subtree: true}); addEventListener("hashchange", top); top();
   document.addEventListener("click", e => { if (T(e, "[data-qs]")) n7Srch(); });
 
+  /* --- все покемоны: ступени полосами, фильтры, сравнение прямо здесь --- */
+  /* где лицо на картинке ступени (доли ширины и высоты) и где в ней живая сцена: покемон, левый край, верх, ширина, высота */
   const QF = {q_ch: [.48, .225, "whitekyurem", -72, -63, 989, 1370], q_ssp: [.44, .445, "lunala", -85, 41, 971, 1346], q_ss: [.45, .25, "rayquaza", -182, -166, 1151, 1595], q_ssr: [.45, .19, "mewtwo", -176, -170, 1092, 1514], q_sp: [.48, .125, "garchomp", -502, -735, 1872, 2594], q_s: [.5, .29, "charizard", -267, -361, 1384, 1918], q_a: [.51, .277, "pikachu", -502, -735, 1890, 2618], q_tower: [0.5, 0.3, "dialga", -138, -151, 1125, 1559], q_cor: [0.5, 0.3, "giratina", -132, -107, 1055, 1461], q_swap: [0.5, 0.3, "deoxys", -138, -82, 1125, 1559], q_md: [0.36, 0.27, "palkia", -119, -170, 1090, 1510], q_gr: [0.47, 0.32, "solgaleo", -151, -82, 1116, 1547], q_bat: [0.43, 0.3, "greninja", -220, -195, 1248, 1729], q_mray: [.42, .3, "rayquaza", -45, 0, 939, 1300, 1]}; window.QLIVE = QF;
   const LV = [["ch", "Хаос", "высшая ступень", "#2b4e78", "q_ch"], ["ssp", "SS+", "сразу под Хаосом", "#2d2f8f", "q_ssp"], ["ss", "SS красный", "останутся надолго", "#23467f", "q_ss"], ["ssr", "SS розовый", "до красных SS", "#1c6b58", "q_ssr"], ["sp", "S+", "сильные стихии", "#6b4527", "q_sp"], ["s", "S", "основа для старта", "#8a5a3c", "q_s"], ["a", "Обычные", "первые помощники", "#3f7a3a", "q_a"]];
   const RO = [["", "Все роли"], ["физ. атакер", "Физ. атака"], ["спец. атакер", "Спец. атака"], ["танк", "Танк"], ["поддержка", "Поддержка"]], Q = {r: "", c: false, p: []};
-  const card = m => { return `<a class="q-c" href="#/mon/${m.id}" style="${pal(m)}"><img src="img/t/${m.id}.webp" alt="" loading="lazy" decoding="async">${chip(m)}<b>${esc(m.ru)}</b><small>${esc((m.role || "").replace(/^./, c => c.toUpperCase()))}</small></a>`; };
+  const card = m => { return `<a class="q-c" href="#/mon/${m.id}" style="${pal(m)}"><img src="img/${window.PHONE && window.LITE ? "ts" : "t"}/${m.id}.webp" alt="" loading="lazy" decoding="async">${chip(m)}<b>${esc(m.ru)}</b><small>${esc((m.role || "").replace(/^./, c => c.toUpperCase()))}</small></a>`; };
   const fits = m => noBoss(m) && match(m, S.q, S.f) && (!Q.r || m.role === Q.r);
   const cards = () => { const L = D.mons.filter(fits), G = {}; L.forEach(m => { const t = tier(m) === "b" ? "a" : tier(m); (G[t] = G[t] || []).push(m); }); return LV.filter(x => G[x[0]]).map(([t, n, d]) => `<section id="t-${t}"><h2>${n}<small>${d}</small></h2><div class="q-gr">${G[t].sort(bySort).map(card).join("")}</div></section>`).join("") || `<p class="none">Никого не нашлось. Попробуй другое имя, тип или фракцию.</p>`; };
   const roles = () => RO.map(([k, t]) => `<button data-qr="${k}" class="${Q.r === k ? "on" : ""}" aria-pressed="${Q.r === k}">${t}</button>`).join("");
@@ -93,6 +99,7 @@ PAIRS.push(["zekrom", "reshiram"], ["solgaleo", "lunala"], ["zacian", "zamazenta
   if (!PH) { S.q = ""; MODR.mons = () => { wrap("mons", `<section class="p8 p8-k q-th" data-k8="mons"><header class="p8-kh"><h1>Покемоны</h1><p>${n7Num()}. Слева самые сильные. Нажми на ступень.</p></header><nav class="p8-l" aria-label="Ступени силы">${LV.map((x, i) => `<button class="p8-s" data-ql="${x[0]}" style="--c:${x[3]};--i:${i};--fx:${QF[x[4]][0]};--fy:${QF[x[4]][1]}"><u style="background-image:url(img/s/${x[4]}_${innerWidth < 1024 ? "p" : "d"}.webp)"></u><span><b>${x[1]}</b><small>${x[2]}</small></span></button>`).join("")}</nav></section>
     <div class="q-bar"><label class="q-q"><input id="qq" type="search" placeholder="Имя или тип" aria-label="Найти покемона" value="${esc(S.q)}" autocomplete="off"></label><div class="q-ro" role="group" aria-label="Роль">${roles()}</div><div class="q-fa" role="group" aria-label="Фракция">${facq()}</div>${cmpB()}</div><div id="n" class="q-n">${cards()}</div>${vs()}`); marks(); }; }
   const reN = () => { const n = document.getElementById("n"); if (!n || !n.classList.contains("q-n")) return; n.innerHTML = cards(); delete n.dataset.a5; const r = APP.querySelector(".q-ro"), f = APP.querySelector(".q-fa"); r.innerHTML = roles(); f.innerHTML = facq(); marks(); };
+  /* сравнение: выбрал двоих, и открывается страница, где они рядом */
   const marks = () => { document.documentElement.classList.toggle("q-cmp", Q.c); APP.querySelectorAll("[data-qc]").forEach(b => { b.outerHTML = cmpB(); }); APP.querySelectorAll('#n a[href^="#/mon/"],#g a[href^="#/mon/"]').forEach(a => a.classList.toggle("q-pk", Q.c && Q.p.includes(a.getAttribute("href").slice(6)))); let b = document.querySelector(".q-vb"); if (!Q.c) return b && b.remove(); if (!b) { document.body.insertAdjacentHTML("beforeend", '<div class="q-vb" role="status"></div>'); b = document.querySelector(".q-vb"); } const m = D.by[Q.p[0]]; b.innerHTML = m ? `<img src="${face(m)}" alt="" style="background:${col(m)}"><span>${esc(m.ru)} и кто ещё? Нажми на второго</span><button data-qc>Отменить</button>` : `<span>Нажми на первого покемона</span><button data-qc>Отменить</button>`; };
   document.addEventListener("click", e => { const c = T(e, "[data-qc]"), l = T(e, "[data-ql]"), r = T(e, "[data-qr]"), f = T(e, "[data-qf]"), a = Q.c && T(e, '#n a[href^="#/mon/"],#g a[href^="#/mon/"]');
     if (c) { Q.c = !Q.c; Q.p = []; marks(); if (Q.c && !PH) { const n = document.getElementById("n"); if (n) n.scrollIntoView({behavior: calm() ? "auto" : "smooth"}); } }
@@ -102,40 +109,51 @@ PAIRS.push(["zekrom", "reshiram"], ["solgaleo", "lunala"], ["zacian", "zamazenta
     else if (a) { e.preventDefault(); e.stopImmediatePropagation(); const i = a.getAttribute("href").slice(6); Q.p = Q.p.includes(i) ? [] : [...Q.p, i]; if (Q.p.length === 2) { const [x, y] = Q.p; Q.c = false; Q.p = []; marks(); location.hash = `#/compare/${x}/${y}`; } else marks(); } }, true);
   document.addEventListener("input", e => { if (e.target.id === "qq") { S.q = e.target.value; reN(); } });
   addEventListener("hashchange", () => { if (Q.c && !/^#\/mons/.test(location.hash)) { Q.c = false; Q.p = []; marks(); } });
+  /* телефон: те же роли, сравнение и частые споры на странице списка */
   const phM = () => { if (!PH || route()[0] !== "mons") return; const f = APP.querySelector(".find"), g = document.getElementById("g"); if (!f || !g || APP.querySelector(".q-ph")) return; f.insertAdjacentHTML("beforebegin", `<div class="q-ph">${cmpB()}<div class="q-ro">${roles()}</div></div>`); g.insertAdjacentHTML("afterend", `<div class="pad">${vs()}</div>`); };
+  /* страница покемона: из узкой колонки один ход ко всем покемонам */
+  /* список слева на странице покемона: открытый покемон всегда посередине, «Мои покемоны» закреплены сверху */
   let rt = "", rk = 0; const railTo = () => { const n = APP.querySelector(".rail .names"); if (!n || route()[0] !== "mon") { rt = ""; return; } const L = [...n.querySelectorAll("a.on")].filter(a => !a.closest(".a5-mn")), a = L[0], k = a ? a.dataset.id : ""; if (!k || k === rt) return; const first = !rt; rt = k; clearTimeout(rk);
     const go = sm => { if (!a.isConnected) { rt = ""; return railTo(); } const p = n.querySelector(".a5-mn"), h = p ? p.offsetHeight : 0, r = a.getBoundingClientRect(), q = n.getBoundingClientRect(); n.scrollTo({top: n.scrollTop + r.top - q.top - h - (n.clientHeight - h - r.height) / 2, behavior: sm ? "smooth" : "auto"}); }; if (first) go(0); rk = setTimeout(() => go(!first), first ? 350 : 60); };
   const rail = () => { const r = APP.querySelector(".rail .f"); if (r && !r.querySelector(".q-all")) r.insertAdjacentHTML("afterbegin", '<a class="q-all" href="#/mons">Все покемоны и сравнение</a>'); };
 
+  /* --- старые адреса: облики живут у самого покемона, историй больше нет, кристаллы в звёздах и вопросах --- */
   const to = h => () => p7Rep("#/" + h); MODR.skins = to("mons"); MODR.stories = MODR.story = to("ans");
   { const g = gear; gear = (k, i, j) => k === "crystals" ? p7Rep("#/stars") : (g(k, i, j), i === undefined && !PH && (() => { const l = APP.querySelector(".glist"); if (l) l.scrollTop = 0; })()); }
   { const g = MODR.go; MODR.go = () => { const [, k, id] = route(); if (k === "mons") return p7Rep("#/mons"); g(); if (k !== "events") return; const n = APP.querySelector(".n9"), el = n && n.querySelector(".n9-el"), m = document.getElementById("e9m"); if (!el || !m) return; if (!id) n.insertAdjacentHTML("afterbegin", HUB8("events", "Ивенты", "Нажми на событие и узнай, что в нём брать.")); el.insertAdjacentHTML("beforebegin", `<h2 class="q-eh">${id ? "Другие события" : "Все события"}</h2>`); if (id) m.after(APP.querySelector(".q-eh"), el); else m.hidden = true; };
     document.addEventListener("click", e => { const b = T(e, ".n9-el [data-e9]"); if (!b) return; e.preventDefault(); e.stopImmediatePropagation(); const h = "#/go/events/" + E9[+b.dataset.e9].id; if (location.hash === h) dispatchEvent(new HashChangeEvent("hashchange")); else location.hash = h; }, true); }
   { const p = PAGES; PAGES = () => p().filter(x => !/^(skins|stories|gear\/crystals)$/.test(x[0])).concat([["mons", "Все покемоны", "кого выбрать, список, ступени, облики"]]); }
 
+  /* --- вопросы: темы полосами --- */
   const QT = [["start", "Новичку", "с чего начать", "#3f7a3a", "q_a"], ["grow", "Прокачка", "звёзды, уровни, мега", "#3d3f63", "q_gr"], ["gear", "Снаряжение", "плиты, ТМ, теры", "#5a6b7a", "@lucario"], ["bat", "Бой", "урон, контроль, ходы", "#235c46", "q_bat"], ["mode", "Режимы", "что где делать", "#7a4a72", "q_md"], ["day", "Каждый день", "что не пропустить", "#4d6b2f", "@day"], ["cat", "Ловля и алмазы", "на что тратить", "#27406e", "@don"]];
   window.QTX = QT; window.QANS = () => `<section class="p8 p8-k q-an" data-k8="ans"><header class="p8-kh"><h1>Вопросы и ответы</h1><p>${A5.length} ответов. Выбери тему или напиши своими словами.</p></header>${window.LNK ? LNK() : ""}<nav class="p8-l" aria-label="Темы">${QT.map((x, i) => `<button class="p8-s" data-qa="${x[0]}" style="--c:${x[3]};--i:${i};--x:50%${QF[x[4]] ? `;--fx:${QF[x[4]][0]};--fy:${QF[x[4]][1]}` : ""}">${x[4][0] === "@" ? `<u${PH || innerWidth < 1024 ? ' class="p8c"' : ""} style="background-image:none">${C3H(x[4].slice(1))}</u>` : `<u style="background-image:url(img/s/${({"@lucario": "q_gear", "@day": "q_day", "@don": "q_don"})[x[4]] || x[4]}_${PH || innerWidth < 1024 ? "p" : "d"}.webp)"></u>`}<span><b>${x[1]}</b><small>${x[2]}</small></span></button>`).join("")}</nav></section>`;
   document.addEventListener("click", e => { const b = T(e, "[data-qa]"); if (!b) return; const c = APP.querySelector(`.a5-g [data-a5="${b.dataset.qa}"]`); if (c) { c.click(); const r = APP.querySelector(".a5-f"); if (r) r.scrollIntoView({behavior: calm() ? "auto" : "smooth", block: "start"}); } });
 
+  /* --- покеболы в «Ловле»: бол падает, качается три раза и вспыхивает: пойман --- */
   const balls = () => `<div class="q-bl" aria-hidden="true">${[0, 1, 2].map(i => `<span style="--k:${i}"><i></i><img class="b" src="img/go/bl${i}.webp" alt=""></span>`).join("")}</div>`;
   const ballIn = () => { const s = APP.querySelector('.p8-s[href="#/catch"] u'); if (s && !s.querySelector(".q-bl,.c3")) s.innerHTML = balls(); };
+  /* надпись на полосе всегда помещается целиком: не влезла, стала мельче */
   const fitS = () => APP.querySelectorAll(".p8-s > span").forEach(p => { const b = p.querySelector("b"); if (!b || b.dataset.w === String(p.clientWidth) || !p.clientWidth) return; b.style.fontSize = ""; b.dataset.w = p.clientWidth; let f = parseFloat(getComputedStyle(b).fontSize); while (b.scrollWidth > b.clientWidth && f > 11) { f -= .5; b.style.fontSize = f + "px"; } });
   addEventListener("resize", () => { clearTimeout(fitS.t); fitS.t = setTimeout(fitS, 120); }); if (document.fonts) document.fonts.ready.then(() => { APP.querySelectorAll(".p8-s b").forEach(b => { delete b.dataset.w; }); fitS(); });
+  /* тера: радужный круг в шапке страницы */
   const teraIn = () => { if (route()[0] !== "gear" || route()[1] !== "tera") return; const h = APP.querySelector(".ph.ghd .ghp"); if (!h || h.querySelector(".q-te")) return; h.innerHTML = `<div class="q-te">${g9Box("g331").replace("<div ", '<div data-w9="1" ')}</div>`; const x = h.querySelector("[data-sc]"); g9Place(x); setTimeout(() => { if (x.isConnected) g9Play(x); }, 300); };
+  /* звёзды: кристаллы видно сразу, с номером звезды, которую они открывают */
   const crys = () => { if (route()[0] !== "stars") return; [["moon", 2, 20], ["sun", 3, 25]].forEach(([r, k, s]) => { const b = APP.querySelector(".sts .sg" + k); if (!b || b.querySelector(".q-zc")) return; const L = D.crystals.filter(x => x.ring === r), h = b.querySelector("header") || b.querySelector("h3"); if (!L.length || !h) return; h.insertAdjacentHTML("afterend", `<div class="q-zc ${r}">${L.map((x, i) => `<figure style="--i:${i}"><img src="static/${x.icon_on || x.icon}" alt=""><figcaption><b>${s + i}★</b>${esc(x.name.replace("Кристалл ", ""))}</figcaption></figure>`).join("")}<a class="pill" href="#/${a5An("Что такое Z-кристаллы")}">Что такое Z-кристаллы</a></div>`); }); };
 
   let t = 0; const run = () => { t = 0; [phM, rail, railTo, ballIn, fitS, teraIn, crys].forEach(f => { try { f(); } catch (e) { console.warn(e); } }); };
   new MutationObserver(() => { if (!t) { t = 1; queueMicrotask(run); } }).observe(APP, {childList: true, subtree: true}); run();
 }
 
+/* длинное слово не рвётся по буквам: сначала чуть мельче, потом перенос по слогам с дефисом */
 (function () {
   const V = "аеёиоуыэюяАЕЁИОУЫЭЮЯ", soft = w => { let o = "", n = w.length; for (let i = 0; i < n; i++) { o += w[i]; if (i > 1 && i < n - 3 && V.includes(w[i]) && !"ьъйЬЪЙ".includes(w[i + 1]) && [...w.slice(i + 1)].some(c => V.includes(c))) { if (!V.includes(w[i + 1]) && !V.includes(w[i + 2] || "а")) { o += w[++i]; if ("ьъй".includes(w[i + 1])) o += w[++i]; } o += "\u00ad"; } } return o; };
   const torn = n => { const re = /[^\s\u00a0\u2011-]{5,}/g, g = document.createRange(); let m; while ((m = re.exec(n.data))) { if (m[0].includes("\u00ad") || m[0].includes("/")) continue; g.setStart(n, m.index); g.setEnd(n, m.index + m[0].length); const q = [...g.getClientRects()].filter(r => r.width > 1); if (q.length > 1 && Math.abs(q[0].top - q[q.length - 1].top) > 4) return m[0]; } return ""; };
-  let t = 0; function run() { t = 0; const root = document.getElementById("app"); if (!root) return; const w = document.createTreeWalker(root, 4), bad = []; let n, c = 0; while ((n = w.nextNode()) && c++ < 6000) { if (n.data.length < 5 || !/[^\s\u00a0\u2011-]{5}/.test(n.data) || n.parentElement.closest("p,script,style,svg,canvas")) continue; const r = n.parentElement.getBoundingClientRect(); if (r.width && r.height > 22 && r.width < 420 && torn(n)) bad.push(n); }
-    for (const n of bad) { const e = n.parentElement, st = getComputedStyle(e), z = parseFloat(st.fontSize); if (st.hyphens === "auto") continue; const name = e.textContent.trim().length < 26; let k = z, word; while (name && (word = torn(n)) && k > z * .82 && k > 13) e.style.fontSize = (k -= .5) + "px"; if (name && torn(n)) e.style.fontSize = ""; for (let i = 0; i < 6 && (word = torn(n)); i++) n.data = n.data.replace(word, soft(word)); } }
-  const ask = () => { if (!t) t = setTimeout(() => requestAnimationFrame(run), 160); }; new MutationObserver(ask).observe(document.documentElement, {childList: true, subtree: true}); addEventListener("resize", ask); if (document.fonts) document.fonts.ready.then(ask); ask();
+  let t = 0; function run() { t = 0; const root = document.getElementById("app"); if (!root) return; const w = document.createTreeWalker(root, 4), bad = []; let n, c = 0; while ((n = w.nextNode()) && c++ < 6000) { if (n.data.length < 5 || !/[^\s\u00a0\u2011-]{5}/.test(n.data) || n.parentElement.closest("p,script,style,svg,canvas")) continue; if (window.PHONE && window.LITE && n.parentElement.checkVisibility && !n.parentElement.checkVisibility({contentVisibilityAuto: true})) continue; const r = n.parentElement.getBoundingClientRect(); if (r.width && r.height > 22 && r.width < 420 && torn(n)) bad.push(n); }
+    for (const n of bad) { const e = n.parentElement, st = getComputedStyle(e), z = parseFloat(st.fontSize); if (st.hyphens === "auto") continue; const name = e.textContent.trim().length < 26; let k = z, word, lg = window.PHONE && window.LITE, go = name; if (lg && name) { e.style.fontSize = Math.max(13, z * .82) + "px"; go = !torn(n); e.style.fontSize = ""; } while (go && (word = torn(n)) && k > z * .82 && k > 13) e.style.fontSize = (k -= lg ? Math.max(1, z * .045) : .5) + "px"; if (name && torn(n)) e.style.fontSize = ""; for (let i = 0; i < 6 && (word = torn(n)); i++) n.data = n.data.replace(word, soft(word)); } }
+  const ask = () => { if (!t) t = setTimeout(() => requestAnimationFrame(run), 160); }; new MutationObserver(ask).observe(document.documentElement, {childList: true, subtree: true}); addEventListener("resize", ask); document.addEventListener("contentvisibilityautostatechange", ask, true); if (document.fonts) document.fonts.ready.then(ask); ask();
 })();
 
+/* большой монитор: вместо растянутой картинки та же, но вдвое подробнее; телефон её не качает */
 (function () {
   if (innerWidth * (devicePixelRatio || 1) < 1900) return; let L = null;
   const key = u => { const m = u.match(/img\/((?:go|bg)\/[\w-]+|arena_\d+)\.(?:webp|jpg)(?:\?|$)/); return m ? m[1].replace("/", "_") : ""; };
@@ -143,3 +161,6 @@ PAIRS.push(["zekrom", "reshiram"], ["solgaleo", "lunala"], ["zacian", "zamazenta
   let t = 0; const run = () => { t = 0; document.querySelectorAll('img[src*="img/go/"],img[src*="img/bg/"],img[src*="img/arena_"]').forEach(one); }, ask = () => { if (L && !t) t = setTimeout(run, 120); };
   fetch("data/x2.json").then(r => r.json()).then(j => { L = new Set(j); new MutationObserver(ask).observe(document.documentElement, {childList: true, subtree: true, attributes: true, attributeFilter: ["src"]}); ask(); }).catch(() => 0);
 })();
+
+/* 01.01: чужие кланы и игроки убраны, старые ссылки ведут на главную */
+MODR.igrok = MODR.igroki = MODR.gildii = () => p7Rep("#/");

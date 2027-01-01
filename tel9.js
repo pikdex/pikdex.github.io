@@ -2,7 +2,7 @@
 if (window.PHONE) {
   const RM9 = matchMedia("(prefers-reduced-motion:reduce)"), Q = (e, s) => e.querySelector(s), QA = (e, s) => [...e.querySelectorAll(s)], T0 = e => e ? e.textContent.trim() : "", H0 = e => e ? e.innerHTML.trim() : "", APP = document.getElementById("app");
   if (!window.HGT) window.HGT = id => `img/hg/t/${id}.webp`;
-  const HI = u => { const m = /img\/t\/(\w+)\.webp/.exec(u || ""); return m ? `${HGT(m[1])}" onerror="this.onerror=null;this.src='${u}'` : u; };
+  const HI = u => { if (window.LITE) return u; const m = /img\/t\/(\w+)\.webp/.exec(u || ""); return m ? `${HGT(m[1])}" onerror="this.onerror=null;this.src='${u}'` : u; };
   const mute = t => QA(t, ".g8,.g8pl").forEach(x => { if (x.firstChild) x.replaceChildren(); });
   const own = e => e.addEventListener("touchstart", x => x.stopPropagation(), {passive: true});
 

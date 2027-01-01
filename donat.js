@@ -77,7 +77,7 @@
     if (best && best[0] > .25) star(best[1][0], best[1][1], R * .3 * best[0], best[0]);
     for (let i = 0; i < 6; i++) { const t = (T / 2300 + i * .37) % 1, s = Math.floor(T / 2300 + i * .37) * 2.4 + i * 1.9, r = R * (1.02 + .16 * Math.sin(s * 3)); star(cx + Math.cos(s) * r, cy + Math.sin(s) * r * .85, R * .13 * Math.sin(t * Math.PI), Math.sin(t * Math.PI)); } };
   const live = new Set(); let raf = 0, last = 0; const tick = T => { raf = 0; live.forEach(c => { if (!c.isConnected) live.delete(c); }); if (!live.size) return; if (T - last > 30) { last = T; live.forEach(c => paint(c, T)); } raf = requestAnimationFrame(tick); };
-  const io = new IntersectionObserver(L => L.forEach(x => { if (!x.isIntersecting) return live.delete(x.target); paint(x.target, 1500); if (calm()) return; live.add(x.target); if (!raf) raf = requestAnimationFrame(tick); }));
+  const io = new IntersectionObserver(L => L.forEach(x => { if (!x.isIntersecting) return live.delete(x.target); paint(x.target, 1500); if (calm() || window.PHONE && window.LITE) return; live.add(x.target); if (!raf) raf = requestAnimationFrame(tick); }));
   const find = () => document.querySelectorAll("#app .dt-gem:not([data-g])").forEach(c => { c.dataset.g = 1; io.observe(c); }); new MutationObserver(find).observe(document.getElementById("app"), {childList: true, subtree: true});
   if (route()[0] === "donate" && document.querySelector("#app .dn")) render(); find();
 }
