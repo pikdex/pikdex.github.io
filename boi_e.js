@@ -337,7 +337,7 @@ class Battle{
     if(t===1||t===48){
       for(const q of L){ if(q.dead) continue; if(t===1&&E.HurtType===1&&skill) this.fireall(u,5,new Ctx(u,skill,q,u),p=>p[1]===1); let a=this.amount(E,u,q,ctx);
         if(t===1){const A=this.attr(u),Q=this.attr(q);a=a*Math.max(0.0001,(10000+A[113]+Q[114])/10000); if(ctx.hs!==null&&u===this.cur) a=a*ctx.hs;}
-        this.heal(q,I(a),u,i); if(t===1&&E.HurtType===1) this.fireall(u,10,new Ctx(u,skill,q,u),p=>p[1]===1); }
+        const free=q.maxhp-q.hp; this.heal(q,I(a),u,i); if(E.u_Params[0]===74503&&I(a)>free&&!this.has(q,23)){const c=new Ctx(u,skill,q,u);c.dmg=I(a)-free;this.add(q,E.u_Params[1],u,c);} if(t===1&&E.HurtType===1) this.fireall(u,10,new Ctx(u,skill,q,u),p=>p[1]===1); }
       if(t===1&&E.HurtType===1&&skill) ctx.hits.push([null,1,0]); return;
     }
     for(const q of L){ if(!q) continue; const P=E.u_Params, B=[...q.buffs.values()];
