@@ -1,0 +1,26 @@
+g208.webp
+size: 380,380
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ltm1
+  rotate: true
+  xy: 110, 291
+  size: 89, 167
+  orig: 89, 167
+  offset: 0, 0
+  index: -1
+ltm2
+  rotate: true
+  xy: 279, 290
+  size: 90, 101
+  orig: 90, 101
+  offset: 0, 0
+  index: -1
+ltm3
+  rotate: false
+  xy: 0, 298
+  size: 108, 82
+  orig: 108, 82
+  offset: 0, 0
+  index: -1

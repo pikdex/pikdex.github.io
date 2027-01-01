@@ -1,0 +1,299 @@
+sanim_225053.png
+size: 523,523
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+A_tou
+  rotate: false
+  xy: 114, 2
+  size: 28, 25
+  orig: 28, 25
+  offset: 0, 0
+  index: -1
+A_touGG
+  rotate: false
+  xy: 513, 277
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+A_yan1
+  rotate: false
+  xy: 505, 475
+  size: 12, 14
+  orig: 12, 14
+  offset: 0, 0
+  index: -1
+A_yan2
+  rotate: false
+  xy: 505, 504
+  size: 16, 17
+  orig: 16, 17
+  offset: 0, 0
+  index: -1
+A_zui
+  rotate: false
+  xy: 355, 205
+  size: 18, 9
+  orig: 18, 9
+  offset: 0, 0
+  index: -1
+B_zui1
+  rotate: true
+  xy: 194, 217
+  size: 21, 10
+  orig: 21, 12
+  offset: 0, 2
+  index: -1
+B_zui2
+  rotate: false
+  xy: 396, 7
+  size: 12, 17
+  orig: 12, 17
+  offset: 0, 0
+  index: -1
+B_zui3
+  rotate: true
+  xy: 144, 2
+  size: 25, 14
+  orig: 25, 14
+  offset: 0, 0
+  index: -1
+C_tou
+  rotate: false
+  xy: 325, 188
+  size: 28, 26
+  orig: 28, 26
+  offset: 0, 0
+  index: -1
+C_touGG
+  rotate: false
+  xy: 120, 231
+  size: 7, 7
+  orig: 7, 7
+  offset: 0, 0
+  index: -1
+C_yan1
+  rotate: false
+  xy: 375, 108
+  size: 13, 17
+  orig: 13, 17
+  offset: 0, 0
+  index: -1
+C_zui1
+  rotate: false
+  xy: 160, 2
+  size: 12, 9
+  orig: 12, 9
+  offset: 0, 0
+  index: -1
+D_zui1
+  rotate: true
+  xy: 375, 92
+  size: 14, 11
+  orig: 14, 11
+  offset: 0, 0
+  index: -1
+D_zui2
+  rotate: true
+  xy: 505, 491
+  size: 11, 16
+  orig: 11, 16
+  offset: 0, 0
+  index: -1
+D_zui3
+  rotate: false
+  xy: 160, 13
+  size: 14, 14
+  orig: 14, 14
+  offset: 0, 0
+  index: -1
+E_shetou
+  rotate: false
+  xy: 309, 185
+  size: 14, 29
+  orig: 14, 29
+  offset: 0, 0
+  index: -1
+chase/yan/yan1_0
+  rotate: false
+  xy: 310, 276
+  size: 100, 109
+  orig: 300, 300
+  offset: 109, 99
+  index: -1
+chase/yan/yan1_10
+  rotate: false
+  xy: 2, 379
+  size: 127, 142
+  orig: 300, 300
+  offset: 93, 73
+  index: -1
+chase/yan/yan1_12
+  rotate: false
+  xy: 259, 387
+  size: 122, 134
+  orig: 300, 300
+  offset: 100, 83
+  index: -1
+chase/yan/yan1_14
+  rotate: false
+  xy: 131, 387
+  size: 126, 134
+  orig: 300, 300
+  offset: 97, 88
+  index: -1
+chase/yan/yan1_16
+  rotate: false
+  xy: 383, 387
+  size: 120, 134
+  orig: 300, 300
+  offset: 96, 91
+  index: -1
+chase/yan/yan1_18
+  rotate: false
+  xy: 120, 240
+  size: 84, 137
+  orig: 300, 300
+  offset: 120, 86
+  index: -1
+chase/yan/yan1_2
+  rotate: true
+  xy: 412, 287
+  size: 98, 109
+  orig: 300, 300
+  offset: 106, 103
+  index: -1
+chase/yan/yan1_20
+  rotate: true
+  xy: 2, 10
+  size: 85, 110
+  orig: 300, 300
+  offset: 122, 90
+  index: -1
+chase/yan/yan1_22
+  rotate: true
+  xy: 310, 216
+  size: 58, 62
+  orig: 300, 300
+  offset: 121, 88
+  index: -1
+chase/yan/yan1_24
+  rotate: false
+  xy: 476, 69
+  size: 40, 54
+  orig: 300, 300
+  offset: 121, 90
+  index: -1
+chase/yan/yan1_4
+  rotate: false
+  xy: 206, 271
+  size: 102, 114
+  orig: 300, 300
+  offset: 104, 96
+  index: -1
+chase/yan/yan1_6
+  rotate: false
+  xy: 2, 97
+  size: 110, 132
+  orig: 300, 300
+  offset: 101, 83
+  index: -1
+chase/yan/yan1_8
+  rotate: false
+  xy: 2, 231
+  size: 116, 146
+  orig: 300, 300
+  offset: 97, 73
+  index: -1
+guiying/h_0
+  rotate: false
+  xy: 206, 185
+  size: 101, 84
+  orig: 120, 120
+  offset: 6, 17
+  index: -1
+guiying/h_1
+  rotate: false
+  xy: 412, 207
+  size: 99, 78
+  orig: 120, 120
+  offset: 6, 20
+  index: -1
+guiying/h_2
+  rotate: true
+  xy: 114, 130
+  size: 99, 78
+  orig: 120, 120
+  offset: 6, 20
+  index: -1
+guiying/h_3
+  rotate: true
+  xy: 114, 29
+  size: 99, 78
+  orig: 120, 120
+  offset: 6, 20
+  index: -1
+guiying/h_4
+  rotate: false
+  xy: 194, 105
+  size: 99, 78
+  orig: 120, 120
+  offset: 6, 20
+  index: -1
+guiying/h_5
+  rotate: false
+  xy: 194, 25
+  size: 99, 78
+  orig: 120, 120
+  offset: 6, 20
+  index: -1
+guiying/h_6
+  rotate: true
+  xy: 295, 84
+  size: 99, 78
+  orig: 120, 120
+  offset: 6, 20
+  index: -1
+guiying/h_7
+  rotate: false
+  xy: 295, 4
+  size: 99, 78
+  orig: 120, 120
+  offset: 6, 20
+  index: -1
+guiying/h_8
+  rotate: false
+  xy: 375, 127
+  size: 99, 78
+  orig: 120, 120
+  offset: 6, 20
+  index: -1
+guiying/h_9
+  rotate: true
+  xy: 396, 26
+  size: 99, 78
+  orig: 120, 120
+  offset: 6, 20
+  index: -1
+ultimateskill/skill yanjin/yanjing1_you
+  rotate: false
+  xy: 374, 241
+  size: 30, 33
+  orig: 300, 300
+  offset: 163, 126
+  index: -1
+ultimateskill/skill yanjin/yanjing1_zuo
+  rotate: false
+  xy: 476, 29
+  size: 36, 38
+  orig: 300, 300
+  offset: 132, 125
+  index: -1
+yinying
+  rotate: true
+  xy: 476, 125
+  size: 80, 27
+  orig: 80, 27
+  offset: 0, 0
+  index: -1

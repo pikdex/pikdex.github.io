@@ -1,0 +1,145 @@
+g323.webp
+size: 521,521
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+QYXJ_bianzi1
+  rotate: true
+  xy: 334, 13
+  size: 73, 93
+  orig: 73, 93
+  offset: 0, 0
+  index: -1
+QYXJ_bozi
+  rotate: false
+  xy: 143, 7
+  size: 35, 54
+  orig: 35, 54
+  offset: 0, 0
+  index: -1
+QYXJ_eye1
+  rotate: false
+  xy: 226, 14
+  size: 29, 40
+  orig: 29, 40
+  offset: 0, 0
+  index: -1
+QYXJ_eye2
+  rotate: true
+  xy: 257, 4
+  size: 10, 30
+  orig: 10, 30
+  offset: 0, 0
+  index: -1
+QYXJ_eye3
+  rotate: false
+  xy: 161, 100
+  size: 24, 33
+  orig: 24, 33
+  offset: 0, 0
+  index: -1
+QYXJ_gebo1
+  rotate: false
+  xy: 339, 88
+  size: 73, 141
+  orig: 73, 141
+  offset: 0, 0
+  index: -1
+QYXJ_gebo2
+  rotate: false
+  xy: 261, 93
+  size: 76, 142
+  orig: 76, 142
+  offset: 0, 0
+  index: -1
+QYXJ_lian
+  rotate: true
+  xy: 358, 381
+  size: 138, 114
+  orig: 138, 115
+  offset: 0, 1
+  index: -1
+QYXJ_lingzi1
+  rotate: true
+  xy: 414, 133
+  size: 34, 42
+  orig: 34, 42
+  offset: 0, 0
+  index: -1
+QYXJ_lingzi2
+  rotate: true
+  xy: 180, 20
+  size: 34, 44
+  orig: 34, 44
+  offset: 0, 0
+  index: -1
+QYXJ_lingzi3
+  rotate: false
+  xy: 180, 3
+  size: 44, 15
+  orig: 44, 15
+  offset: 0, 0
+  index: -1
+QYXJ_liuhai
+  rotate: false
+  xy: 2, 63
+  size: 157, 70
+  orig: 157, 70
+  offset: 0, 0
+  index: -1
+QYXJ_maozi
+  rotate: false
+  xy: 2, 2
+  size: 139, 59
+  orig: 139, 59
+  offset: 0, 0
+  index: -1
+QYXJ_shenti1
+  rotate: false
+  xy: 358, 231
+  size: 103, 148
+  orig: 103, 148
+  offset: 0, 0
+  index: -1
+QYXJ_shenti2
+  rotate: false
+  xy: 2, 237
+  size: 354, 282
+  orig: 354, 444
+  offset: 0, 0
+  index: -1
+QYXJ_shou1
+  rotate: true
+  xy: 2, 135
+  size: 100, 184
+  orig: 100, 184
+  offset: 0, 0
+  index: -1
+QYXJ_shou2
+  rotate: false
+  xy: 188, 56
+  size: 71, 179
+  orig: 71, 179
+  offset: 0, 0
+  index: -1
+QYXJ_yaodai1
+  rotate: true
+  xy: 414, 169
+  size: 60, 56
+  orig: 60, 56
+  offset: 0, 0
+  index: -1
+QYXJ_yaodai2
+  rotate: false
+  xy: 261, 16
+  size: 71, 75
+  orig: 71, 75
+  offset: 0, 0
+  index: -1
+QYXJ_zui
+  rotate: true
+  xy: 161, 72
+  size: 26, 20
+  orig: 26, 20
+  offset: 0, 0
+  index: -1

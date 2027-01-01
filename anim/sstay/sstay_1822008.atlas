@@ -1,0 +1,12 @@
+sstay_1822008.png
+size: 873,873
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+idle
+  rotate: false
+  xy: 2, 2
+  size: 801, 869
+  orig: 970, 879
+  offset: 88, 0
+  index: -1

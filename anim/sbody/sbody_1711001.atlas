@@ -1,0 +1,166 @@
+sbody_1711001.png
+size: 199,46
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bozi
+  rotate: false
+  xy: 0, 9
+  size: 18, 37
+  orig: 18, 37
+  offset: 0, 0
+  index: -1
+jiao1
+  rotate: true
+  xy: 20, 14
+  size: 32, 19
+  orig: 32, 19
+  offset: 0, 0
+  index: -1
+jiao2
+  rotate: false
+  xy: 128, 0
+  size: 20, 18
+  orig: 20, 18
+  offset: 0, 0
+  index: -1
+nian
+  rotate: false
+  xy: 82, 1
+  size: 18, 16
+  orig: 18, 16
+  offset: 0, 0
+  index: -1
+st1
+  rotate: true
+  xy: 139, 22
+  size: 24, 20
+  orig: 24, 20
+  offset: 0, 0
+  index: -1
+st2
+  rotate: false
+  xy: 11, 0
+  size: 7, 7
+  orig: 7, 7
+  offset: 0, 0
+  index: -1
+st3
+  rotate: true
+  xy: 123, 20
+  size: 26, 14
+  orig: 26, 14
+  offset: 0, 0
+  index: -1
+tui1
+  rotate: false
+  xy: 163, 6
+  size: 10, 14
+  orig: 10, 14
+  offset: 0, 0
+  index: -1
+tui10
+  rotate: false
+  xy: 116, 1
+  size: 10, 16
+  orig: 10, 16
+  offset: 0, 0
+  index: -1
+tui12
+  rotate: false
+  xy: 176, 23
+  size: 11, 23
+  orig: 11, 23
+  offset: 0, 0
+  index: -1
+tui2
+  rotate: false
+  xy: 182, 2
+  size: 8, 5
+  orig: 8, 5
+  offset: 0, 0
+  index: -1
+tui5
+  rotate: false
+  xy: 182, 2
+  size: 8, 5
+  orig: 8, 5
+  offset: 0, 0
+  index: -1
+tui3
+  rotate: false
+  xy: 161, 22
+  size: 13, 24
+  orig: 13, 24
+  offset: 0, 0
+  index: -1
+tui4
+  rotate: false
+  xy: 102, 1
+  size: 12, 16
+  orig: 12, 16
+  offset: 0, 0
+  index: -1
+tui6
+  rotate: true
+  xy: 20, 0
+  size: 12, 26
+  orig: 12, 26
+  offset: 0, 0
+  index: -1
+tui7
+  rotate: true
+  xy: 0, 0
+  size: 7, 9
+  orig: 7, 9
+  offset: 0, 0
+  index: -1
+tui8
+  rotate: true
+  xy: 175, 0
+  size: 7, 5
+  orig: 7, 5
+  offset: 0, 0
+  index: -1
+tui11
+  rotate: true
+  xy: 175, 0
+  size: 7, 5
+  orig: 7, 5
+  offset: 0, 0
+  index: -1
+tui9
+  rotate: true
+  xy: 175, 9
+  size: 11, 24
+  orig: 11, 24
+  offset: 0, 0
+  index: -1
+wb
+  rotate: false
+  xy: 67, 0
+  size: 13, 17
+  orig: 13, 17
+  offset: 0, 0
+  index: -1
+ym1
+  rotate: false
+  xy: 48, 0
+  size: 17, 17
+  orig: 17, 17
+  offset: 0, 0
+  index: -1
+ym2
+  rotate: false
+  xy: 150, 6
+  size: 11, 14
+  orig: 11, 14
+  offset: 0, 0
+  index: -1
+yy
+  rotate: false
+  xy: 41, 19
+  size: 80, 27
+  orig: 80, 27
+  offset: 0, 0
+  index: -1

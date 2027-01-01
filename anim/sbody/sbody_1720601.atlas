@@ -1,0 +1,145 @@
+sbody_1720601.png
+size: 226,46
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Yshou1
+  rotate: false
+  xy: 0, 0
+  size: 13, 7
+  orig: 13, 7
+  offset: 0, 0
+  index: -1
+Yshoudunpai
+  rotate: false
+  xy: 204, 21
+  size: 22, 25
+  orig: 22, 25
+  offset: 0, 0
+  index: -1
+Zshou1
+  rotate: false
+  xy: 15, 0
+  size: 13, 7
+  orig: 13, 7
+  offset: 0, 0
+  index: -1
+Zshoudunpai
+  rotate: true
+  xy: 92, 3
+  size: 13, 19
+  orig: 13, 19
+  offset: 0, 0
+  index: -1
+maozi1
+  rotate: false
+  xy: 125, 0
+  size: 53, 17
+  orig: 53, 17
+  offset: 0, 0
+  index: -1
+shenti1
+  rotate: false
+  xy: 0, 9
+  size: 48, 37
+  orig: 48, 37
+  offset: 0, 0
+  index: -1
+toufa1
+  rotate: false
+  xy: 50, 13
+  size: 12, 33
+  orig: 12, 33
+  offset: 0, 0
+  index: -1
+toufa2
+  rotate: true
+  xy: 50, 0
+  size: 11, 25
+  orig: 11, 25
+  offset: 0, 0
+  index: -1
+toufa3
+  rotate: false
+  xy: 101, 18
+  size: 9, 28
+  orig: 9, 28
+  offset: 0, 0
+  index: -1
+toufa4
+  rotate: false
+  xy: 75, 17
+  size: 12, 29
+  orig: 12, 29
+  offset: 0, 0
+  index: -1
+toufa5
+  rotate: false
+  xy: 89, 18
+  size: 10, 28
+  orig: 10, 28
+  offset: 0, 0
+  index: -1
+toufa6
+  rotate: false
+  xy: 112, 18
+  size: 8, 28
+  orig: 8, 28
+  offset: 0, 0
+  index: -1
+toufa7
+  rotate: false
+  xy: 64, 16
+  size: 9, 30
+  orig: 9, 30
+  offset: 0, 0
+  index: -1
+tui1
+  rotate: true
+  xy: 113, 3
+  size: 13, 10
+  orig: 13, 10
+  offset: 0, 0
+  index: -1
+tui2
+  rotate: true
+  xy: 77, 1
+  size: 14, 13
+  orig: 14, 13
+  offset: 0, 0
+  index: -1
+tui3
+  rotate: true
+  xy: 192, 7
+  size: 10, 9
+  orig: 10, 9
+  offset: 0, 0
+  index: -1
+tui4
+  rotate: true
+  xy: 192, 7
+  size: 10, 9
+  orig: 10, 9
+  offset: 0, 0
+  index: -1
+yan1
+  rotate: false
+  xy: 180, 7
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+yan2
+  rotate: false
+  xy: 30, 0
+  size: 12, 7
+  orig: 12, 7
+  offset: 0, 0
+  index: -1
+yy
+  rotate: false
+  xy: 122, 19
+  size: 80, 27
+  orig: 80, 27
+  offset: 0, 0
+  index: -1

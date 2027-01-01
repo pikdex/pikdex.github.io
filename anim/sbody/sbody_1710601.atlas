@@ -1,0 +1,180 @@
+sbody_1710601.png
+size: 188,78
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+YY
+  rotate: false
+  xy: 107, 51
+  size: 80, 27
+  orig: 80, 27
+  offset: 0, 0
+  index: -1
+cb1
+  rotate: true
+  xy: 41, 40
+  size: 38, 25
+  orig: 38, 25
+  offset: 0, 0
+  index: -1
+cb2
+  rotate: false
+  xy: 0, 0
+  size: 39, 34
+  orig: 43, 34
+  offset: 4, 0
+  index: -1
+cb3
+  rotate: true
+  xy: 41, 0
+  size: 38, 16
+  orig: 38, 16
+  offset: 0, 0
+  index: -1
+cb4
+  rotate: true
+  xy: 105, 18
+  size: 29, 12
+  orig: 29, 12
+  offset: 0, 0
+  index: -1
+cb5
+  rotate: false
+  xy: 59, 8
+  size: 21, 30
+  orig: 21, 34
+  offset: 0, 4
+  index: -1
+cb6
+  rotate: true
+  xy: 88, 49
+  size: 29, 17
+  orig: 30, 17
+  offset: 0, 0
+  index: -1
+jiao1
+  rotate: false
+  xy: 153, 8
+  size: 9, 18
+  orig: 9, 18
+  offset: 0, 0
+  index: -1
+jiao2
+  rotate: false
+  xy: 100, 0
+  size: 8, 15
+  orig: 8, 15
+  offset: 0, 0
+  index: -1
+niaotou_1_1
+  rotate: false
+  xy: 178, 25
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+niaotou_1_2
+  rotate: false
+  xy: 178, 13
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+niaotou_1_3
+  rotate: false
+  xy: 130, 0
+  size: 21, 20
+  orig: 21, 20
+  offset: 0, 0
+  index: -1
+niaotou_2_1
+  rotate: true
+  xy: 146, 28
+  size: 21, 18
+  orig: 21, 18
+  offset: 0, 0
+  index: -1
+niaotou_2_2
+  rotate: false
+  xy: 59, 0
+  size: 15, 6
+  orig: 15, 6
+  offset: 0, 0
+  index: -1
+niaotou_2_3
+  rotate: true
+  xy: 0, 36
+  size: 42, 39
+  orig: 42, 39
+  offset: 0, 0
+  index: -1
+niaotou_2_4
+  rotate: false
+  xy: 82, 0
+  size: 16, 15
+  orig: 16, 15
+  offset: 0, 0
+  index: -1
+niaotou_3_1
+  rotate: false
+  xy: 164, 10
+  size: 12, 16
+  orig: 12, 16
+  offset: 0, 0
+  index: -1
+niaotou_3_2
+  rotate: true
+  xy: 178, 37
+  size: 12, 9
+  orig: 12, 9
+  offset: 0, 0
+  index: -1
+niaotou_3_3
+  rotate: false
+  xy: 177, 0
+  size: 10, 8
+  orig: 10, 8
+  offset: 0, 0
+  index: -1
+niaotou_3_4
+  rotate: false
+  xy: 110, 0
+  size: 18, 16
+  orig: 18, 16
+  offset: 0, 0
+  index: -1
+niaotou_3_5
+  rotate: false
+  xy: 164, 0
+  size: 11, 8
+  orig: 11, 8
+  offset: 0, 0
+  index: -1
+niaotou_3_6
+  rotate: true
+  xy: 166, 36
+  size: 13, 10
+  orig: 13, 10
+  offset: 0, 0
+  index: -1
+st_1
+  rotate: true
+  xy: 82, 17
+  size: 29, 21
+  orig: 29, 21
+  offset: 0, 0
+  index: -1
+st_2
+  rotate: true
+  xy: 119, 22
+  size: 27, 25
+  orig: 27, 25
+  offset: 0, 0
+  index: -1
+weiba
+  rotate: false
+  xy: 68, 48
+  size: 18, 30
+  orig: 18, 30
+  offset: 0, 0
+  index: -1

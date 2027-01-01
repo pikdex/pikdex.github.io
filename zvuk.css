@@ -1,0 +1,20 @@
+.snd9{flex:none;width:42px;height:42px;border:0;border-radius:50%;background:#ffffff1f;color:#fff;display:grid;place-items:center;cursor:pointer;padding:0;margin:0 8px 0 4px}.snd9 svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}.snd9.on{background:#ffc22e;color:#141b2b}.snd9:hover{background:#ffffff38}.snd9.on:hover{background:#ffd35c}.snd9:focus-visible{outline:3px solid #ffc22e;outline-offset:2px}
+#app .zrw .zvb,#app .stage .snd{display:none!important}header.q-tb .snd9{margin:0}
+@media(min-width:1024px){/* страница покемона без списка слева: сцена больше */.three{grid-template-columns:minmax(0,1.25fr) minmax(480px,1fr)!important}.three>.rail{display:none!important}
+.mn9{position:absolute;z-index:6;top:50%;translate:0 -50%;width:58px;height:84px;border:0;background:#0a0f22a8;color:#fff;font:800 34px/1 var(--disp);cursor:pointer;display:grid;place-items:center;text-decoration:none}.mn9:hover{background:#0a0f22e6}.mn9.l{left:0;clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,0 100%)}.mn9.r{right:0;clip-path:polygon(14px 0,100% 0,100% 100%,0 100%)}}
+.k-balls .gtiles .dcard,.k-balls .gtiles .dcard *{color:#1b2140!important}
+@media(min-width:1024px){.hdw header nav.p8-n{flex:0 1 auto!important;min-width:0}.hdw header nav.p8-n .q-i{flex:0 1 auto;min-width:0}}
+@media(min-width:1024px){#app header.hd .q-hf{min-width:62px!important}}
+@media(min-width:1024px){#app header.hd .q-hf{container-type:inline-size}@container (max-width:120px){.q-hf input::placeholder{color:#0000}}}
+
+.snd9.s9m{position:absolute;z-index:8;right:16px;top:calc(15px + env(safe-area-inset-top));width:44px;height:44px;margin:0;background:#0b1226b8}.snd9.s9m.on{background:#ffc22e}
+@media(max-width:1023px){#app .mon.gv .name .a5-fv1{position:absolute;left:0;top:-51px;margin:0;padding:0 13px 0 10px;gap:5px}#app .mon.gv .name .a5-fv1 span{display:none}#app .mon.gv .name .a5-fv1:after{content:"Мой"}
+#app .mon.gv .stage:not(.fight) :is(.live,.poster,.pbg){margin-top:0}}
+@media(hover:none){.gtiles>*:active img,.p8-s:active u,.n7-mp:active>img,.n7-mh:active img,.q-c:active>img,.n9-el button:active img,.sy-u:active>img,.d8-t button:active>img,.sy-pt button:active img,.skg button:active>img{scale:1.08;transition:scale .12s}}
+.t9-mh{transform-origin:50% 90%;animation:mhb 5.5s ease-in-out infinite alternate}@keyframes mhb{to{transform:scale(1.045)}}
+@media(prefers-reduced-motion:reduce){.t9-mh{animation:none}}
+.h7s{isolation:isolate}@media(max-width:1023px){.pxy .msv{flex-wrap:wrap;gap:4px 12px}}
+@media(max-width:1023px){#app .mon.gv .gvb .g8l{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px 10px;padding:0 16px;-webkit-mask:linear-gradient(90deg,#0000,#000 14px calc(100% - 22px),#0000);mask:linear-gradient(90deg,#0000,#000 14px calc(100% - 22px),#0000)}#app .mon.gv .gvb .g8l button{flex:none}#app .mon.gv .hd:has(.g8l) .p7-h{bottom:262px}}
+.s9sos{position:absolute;z-index:6;left:8px;right:8px;bottom:0;display:flex;justify-content:space-between;gap:12px;transition:opacity .5s}.s9sos a{display:flex;align-items:center;gap:7px;min-width:0;min-height:42px;padding:0 6px;color:#dfe5f7;font-weight:600;font-size:14.5px;text-decoration:none;text-shadow:0 1px 5px #000}.s9sos span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.s9sos img{width:28px;height:28px;border-radius:50%;object-fit:cover;background:#ffffff24;flex:none}.s9sos i{width:8px;height:8px;border:solid #ffc22e;border-width:2.5px 0 0 2.5px;rotate:-45deg;flex:none}.s9sos a:last-child i{rotate:135deg}.wait .s9sos{opacity:0;pointer-events:none}
+@media(max-width:1023px){#app .mon.gv .hd .rb:is(.pv,.nx){display:none}}
+#app .s9sos a:before,#app .s9sos a:after{content:none!important}

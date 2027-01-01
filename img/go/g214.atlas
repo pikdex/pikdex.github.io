@@ -1,0 +1,215 @@
+g214.webp
+size: 1083,1083
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/fanye/fanye_0
+  rotate: false
+  xy: 912, 651
+  size: 168, 159
+  orig: 400, 300
+  offset: 107, 69
+  index: -1
+images/fanye/fanye_1
+  rotate: false
+  xy: 910, 490
+  size: 167, 159
+  orig: 400, 300
+  offset: 107, 69
+  index: -1
+images/fanye/fanye_10
+  rotate: true
+  xy: 361, 978
+  size: 103, 184
+  orig: 400, 300
+  offset: 82, 70
+  index: -1
+images/fanye/fanye_11
+  rotate: true
+  xy: 720, 969
+  size: 112, 188
+  orig: 400, 300
+  offset: 63, 71
+  index: -1
+images/fanye/fanye_12
+  rotate: true
+  xy: 2, 858
+  size: 120, 191
+  orig: 400, 300
+  offset: 44, 72
+  index: -1
+images/fanye/fanye_13
+  rotate: true
+  xy: 195, 848
+  size: 128, 194
+  orig: 400, 300
+  offset: 26, 74
+  index: -1
+images/fanye/fanye_14
+  rotate: true
+  xy: 391, 831
+  size: 136, 192
+  orig: 400, 300
+  offset: 7, 80
+  index: -1
+images/fanye/fanye_2
+  rotate: false
+  xy: 910, 329
+  size: 164, 159
+  orig: 400, 300
+  offset: 107, 69
+  index: -1
+images/fanye/fanye_3
+  rotate: true
+  xy: 749, 362
+  size: 163, 159
+  orig: 400, 300
+  offset: 107, 69
+  index: -1
+images/fanye/fanye_4
+  rotate: false
+  xy: 2, 547
+  size: 159, 159
+  orig: 400, 300
+  offset: 107, 69
+  index: -1
+images/fanye/fanye_5
+  rotate: true
+  xy: 2, 708
+  size: 148, 161
+  orig: 400, 300
+  offset: 107, 69
+  index: -1
+images/fanye/fanye_6
+  rotate: true
+  xy: 910, 953
+  size: 128, 167
+  orig: 400, 300
+  offset: 107, 69
+  index: -1
+images/fanye/fanye_7
+  rotate: true
+  xy: 547, 969
+  size: 112, 171
+  orig: 400, 300
+  offset: 107, 69
+  index: -1
+images/fanye/fanye_8
+  rotate: true
+  xy: 183, 980
+  size: 101, 176
+  orig: 400, 300
+  offset: 107, 69
+  index: -1
+images/fanye/fanye_9
+  rotate: true
+  xy: 2, 985
+  size: 96, 179
+  orig: 400, 300
+  offset: 101, 70
+  index: -1
+images/qiliu/qiliu_0
+  rotate: false
+  xy: 2, 260
+  size: 247, 142
+  orig: 400, 300
+  offset: 86, 79
+  index: -1
+images/qiliu/qiliu_1
+  rotate: false
+  xy: 251, 256
+  size: 247, 142
+  orig: 400, 300
+  offset: 86, 79
+  index: -1
+images/qiliu/qiliu_10
+  rotate: false
+  xy: 251, 400
+  size: 247, 141
+  orig: 400, 300
+  offset: 86, 80
+  index: -1
+images/qiliu/qiliu_11
+  rotate: false
+  xy: 163, 547
+  size: 247, 140
+  orig: 400, 300
+  offset: 86, 80
+  index: -1
+images/qiliu/qiliu_12
+  rotate: false
+  xy: 500, 384
+  size: 247, 141
+  orig: 400, 300
+  offset: 86, 79
+  index: -1
+images/qiliu/qiliu_13
+  rotate: false
+  xy: 500, 240
+  size: 247, 142
+  orig: 400, 300
+  offset: 86, 79
+  index: -1
+images/qiliu/qiliu_14
+  rotate: false
+  xy: 749, 185
+  size: 247, 142
+  orig: 400, 300
+  offset: 86, 79
+  index: -1
+images/qiliu/qiliu_2
+  rotate: false
+  xy: 412, 543
+  size: 247, 141
+  orig: 400, 300
+  offset: 86, 80
+  index: -1
+images/qiliu/qiliu_3
+  rotate: false
+  xy: 661, 527
+  size: 247, 141
+  orig: 400, 300
+  offset: 86, 80
+  index: -1
+images/qiliu/qiliu_4
+  rotate: false
+  xy: 2, 404
+  size: 247, 141
+  orig: 400, 300
+  offset: 86, 80
+  index: -1
+images/qiliu/qiliu_5
+  rotate: false
+  xy: 165, 689
+  size: 247, 140
+  orig: 400, 300
+  offset: 86, 80
+  index: -1
+images/qiliu/qiliu_6
+  rotate: false
+  xy: 585, 828
+  size: 247, 139
+  orig: 400, 300
+  offset: 86, 81
+  index: -1
+images/qiliu/qiliu_7
+  rotate: false
+  xy: 414, 686
+  size: 247, 140
+  orig: 400, 300
+  offset: 86, 80
+  index: -1
+images/qiliu/qiliu_8
+  rotate: false
+  xy: 834, 812
+  size: 247, 139
+  orig: 400, 300
+  offset: 86, 81
+  index: -1
+images/qiliu/qiliu_9
+  rotate: false
+  xy: 663, 670
+  size: 247, 140
+  orig: 400, 300
+  offset: 86, 80
+  index: -1

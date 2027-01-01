@@ -1,0 +1,96 @@
+sstay_214022.png
+size: 1690,1525
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 1027, 348
+  size: 586, 660
+  orig: 586, 660
+  offset: 0, 0
+  index: -1
+XEh
+  rotate: true
+  xy: 868, 407
+  size: 117, 148
+  orig: 117, 148
+  offset: 0, 0
+  index: -1
+XEq
+  rotate: false
+  xy: 701, 526
+  size: 323, 197
+  orig: 323, 197
+  offset: 0, 0
+  index: -1
+bodyA
+  rotate: true
+  xy: 2, 511
+  size: 1012, 360
+  orig: 1012, 360
+  offset: 0, 0
+  index: -1
+bodyB
+  rotate: true
+  xy: 721, 2
+  size: 344, 145
+  orig: 344, 145
+  offset: 0, 0
+  index: -1
+bodyC
+  rotate: true
+  xy: 685, 725
+  size: 798, 340
+  orig: 841, 364
+  offset: 43, 24
+  index: -1
+head
+  rotate: true
+  xy: 2, 2
+  size: 507, 362
+  orig: 524, 374
+  offset: 9, 6
+  index: -1
+head_yy
+  rotate: true
+  xy: 366, 21
+  size: 497, 353
+  orig: 497, 353
+  offset: 0, 0
+  index: -1
+kouqiang
+  rotate: true
+  xy: 364, 520
+  size: 175, 129
+  orig: 175, 129
+  offset: 0, 0
+  index: -1
+neck
+  rotate: true
+  xy: 1027, 936
+  size: 587, 661
+  orig: 587, 661
+  offset: 0, 0
+  index: -1
+shetou
+  rotate: false
+  xy: 495, 528
+  size: 204, 167
+  orig: 204, 167
+  offset: 0, 0
+  index: -1
+weiba
+  rotate: false
+  xy: 364, 697
+  size: 319, 826
+  orig: 319, 826
+  offset: 0, 0
+  index: -1
+yz
+  rotate: false
+  xy: 868, 24
+  size: 785, 322
+  orig: 785, 322
+  offset: 0, 0
+  index: -1

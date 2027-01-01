@@ -1,0 +1,117 @@
+sstay_445081.png
+size: 736,1031
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_01
+  rotate: true
+  xy: 178, 758
+  size: 113, 46
+  orig: 113, 68
+  offset: 0, 0
+  index: -1
+1_02
+  rotate: false
+  xy: 178, 980
+  size: 64, 51
+  orig: 64, 51
+  offset: 0, 0
+  index: -1
+1_02_1
+  rotate: false
+  xy: 0, 0
+  size: 44, 9
+  orig: 44, 9
+  offset: 0, 0
+  index: -1
+1_03
+  rotate: true
+  xy: 623, 98
+  size: 74, 96
+  orig: 74, 96
+  offset: 0, 0
+  index: -1
+1_04
+  rotate: true
+  xy: 321, 144
+  size: 81, 97
+  orig: 81, 97
+  offset: 0, 0
+  index: -1
+1_05
+  rotate: true
+  xy: 178, 227
+  size: 419, 275
+  orig: 419, 275
+  offset: 0, 0
+  index: -1
+1_06
+  rotate: false
+  xy: 246, 19
+  size: 73, 153
+  orig: 73, 153
+  offset: 0, 0
+  index: -1
+1_07
+  rotate: true
+  xy: 246, 648
+  size: 383, 455
+  orig: 383, 455
+  offset: 0, 0
+  index: -1
+1_08
+  rotate: false
+  xy: 0, 11
+  size: 244, 185
+  orig: 244, 185
+  offset: 0, 0
+  index: -1
+1_09
+  rotate: true
+  xy: 455, 495
+  size: 151, 281
+  orig: 151, 281
+  offset: 0, 0
+  index: -1
+1_10
+  rotate: true
+  xy: 393, 36
+  size: 106, 228
+  orig: 106, 228
+  offset: 0, 0
+  index: -1
+1_11
+  rotate: true
+  xy: 455, 174
+  size: 319, 278
+  orig: 319, 278
+  offset: 0, 0
+  index: -1
+1_12
+  rotate: false
+  xy: 623, 18
+  size: 77, 78
+  orig: 77, 78
+  offset: 0, 0
+  index: -1
+1_13
+  rotate: false
+  xy: 178, 873
+  size: 59, 105
+  orig: 59, 105
+  offset: 0, 0
+  index: -1
+1_14
+  rotate: true
+  xy: 321, 8
+  size: 134, 70
+  orig: 134, 70
+  offset: 0, 0
+  index: -1
+1_15
+  rotate: true
+  xy: 0, 198
+  size: 833, 176
+  orig: 833, 176
+  offset: 0, 0
+  index: -1

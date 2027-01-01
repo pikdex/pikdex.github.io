@@ -1,0 +1,82 @@
+g322.webp
+size: 487,487
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+XKBS_er1
+  rotate: true
+  xy: 351, 132
+  size: 90, 126
+  orig: 90, 126
+  offset: 0, 0
+  index: -1
+XKBS_er2
+  rotate: false
+  xy: 179, 28
+  size: 90, 121
+  orig: 90, 121
+  offset: 0, 0
+  index: -1
+XKBS_eye1
+  rotate: false
+  xy: 315, 233
+  size: 46, 9
+  orig: 46, 9
+  offset: 0, 0
+  index: -1
+XKBS_eye2
+  rotate: false
+  xy: 315, 223
+  size: 34, 8
+  orig: 34, 8
+  offset: 0, 0
+  index: -1
+XKBS_jiao1
+  rotate: false
+  xy: 364, 355
+  size: 117, 130
+  orig: 117, 130
+  offset: 0, 0
+  index: -1
+XKBS_jiao2
+  rotate: false
+  xy: 333, 43
+  size: 59, 87
+  orig: 59, 87
+  offset: 0, 0
+  index: -1
+XKBS_jiao3
+  rotate: false
+  xy: 271, 31
+  size: 60, 118
+  orig: 60, 118
+  offset: 0, 0
+  index: -1
+XKBS_shenti
+  rotate: false
+  xy: 2, 244
+  size: 360, 241
+  orig: 360, 241
+  offset: 0, 0
+  index: -1
+XKBS_shou1
+  rotate: false
+  xy: 364, 224
+  size: 113, 129
+  orig: 113, 129
+  offset: 0, 0
+  index: -1
+XKBS_shou2
+  rotate: true
+  xy: 179, 151
+  size: 91, 134
+  orig: 91, 134
+  offset: 0, 0
+  index: -1
+XKBS_tou
+  rotate: true
+  xy: 2, 2
+  size: 240, 175
+  orig: 240, 244
+  offset: 0, 0
+  index: -1

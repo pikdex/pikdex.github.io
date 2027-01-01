@@ -1,0 +1,180 @@
+sstay_245063.png
+size: 644,1330
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Yshou1
+  rotate: 180
+  xy: 534, 35
+  size: 104, 113
+  orig: 104, 113
+  offset: 0, 0
+  index: -1
+YshouYY1
+  rotate: false
+  xy: 54, 823
+  size: 28, 48
+  orig: 28, 48
+  offset: 0, 0
+  index: -1
+YshouYY2
+  rotate: false
+  xy: 530, 1133
+  size: 94, 82
+  orig: 94, 82
+  offset: 0, 0
+  index: -1
+Ytui
+  rotate: false
+  xy: 462, 133
+  size: 163, 97
+  orig: 163, 97
+  offset: 0, 0
+  index: -1
+Zshou1
+  rotate: 180
+  xy: 2, 98
+  size: 131, 124
+  orig: 131, 124
+  offset: 0, 0
+  index: -1
+ZshouYY1
+  rotate: false
+  xy: 102, 14
+  size: 35, 51
+  orig: 35, 51
+  offset: 0, 0
+  index: -1
+ZshouYY2
+  rotate: 180
+  xy: 2, 26
+  size: 119, 112
+  orig: 119, 112
+  offset: 0, 0
+  index: -1
+Ztui
+  rotate: false
+  xy: 480, 1217
+  size: 147, 111
+  orig: 147, 111
+  offset: 0, 0
+  index: -1
+bizui
+  rotate: false
+  xy: 379, 1312
+  size: 76, 16
+  orig: 76, 16
+  offset: 0, 0
+  index: -1
+dan
+  rotate: 270
+  xy: 2, 235
+  size: 271, 325
+  orig: 271, 325
+  offset: 0, 0
+  index: -1
+danYY
+  rotate: true
+  xy: 533, 886
+  size: 262, 104
+  orig: 262, 104
+  offset: 0, 0
+  index: -1
+saihong1
+  rotate: false
+  xy: 340, 4
+  size: 69, 69
+  orig: 69, 69
+  offset: 0, 0
+  index: -1
+saihong2
+  rotate: false
+  xy: 458, 19
+  size: 74, 73
+  orig: 74, 73
+  offset: 0, 0
+  index: -1
+shenti1
+  rotate: false
+  xy: 2, 747
+  size: 528, 581
+  orig: 528, 581
+  offset: 0, 0
+  index: -1
+shenti2
+  rotate: 180
+  xy: 2, 496
+  size: 591, 389
+  orig: 591, 389
+  offset: 0, 0
+  index: -1
+toufa1
+  rotate: true
+  xy: 131, 37
+  size: 108, 108
+  orig: 108, 108
+  offset: 0, 0
+  index: -1
+toufa2
+  rotate: 180
+  xy: 364, 68
+  size: 117, 115
+  orig: 117, 115
+  offset: 0, 0
+  index: -1
+toufa3
+  rotate: 180
+  xy: 244, 49
+  size: 118, 113
+  orig: 118, 113
+  offset: 0, 0
+  index: -1
+toufa4
+  rotate: 180
+  xy: 118, 147
+  size: 184, 90
+  orig: 184, 90
+  offset: 0, 0
+  index: -1
+toufa5
+  rotate: 270
+  xy: 293, 184
+  size: 234, 208
+  orig: 234, 208
+  offset: 0, 0
+  index: -1
+yan1
+  rotate: false
+  xy: 2, 900
+  size: 29, 57
+  orig: 29, 57
+  offset: 0, 0
+  index: -1
+yan2
+  rotate: false
+  xy: 2, 1225
+  size: 29, 58
+  orig: 29, 58
+  offset: 0, 0
+  index: -1
+yinying
+  rotate: true
+  xy: 503, 232
+  size: 514, 138
+  orig: 514, 138
+  offset: 0, 0
+  index: -1
+zhangzui1
+  rotate: false
+  xy: 208, 4
+  size: 90, 53
+  orig: 90, 57
+  offset: 0, 4
+  index: -1
+zhangzui2
+  rotate: false
+  xy: 2, 1285
+  size: 70, 43
+  orig: 70, 43
+  offset: 0, 0
+  index: -1

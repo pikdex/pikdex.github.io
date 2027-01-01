@@ -1,0 +1,12 @@
+g308.webp
+size: 177,177
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/qiqiu
+  rotate: false
+  xy: 2, 2
+  size: 108, 173
+  orig: 108, 173
+  offset: 0, 0
+  index: -1

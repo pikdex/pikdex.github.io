@@ -1,0 +1,19 @@
+g134.webp
+size: 141,141
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+qipao
+  rotate: false
+  xy: 0, 27
+  size: 104, 114
+  orig: 106, 116
+  offset: 1, 1
+  index: -1
+tanhao
+  rotate: true
+  xy: 0, 0
+  size: 25, 67
+  orig: 27, 69
+  offset: 1, 1
+  index: -1

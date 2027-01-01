@@ -1,0 +1,103 @@
+sstay_413011.png
+size: 1898,1471
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+L_ear
+  rotate: true
+  xy: 1498, 501
+  size: 511, 377
+  orig: 511, 377
+  offset: 0, 0
+  index: -1
+L_eyes
+  rotate: false
+  xy: 1238, 142
+  size: 136, 157
+  orig: 136, 157
+  offset: 0, 0
+  index: -1
+L_saihong
+  rotate: false
+  xy: 681, 209
+  size: 147, 152
+  orig: 147, 152
+  offset: 0, 0
+  index: -1
+R_ear
+  rotate: true
+  xy: 2, 123
+  size: 238, 677
+  orig: 238, 677
+  offset: 0, 0
+  index: -1
+R_eyes
+  rotate: true
+  xy: 1490, 63
+  size: 110, 158
+  orig: 113, 165
+  offset: 0, 7
+  index: -1
+R_saihong
+  rotate: true
+  xy: 1650, 47
+  size: 126, 145
+  orig: 126, 145
+  offset: 0, 0
+  index: -1
+YZ
+  rotate: false
+  xy: 2, 967
+  size: 1430, 502
+  orig: 1430, 502
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 2, 363
+  size: 895, 602
+  orig: 895, 602
+  offset: 0, 0
+  index: -1
+body_eyes
+  rotate: true
+  xy: 1376, 140
+  size: 159, 112
+  orig: 159, 112
+  offset: 0, 0
+  index: -1
+body_yz
+  rotate: false
+  xy: 1498, 175
+  size: 398, 324
+  orig: 398, 324
+  offset: 0, 0
+  index: -1
+head
+  rotate: true
+  xy: 899, 301
+  size: 664, 597
+  orig: 695, 597
+  offset: 10, 0
+  index: -1
+mouth
+  rotate: false
+  xy: 830, 109
+  size: 406, 190
+  orig: 406, 190
+  offset: 0, 0
+  index: -1
+weiba
+  rotate: false
+  xy: 1434, 1014
+  size: 430, 455
+  orig: 430, 455
+  offset: 0, 0
+  index: -1
+yifu
+  rotate: false
+  xy: 2, 2
+  size: 720, 119
+  orig: 720, 119
+  offset: 0, 0
+  index: -1

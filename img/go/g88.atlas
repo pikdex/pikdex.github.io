@@ -1,0 +1,159 @@
+g88.webp
+size: 732,732
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 2, 202
+  size: 185, 211
+  orig: 185, 211
+  offset: 0, 0
+  index: -1
+2
+  rotate: false
+  xy: 189, 238
+  size: 146, 162
+  orig: 146, 162
+  offset: 0, 0
+  index: -1
+3
+  rotate: false
+  xy: 2, 34
+  size: 173, 166
+  orig: 173, 166
+  offset: 0, 0
+  index: -1
+4
+  rotate: false
+  xy: 2, 415
+  size: 197, 315
+  orig: 197, 315
+  offset: 0, 0
+  index: -1
+5
+  rotate: false
+  xy: 201, 543
+  size: 169, 187
+  orig: 169, 187
+  offset: 0, 0
+  index: -1
+glow_00
+  rotate: true
+  xy: 443, 44
+  size: 85, 84
+  orig: 88, 88
+  offset: 2, 2
+  index: -1
+lizi/lizi_01
+  rotate: false
+  xy: 555, 255
+  size: 124, 100
+  orig: 300, 300
+  offset: 111, 119
+  index: -1
+lizi/lizi_03
+  rotate: false
+  xy: 471, 154
+  size: 124, 99
+  orig: 300, 300
+  offset: 104, 115
+  index: -1
+lizi/lizi_05
+  rotate: true
+  xy: 570, 589
+  size: 141, 156
+  orig: 300, 300
+  offset: 80, 120
+  index: -1
+lizi/lizi_07
+  rotate: false
+  xy: 337, 259
+  size: 128, 141
+  orig: 300, 300
+  offset: 86, 125
+  index: -1
+lizi/lizi_09
+  rotate: true
+  xy: 338, 131
+  size: 126, 131
+  orig: 300, 300
+  offset: 80, 124
+  index: -1
+lizi/lizi_11
+  rotate: true
+  xy: 322, 23
+  size: 106, 119
+  orig: 300, 300
+  offset: 92, 126
+  index: -1
+lizi/lizi_13
+  rotate: false
+  xy: 177, 23
+  size: 143, 106
+  orig: 300, 300
+  offset: 103, 129
+  index: -1
+lizi/lizi_15
+  rotate: false
+  xy: 372, 608
+  size: 196, 122
+  orig: 300, 300
+  offset: 44, 103
+  index: -1
+lizi/lizi_17
+  rotate: false
+  xy: 368, 406
+  size: 197, 107
+  orig: 300, 300
+  offset: 54, 109
+  index: -1
+lizi/lizi_19
+  rotate: false
+  xy: 372, 515
+  size: 181, 91
+  orig: 300, 300
+  offset: 64, 115
+  index: -1
+lizi/lizi_21
+  rotate: false
+  xy: 201, 402
+  size: 165, 139
+  orig: 300, 300
+  offset: 74, 59
+  index: -1
+lizi/lizi_23
+  rotate: false
+  xy: 567, 465
+  size: 150, 122
+  orig: 300, 300
+  offset: 83, 71
+  index: -1
+lizi/lizi_25
+  rotate: false
+  xy: 567, 357
+  size: 163, 106
+  orig: 300, 300
+  offset: 93, 83
+  index: -1
+lizi/lizi_27
+  rotate: false
+  xy: 189, 131
+  size: 147, 105
+  orig: 300, 300
+  offset: 102, 96
+  index: -1
+lizi/lizi_29
+  rotate: true
+  xy: 467, 266
+  size: 138, 86
+  orig: 300, 300
+  offset: 104, 107
+  index: -1
+xz_00
+  rotate: true
+  xy: 597, 148
+  size: 105, 94
+  orig: 300, 300
+  offset: 101, 100
+  index: -1

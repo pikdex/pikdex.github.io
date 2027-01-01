@@ -1,0 +1,61 @@
+g126.webp
+size: 849,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+andi
+  rotate: true
+  xy: 754, 283
+  size: 100, 94
+  orig: 100, 94
+  offset: 0, 0
+  index: -1
+andi2
+  rotate: true
+  xy: 754, 181
+  size: 100, 94
+  orig: 100, 94
+  offset: 0, 0
+  index: -1
+ball_1
+  rotate: false
+  xy: 0, 0
+  size: 512, 512
+  orig: 512, 512
+  offset: 0, 0
+  index: -1
+sucai_1
+  rotate: false
+  xy: 514, 256
+  size: 238, 256
+  orig: 238, 412
+  offset: 0, 0
+  index: -1
+sucai_2
+  rotate: false
+  xy: 514, 2
+  size: 238, 252
+  orig: 238, 412
+  offset: 0, 0
+  index: -1
+sucai_3
+  rotate: true
+  xy: 754, 385
+  size: 127, 95
+  orig: 238, 412
+  offset: 56, 0
+  index: -1
+sucai_4
+  rotate: false
+  xy: 754, 118
+  size: 91, 61
+  orig: 238, 412
+  offset: 72, 0
+  index: -1
+sucai_5
+  rotate: true
+  xy: 754, 19
+  size: 97, 39
+  orig: 238, 412
+  offset: 71, 2
+  index: -1

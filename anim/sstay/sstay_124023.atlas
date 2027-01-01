@@ -1,0 +1,131 @@
+sstay_124023.png
+size: 917,1035
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zoulucao1
+  rotate: true
+  xy: 817, 2
+  size: 74, 55
+  orig: 74, 55
+  offset: 0, 0
+  index: -1
+zoulucao10
+  rotate: true
+  xy: 2, 8
+  size: 24, 32
+  orig: 24, 32
+  offset: 0, 0
+  index: -1
+zoulucao11
+  rotate: false
+  xy: 407, 231
+  size: 27, 34
+  orig: 27, 34
+  offset: 0, 0
+  index: -1
+zoulucao12
+  rotate: false
+  xy: 2, 34
+  size: 403, 309
+  orig: 403, 311
+  offset: 0, 0
+  index: -1
+zoulucao13
+  rotate: true
+  xy: 691, 734
+  size: 39, 48
+  orig: 39, 48
+  offset: 0, 0
+  index: -1
+zoulucao14
+  rotate: false
+  xy: 691, 231
+  size: 124, 94
+  orig: 124, 94
+  offset: 0, 0
+  index: -1
+zoulucao15
+  rotate: true
+  xy: 691, 695
+  size: 37, 40
+  orig: 37, 40
+  offset: 0, 0
+  index: -1
+zoulucao16
+  rotate: false
+  xy: 817, 78
+  size: 91, 108
+  orig: 91, 108
+  offset: 0, 0
+  index: -1
+zoulucao17
+  rotate: false
+  xy: 2, 775
+  size: 738, 258
+  orig: 738, 609
+  offset: 0, 0
+  index: -1
+zoulucao18
+  rotate: false
+  xy: 817, 188
+  size: 82, 137
+  orig: 86, 137
+  offset: 4, 0
+  index: -1
+zoulucao2
+  rotate: true
+  xy: 407, 267
+  size: 76, 28
+  orig: 76, 28
+  offset: 0, 0
+  index: -1
+zoulucao3
+  rotate: false
+  xy: 2, 345
+  size: 433, 428
+  orig: 457, 430
+  offset: 0, 2
+  index: -1
+zoulucao4
+  rotate: false
+  xy: 742, 644
+  size: 173, 389
+  orig: 173, 389
+  offset: 0, 0
+  index: -1
+zoulucao5
+  rotate: false
+  xy: 691, 327
+  size: 150, 315
+  orig: 150, 315
+  offset: 0, 0
+  index: -1
+zoulucao6
+  rotate: true
+  xy: 437, 248
+  size: 525, 252
+  orig: 525, 252
+  offset: 0, 0
+  index: -1
+zoulucao7
+  rotate: false
+  xy: 407, 28
+  size: 408, 201
+  orig: 618, 201
+  offset: 210, 0
+  index: -1
+zoulucao8
+  rotate: true
+  xy: 36, 2
+  size: 30, 25
+  orig: 30, 25
+  offset: 0, 0
+  index: -1
+zoulucao9
+  rotate: true
+  xy: 63, 6
+  size: 26, 24
+  orig: 26, 24
+  offset: 0, 0
+  index: -1

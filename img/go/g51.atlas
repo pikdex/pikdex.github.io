@@ -1,0 +1,145 @@
+g51.webp
+size: 446,521
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_hair
+  rotate: true
+  xy: 378, 56
+  size: 28, 41
+  orig: 28, 43
+  offset: 0, 2
+  index: -1
+PKQ_L_erduo
+  rotate: true
+  xy: 141, 17
+  size: 35, 55
+  orig: 35, 55
+  offset: 0, 0
+  index: -1
+PKQ_R_armsA
+  rotate: true
+  xy: 356, 270
+  size: 54, 33
+  orig: 54, 33
+  offset: 0, 0
+  index: -1
+PKQ_R_erduo
+  rotate: false
+  xy: 368, 86
+  size: 65, 23
+  orig: 65, 23
+  offset: 0, 0
+  index: -1
+PKQ_body
+  rotate: false
+  xy: 252, 267
+  size: 102, 101
+  orig: 102, 101
+  offset: 0, 0
+  index: -1
+PKQ_head
+  rotate: false
+  xy: 354, 171
+  size: 74, 94
+  orig: 74, 94
+  offset: 0, 0
+  index: -1
+PKQ_weiba
+  rotate: false
+  xy: 2, 2
+  size: 82, 50
+  orig: 82, 50
+  offset: 0, 0
+  index: -1
+PKQty
+  rotate: false
+  xy: 391, 296
+  size: 53, 28
+  orig: 53, 28
+  offset: 0, 0
+  index: -1
+xiaozhi_L_foot
+  rotate: true
+  xy: 368, 111
+  size: 58, 65
+  orig: 58, 66
+  offset: 0, 0
+  index: -1
+xiaozhi_L_legA
+  rotate: false
+  xy: 361, 326
+  size: 81, 193
+  orig: 81, 193
+  offset: 0, 0
+  index: -1
+xiaozhi_R_armsA
+  rotate: false
+  xy: 286, 71
+  size: 80, 91
+  orig: 80, 91
+  offset: 0, 0
+  index: -1
+xiaozhi_R_foot
+  rotate: false
+  xy: 198, 3
+  size: 88, 65
+  orig: 88, 65
+  offset: 0, 0
+  index: -1
+xiaozhi_R_legA
+  rotate: false
+  xy: 181, 146
+  size: 69, 222
+  orig: 69, 222
+  offset: 0, 0
+  index: -1
+xiaozhi_body
+  rotate: true
+  xy: 181, 370
+  size: 149, 178
+  orig: 149, 178
+  offset: 0, 0
+  index: -1
+xiaozhi_head
+  rotate: true
+  xy: 252, 164
+  size: 101, 100
+  orig: 101, 100
+  offset: 0, 0
+  index: -1
+xiaozhi_hip
+  rotate: false
+  xy: 288, 6
+  size: 88, 63
+  orig: 91, 64
+  offset: 0, 1
+  index: -1
+xiaozhi_maozi
+  rotate: false
+  xy: 181, 70
+  size: 103, 74
+  orig: 104, 74
+  offset: 1, 0
+  index: -1
+xiaozhi_yanbai
+  rotate: false
+  xy: 86, 12
+  size: 53, 40
+  orig: 53, 40
+  offset: 0, 0
+  index: -1
+xiaozhi_yanzhu
+  rotate: false
+  xy: 391, 267
+  size: 41, 27
+  orig: 41, 27
+  offset: 0, 0
+  index: -1
+xiaozhi_yz
+  rotate: true
+  xy: 2, 54
+  size: 465, 177
+  orig: 465, 177
+  offset: 0, 0
+  index: -1

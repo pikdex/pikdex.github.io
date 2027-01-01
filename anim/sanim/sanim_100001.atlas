@@ -1,0 +1,54 @@
+sanim_100001.png
+size: 142,36
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+L_eyes
+  rotate: false
+  xy: 135, 17
+  size: 3, 3
+  orig: 3, 3
+  offset: 0, 0
+  index: -1
+R_eyes
+  rotate: false
+  xy: 135, 17
+  size: 3, 3
+  orig: 3, 3
+  offset: 0, 0
+  index: -1
+L_hand
+  rotate: false
+  xy: 124, 24
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+R_hand
+  rotate: false
+  xy: 124, 11
+  size: 9, 11
+  orig: 9, 11
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 84, 2
+  size: 38, 32
+  orig: 38, 32
+  offset: 0, 0
+  index: -1
+mouth
+  rotate: true
+  xy: 136, 22
+  size: 12, 4
+  orig: 12, 4
+  offset: 0, 0
+  index: -1
+yinying
+  rotate: false
+  xy: 2, 7
+  size: 80, 27
+  orig: 80, 27
+  offset: 0, 0
+  index: -1

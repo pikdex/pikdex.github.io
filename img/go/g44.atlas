@@ -1,0 +1,89 @@
+g44.webp
+size: 279,279
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+KBS_L_erduo
+  rotate: false
+  xy: 263, 178
+  size: 14, 12
+  orig: 14, 13
+  offset: 0, 0
+  index: -1
+KBS_L_foot
+  rotate: false
+  xy: 183, 10
+  size: 34, 59
+  orig: 34, 59
+  offset: 0, 0
+  index: -1
+KBS_L_hand
+  rotate: true
+  xy: 247, 229
+  size: 48, 29
+  orig: 48, 29
+  offset: 0, 0
+  index: -1
+KBS_L_hand_yz
+  rotate: true
+  xy: 247, 153
+  size: 37, 14
+  orig: 37, 14
+  offset: 0, 0
+  index: -1
+KBS_R_arms
+  rotate: true
+  xy: 136, 71
+  size: 43, 81
+  orig: 43, 81
+  offset: 0, 0
+  index: -1
+KBS_R_erduo
+  rotate: false
+  xy: 247, 112
+  size: 20, 19
+  orig: 20, 19
+  offset: 0, 0
+  index: -1
+KBS_R_foot
+  rotate: false
+  xy: 136, 9
+  size: 45, 60
+  orig: 45, 60
+  offset: 0, 0
+  index: -1
+KBS_body
+  rotate: false
+  xy: 2, 5
+  size: 132, 109
+  orig: 132, 109
+  offset: 0, 0
+  index: -1
+KBS_head
+  rotate: true
+  xy: 219, 47
+  size: 63, 49
+  orig: 64, 49
+  offset: 1, 0
+  index: -1
+KBS_paopao
+  rotate: false
+  xy: 247, 192
+  size: 29, 35
+  orig: 29, 35
+  offset: 0, 0
+  index: -1
+KBS_zui
+  rotate: false
+  xy: 247, 133
+  size: 27, 18
+  orig: 27, 18
+  offset: 0, 0
+  index: -1
+KBSshu
+  rotate: false
+  xy: 2, 116
+  size: 243, 161
+  orig: 243, 161
+  offset: 0, 0
+  index: -1

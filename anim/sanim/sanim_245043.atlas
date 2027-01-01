@@ -1,0 +1,159 @@
+sanim_245043.png
+size: 110,439
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_01
+  rotate: true
+  xy: 97, 156
+  size: 13, 10
+  orig: 13, 10
+  offset: 0, 0
+  index: -1
+1_02
+  rotate: false
+  xy: 61, 5
+  size: 11, 8
+  orig: 11, 8
+  offset: 0, 0
+  index: -1
+1_03_1
+  rotate: true
+  xy: 2, 98
+  size: 40, 41
+  orig: 40, 41
+  offset: 0, 0
+  index: -1
+1_03_2
+  rotate: true
+  xy: 45, 57
+  size: 40, 41
+  orig: 40, 41
+  offset: 0, 0
+  index: -1
+1_03_3
+  rotate: true
+  xy: 2, 56
+  size: 40, 41
+  orig: 40, 41
+  offset: 0, 0
+  index: -1
+1_03_4
+  rotate: true
+  xy: 45, 15
+  size: 40, 41
+  orig: 40, 41
+  offset: 0, 0
+  index: -1
+1_03_5
+  rotate: true
+  xy: 2, 14
+  size: 40, 41
+  orig: 40, 41
+  offset: 0, 0
+  index: -1
+1_04
+  rotate: false
+  xy: 45, 5
+  size: 14, 8
+  orig: 14, 8
+  offset: 0, 0
+  index: -1
+1_05
+  rotate: true
+  xy: 97, 171
+  size: 12, 11
+  orig: 12, 11
+  offset: 0, 0
+  index: -1
+1_06
+  rotate: true
+  xy: 88, 34
+  size: 27, 20
+  orig: 27, 20
+  offset: 0, 0
+  index: -1
+2_01
+  rotate: false
+  xy: 88, 2
+  size: 14, 12
+  orig: 14, 12
+  offset: 0, 0
+  index: -1
+2_02
+  rotate: true
+  xy: 88, 16
+  size: 16, 18
+  orig: 16, 18
+  offset: 0, 0
+  index: -1
+2_03_1
+  rotate: false
+  xy: 54, 142
+  size: 41, 41
+  orig: 41, 41
+  offset: 0, 0
+  index: -1
+2_03_2
+  rotate: false
+  xy: 2, 140
+  size: 41, 41
+  orig: 41, 41
+  offset: 0, 0
+  index: -1
+2_03_3
+  rotate: false
+  xy: 45, 99
+  size: 41, 41
+  orig: 41, 41
+  offset: 0, 0
+  index: -1
+2_04
+  rotate: true
+  xy: 97, 136
+  size: 18, 7
+  orig: 18, 7
+  offset: 0, 0
+  index: -1
+2_05
+  rotate: false
+  xy: 74, 4
+  size: 9, 9
+  orig: 9, 9
+  offset: 0, 0
+  index: -1
+chase/quan1/quan1_0
+  rotate: true
+  xy: 2, 309
+  size: 128, 52
+  orig: 300, 300
+  offset: 82, 122
+  index: -1
+chase/quan1/quan1_1
+  rotate: true
+  xy: 56, 309
+  size: 128, 52
+  orig: 300, 300
+  offset: 82, 122
+  index: -1
+chase/quan1/quan1_2
+  rotate: true
+  xy: 54, 185
+  size: 122, 50
+  orig: 300, 300
+  offset: 85, 123
+  index: -1
+chase/quan1/quan1_3
+  rotate: true
+  xy: 2, 183
+  size: 124, 50
+  orig: 300, 300
+  offset: 84, 123
+  index: -1
+yinying
+  rotate: true
+  xy: 88, 63
+  size: 71, 20
+  orig: 80, 27
+  offset: 5, 3
+  index: -1

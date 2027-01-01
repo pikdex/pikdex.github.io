@@ -1,0 +1,173 @@
+sstay_115041.png
+size: 1618,380
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+CYB_bady
+  rotate: true
+  xy: 1030, 85
+  size: 204, 313
+  orig: 204, 365
+  offset: 0, 52
+  index: -1
+CYB_congpi1
+  rotate: false
+  xy: 1345, 135
+  size: 103, 139
+  orig: 103, 139
+  offset: 0, 0
+  index: -1
+CYB_congpi2
+  rotate: true
+  xy: 1541, 54
+  size: 92, 65
+  orig: 92, 65
+  offset: 0, 0
+  index: -1
+CYB_congpi3
+  rotate: false
+  xy: 1541, 291
+  size: 75, 87
+  orig: 75, 87
+  offset: 0, 0
+  index: -1
+CYB_dun
+  rotate: true
+  xy: 547, 54
+  size: 235, 481
+  orig: 247, 481
+  offset: 12, 0
+  index: -1
+CYB_eye
+  rotate: false
+  xy: 776, 32
+  size: 115, 20
+  orig: 115, 20
+  offset: 0, 0
+  index: -1
+CYB_jianbing
+  rotate: true
+  xy: 547, 291
+  size: 87, 819
+  orig: 87, 819
+  offset: 0, 0
+  index: -1
+CYB_jianwei
+  rotate: false
+  xy: 1345, 27
+  size: 110, 106
+  orig: 110, 106
+  offset: 0, 0
+  index: -1
+CYB_jiao-L
+  rotate: false
+  xy: 1457, 50
+  size: 82, 96
+  orig: 82, 96
+  offset: 0, 0
+  index: -1
+CYB_jiao-R
+  rotate: false
+  xy: 1151, 7
+  size: 98, 76
+  orig: 98, 76
+  offset: 0, 0
+  index: -1
+CYB_meimao
+  rotate: false
+  xy: 547, 3
+  size: 119, 49
+  orig: 119, 49
+  offset: 0, 0
+  index: -1
+CYB_shou-L1
+  rotate: true
+  xy: 1368, 276
+  size: 102, 171
+  orig: 102, 171
+  offset: 0, 0
+  index: -1
+CYB_shou-R
+  rotate: true
+  xy: 1450, 148
+  size: 126, 104
+  orig: 126, 104
+  offset: 0, 0
+  index: -1
+CYB_shou-R1
+  rotate: true
+  xy: 1457, 14
+  size: 34, 55
+  orig: 34, 55
+  offset: 0, 0
+  index: -1
+CYB_shou-R2
+  rotate: true
+  xy: 893, 8
+  size: 44, 52
+  orig: 44, 52
+  offset: 0, 0
+  index: -1
+CYB_shou-R3
+  rotate: false
+  xy: 1251, 16
+  size: 44, 67
+  orig: 44, 69
+  offset: 0, 2
+  index: -1
+CYB_shou-R4
+  rotate: false
+  xy: 1297, 18
+  size: 37, 65
+  orig: 37, 65
+  offset: 0, 0
+  index: -1
+CYB_toumao1
+  rotate: true
+  xy: 668, 2
+  size: 50, 106
+  orig: 67, 106
+  offset: 17, 0
+  index: -1
+CYB_toumao2
+  rotate: true
+  xy: 1030, 26
+  size: 57, 119
+  orig: 57, 119
+  offset: 0, 0
+  index: -1
+CYB_xiongmao1
+  rotate: false
+  xy: 776, 7
+  size: 45, 23
+  orig: 45, 23
+  offset: 0, 0
+  index: -1
+CYB_xiongmao2
+  rotate: false
+  xy: 947, 15
+  size: 38, 37
+  orig: 38, 37
+  offset: 0, 0
+  index: -1
+CYB_xiongmao3
+  rotate: false
+  xy: 987, 15
+  size: 21, 37
+  orig: 21, 37
+  offset: 0, 0
+  index: -1
+CYB_yinzi
+  rotate: false
+  xy: 2, 12
+  size: 543, 366
+  orig: 543, 366
+  offset: 0, 0
+  index: -1
+CYB_zui
+  rotate: true
+  xy: 1556, 148
+  size: 141, 59
+  orig: 141, 59
+  offset: 0, 0
+  index: -1

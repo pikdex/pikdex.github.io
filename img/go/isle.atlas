@@ -1,0 +1,89 @@
+isle.webp
+size: 994,994
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+DAO_A
+  rotate: false
+  xy: 0, 629
+  size: 303, 365
+  orig: 303, 365
+  offset: 0, 0
+  index: -1
+DAO_A_shui
+  rotate: true
+  xy: 622, 701
+  size: 293, 207
+  orig: 293, 216
+  offset: 0, 9
+  index: -1
+DAO_A_yy
+  rotate: true
+  xy: 318, 360
+  size: 308, 246
+  orig: 308, 246
+  offset: 0, 0
+  index: -1
+DAO_B
+  rotate: false
+  xy: 0, 0
+  size: 327, 296
+  orig: 327, 296
+  offset: 0, 0
+  index: -1
+DAO_B_shui
+  rotate: true
+  xy: 787, 381
+  size: 318, 166
+  orig: 321, 166
+  offset: 3, 0
+  index: -1
+DAO_B_yy
+  rotate: true
+  xy: 761, 85
+  size: 287, 220
+  orig: 287, 220
+  offset: 0, 0
+  index: -1
+DAO_C
+  rotate: true
+  xy: 0, 298
+  size: 329, 316
+  orig: 329, 316
+  offset: 0, 0
+  index: -1
+DAO_C_shui
+  rotate: true
+  xy: 566, 374
+  size: 294, 219
+  orig: 304, 222
+  offset: 0, 3
+  index: -1
+DAO_C_yy
+  rotate: true
+  xy: 329, 45
+  size: 313, 216
+  orig: 313, 216
+  offset: 0, 0
+  index: -1
+DAO_D
+  rotate: false
+  xy: 305, 670
+  size: 315, 324
+  orig: 315, 324
+  offset: 0, 0
+  index: -1
+DAO_D_shui
+  rotate: true
+  xy: 831, 701
+  size: 293, 157
+  orig: 293, 157
+  offset: 0, 0
+  index: -1
+DAO_D_yy
+  rotate: true
+  xy: 547, 41
+  size: 317, 212
+  orig: 317, 212
+  offset: 0, 0
+  index: -1

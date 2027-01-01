@@ -1,0 +1,152 @@
+g423.webp
+size: 269,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/Xx_1
+  rotate: true
+  xy: 2, 96
+  size: 60, 59
+  orig: 75, 75
+  offset: 7, 8
+  index: -1
+images/uiheadlineexpress_1
+  rotate: false
+  xy: 2, 158
+  size: 72, 109
+  orig: 72, 109
+  offset: 0, 0
+  index: -1
+images/yx_saoguang_01
+  rotate: false
+  xy: 122, 127
+  size: 13, 31
+  orig: 37, 56
+  offset: 0, 24
+  index: -1
+images/yx_saoguang_02
+  rotate: false
+  xy: 44, 3
+  size: 15, 33
+  orig: 37, 56
+  offset: 0, 23
+  index: -1
+images/yx_saoguang_03
+  rotate: false
+  xy: 24, 2
+  size: 18, 34
+  orig: 37, 56
+  offset: 0, 22
+  index: -1
+images/yx_saoguang_04
+  rotate: false
+  xy: 2, 2
+  size: 20, 34
+  orig: 37, 56
+  offset: 0, 22
+  index: -1
+images/yx_saoguang_05
+  rotate: false
+  xy: 97, 52
+  size: 22, 48
+  orig: 37, 56
+  offset: 0, 8
+  index: -1
+images/yx_saoguang_06
+  rotate: false
+  xy: 95, 102
+  size: 25, 55
+  orig: 37, 56
+  offset: 0, 1
+  index: -1
+images/yx_saoguang_07
+  rotate: false
+  xy: 68, 42
+  size: 27, 56
+  orig: 37, 56
+  offset: 0, 0
+  index: -1
+images/yx_saoguang_08
+  rotate: false
+  xy: 63, 100
+  size: 30, 56
+  orig: 37, 56
+  offset: 0, 0
+  index: -1
+images/yx_saoguang_09
+  rotate: false
+  xy: 2, 38
+  size: 31, 56
+  orig: 37, 56
+  offset: 1, 0
+  index: -1
+images/yx_saoguang_10
+  rotate: false
+  xy: 35, 38
+  size: 31, 56
+  orig: 37, 56
+  offset: 3, 0
+  index: -1
+images/yx_saoguang_11
+  rotate: true
+  xy: 61, 5
+  size: 31, 55
+  orig: 37, 56
+  offset: 6, 0
+  index: -1
+images/yx_saoguang_12
+  rotate: false
+  xy: 76, 212
+  size: 29, 55
+  orig: 37, 56
+  offset: 8, 0
+  index: -1
+images/yx_saoguang_13
+  rotate: false
+  xy: 107, 214
+  size: 26, 53
+  orig: 37, 56
+  offset: 11, 0
+  index: -1
+images/yx_saoguang_14
+  rotate: false
+  xy: 76, 159
+  size: 23, 51
+  orig: 37, 56
+  offset: 14, 0
+  index: -1
+images/yx_saoguang_15
+  rotate: false
+  xy: 101, 160
+  size: 23, 50
+  orig: 37, 56
+  offset: 14, 0
+  index: -1
+images/yx_saoguang_16
+  rotate: false
+  xy: 121, 52
+  size: 22, 48
+  orig: 37, 56
+  offset: 15, 0
+  index: -1
+images/yx_saoguang_17
+  rotate: false
+  xy: 124, 4
+  size: 19, 46
+  orig: 37, 56
+  offset: 18, 1
+  index: -1
+images/yx_saoguang_18
+  rotate: true
+  xy: 122, 112
+  size: 13, 27
+  orig: 37, 56
+  offset: 24, 18
+  index: -1
+images/yx_saoguang_19
+  rotate: true
+  xy: 97, 40
+  size: 10, 25
+  orig: 37, 56
+  offset: 27, 19
+  index: -1

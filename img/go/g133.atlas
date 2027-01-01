@@ -1,0 +1,75 @@
+g133.webp
+size: 523,523
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Xx_1
+  rotate: false
+  xy: 2, 134
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+cs
+  rotate: false
+  xy: 241, 178
+  size: 234, 148
+  orig: 234, 148
+  offset: 0, 0
+  index: -1
+gezi
+  rotate: true
+  xy: 2, 2
+  size: 130, 131
+  orig: 132, 133
+  offset: 1, 1
+  index: -1
+guang_1
+  rotate: false
+  xy: 154, 218
+  size: 77, 66
+  orig: 256, 256
+  offset: 90, 95
+  index: -1
+guang_3
+  rotate: false
+  xy: 2, 286
+  size: 237, 235
+  orig: 256, 256
+  offset: 12, 11
+  index: -1
+guang_4
+  rotate: false
+  xy: 224, 28
+  size: 147, 148
+  orig: 160, 160
+  offset: 6, 6
+  index: -1
+liefeng_1
+  rotate: true
+  xy: 154, 152
+  size: 64, 68
+  orig: 300, 300
+  offset: 117, 126
+  index: -1
+liefeng_2
+  rotate: true
+  xy: 373, 35
+  size: 141, 146
+  orig: 300, 300
+  offset: 79, 86
+  index: -1
+liefeng_3
+  rotate: true
+  xy: 241, 328
+  size: 193, 227
+  orig: 300, 300
+  offset: 58, 44
+  index: -1
+lizi
+  rotate: true
+  xy: 154, 92
+  size: 58, 59
+  orig: 100, 97
+  offset: 21, 19
+  index: -1

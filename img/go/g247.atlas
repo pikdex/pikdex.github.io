@@ -1,0 +1,33 @@
+g247.webp
+size: 573,573
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_01
+  rotate: false
+  xy: 2, 110
+  size: 321, 461
+  orig: 322, 461
+  offset: 0, 0
+  index: -1
+1_02
+  rotate: false
+  xy: 2, 26
+  size: 120, 82
+  orig: 120, 82
+  offset: 0, 0
+  index: -1
+1_03
+  rotate: true
+  xy: 325, 29
+  size: 251, 238
+  orig: 383, 411
+  offset: 0, 0
+  index: -1
+1_04
+  rotate: true
+  xy: 325, 282
+  size: 289, 246
+  orig: 298, 259
+  offset: 9, 0
+  index: -1

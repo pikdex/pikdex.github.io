@@ -1,0 +1,82 @@
+g45.webp
+size: 328,328
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+YDS_shenti1
+  rotate: false
+  xy: 260, 2
+  size: 37, 324
+  orig: 37, 324
+  offset: 0, 0
+  index: -1
+YDS_shenti2
+  rotate: true
+  xy: 2, 117
+  size: 70, 106
+  orig: 70, 106
+  offset: 0, 0
+  index: -1
+YDS_tou1
+  rotate: true
+  xy: 206, 21
+  size: 45, 51
+  orig: 45, 51
+  offset: 0, 0
+  index: -1
+YDS_tou2
+  rotate: true
+  xy: 52, 73
+  size: 42, 47
+  orig: 42, 47
+  offset: 0, 0
+  index: -1
+YDS_tou3
+  rotate: true
+  xy: 2, 73
+  size: 42, 48
+  orig: 42, 48
+  offset: 0, 0
+  index: -1
+YDS_tou4
+  rotate: false
+  xy: 2, 189
+  size: 256, 137
+  orig: 256, 137
+  offset: 0, 0
+  index: -1
+YDS_tui1
+  rotate: false
+  xy: 210, 126
+  size: 42, 61
+  orig: 42, 61
+  offset: 0, 0
+  index: -1
+YDS_tui2
+  rotate: false
+  xy: 210, 68
+  size: 45, 56
+  orig: 45, 56
+  offset: 0, 0
+  index: -1
+YDS_weiba1
+  rotate: false
+  xy: 181, 64
+  size: 23, 58
+  orig: 23, 58
+  offset: 0, 0
+  index: -1
+YDS_weiba2
+  rotate: false
+  xy: 110, 72
+  size: 69, 50
+  orig: 69, 50
+  offset: 0, 0
+  index: -1
+yedanshu_yy
+  rotate: false
+  xy: 110, 124
+  size: 98, 63
+  orig: 100, 85
+  offset: 2, 0
+  index: -1

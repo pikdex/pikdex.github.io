@@ -1,0 +1,46 @@
+"use strict";
+const nrm = s => String(s || "").toLowerCase().replace(/ё/g, "е").replace(/[ыій]/g, "и").replace(/э/g, "е").replace(/[^a-zа-я0-9]+/g, "").replace(/(.)\1+/g, "$1");
+function near(a, b, k) { if (Math.abs(a.length - b.length) > k) return false; let p = Array.from({length: b.length + 1}, (_, i) => i); for (let i = 1; i <= a.length; i++) { const c = [i]; for (let j = 1; j <= b.length; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); p = c; } return p[b.length] <= k; }
+function hit(text, q) { const Q = nrm(q); if (!Q) return 0; const W = String(text).split(/[\s,/()«»:.-]+/).map(nrm).filter(Boolean), all = nrm(text); if (all.startsWith(Q) || W.some(w => w.startsWith(Q))) return 3; if (Q.length > 2 && all.includes(Q)) return 2; const k = Q.length >= 7 ? 2 : Q.length >= 4 ? 1 : 0; return k && W.concat(all).some(w => near(w, Q, k) || (w.length > Q.length && near(w.slice(0, Q.length), Q, k))) ? 1 : 0; }
+const ALSO = {mewtwo: "Мьюту X Мьюту Y Мега-Мьюту мюту mewtwo", charizard: "Мега-Чаризард X", kyogre: "Первобытный Кайогр", groudon: "Первобытный Граудон", rayquaza: "Мега-Рейкваза", giratina: "Исходная", dialga: "Исходная", palkia: "Исходная", zacian: "волк собака меч", zamazenta: "волк собака щит"};
+const monHit = (m, q) => Math.max(hit(`${m.ru} ${m.name} ${ALSO[m.id] || ""}`, q), hit(`${m.role || ""} ${/поддержка/.test(m.role) ? "лекарь хилер" : ""} ${(m.types || []).join(" ")} ${m.faction || ""}`, q) === 3 ? 2 : 0);
+let PAGES = () => [["tower", "Башня Небожителя", "общий уровень, предел, ячейки, дом душ, общая комната"], ["nightmare", "Кошмар", "кубики, фонарики, даркрай"], ["coronet", "Гора Корони и тера-рейды", "три команды"], ["bosses", "Боссы", "этернатус, этернамакс, рейкваза, мяут, терапагос, руины соласеона, босс гильдии"], ["pvp", "PvP", "турнир, лига, чемпионат, рейтинг, арена, звездное пришествие"], ["open", "Что когда открывается", "обсерватория, метро, боевой замок, рыбалка, севии, острова, титулы, уровни, режимы"], ["start", "Новичку", "кого качать, с чего начать, советы, ошибки"], ["events", "Универмаг и все магазины", "универмаг, магазин, скидки, что купить, обязательное, золото, конфеты, камни эволюции, где взять, купить, события, осколки, копии, монеты"], ["catch", "Ловля", "гача, ультрабол, покебол, сафари, крутки, призыв, шары, болы, шансы, гарантия"], ["swap", "Красные нити", "дитто, обмен, замена покемона"], ["cave", "Пещера", "матрешки"], ["museum", "Музей матрёшек", "наборы, полки"], ["donate", "Донат", "алмазы, паки, пропуска, вип, привилегии"], ["stars", "Звёзды", "камень эволюции, сколько копий, прокачка, копии, цена, ультра-луна, ультра-солнце, абсолютная луна, абсолютное солнце, фаза луны, полная луна, фулл луна, солнце, z-кристалл"], ["nature", "Натура", "характер"], ["effort", "Усердие", "очки усердия"], ["gene", "Модификация", "гены, генная"], ["mega", "Мега и формы", "первобытные, исходные"], ["paradox", "Парадоксы и квикбол", "квикбол"], ["skins", "Облики", "скины, формы"], ["squad", "Мой отряд", "калькулятор"], ["start", "Новичку", "с чего начать, советы"], ["teams", "Команды по этапам", "составы, неделя"], ["compare", "Сравнить двух", "кого выбрать"], ["stories", "Истории", "сюжет"]];
+let GIX = null; const gearIx = () => GIX || (GIX = Object.keys(GT).flatMap(k => { try { return gearList(k).map((x, n) => [`gear/${k}/${n}`, x.n, GT[k], x.big ? "" : x.img]); } catch (e) { return []; } }));
+findHtml = q => { q = q.trim(); if (!q) return "";
+  const M = D.mons.filter(noBoss).map(m => [m, monHit(m, q)]).filter(x => x[1]), mx = Math.max(0, ...M.map(x => x[1])), mon = M.filter(x => x[1] === mx || x[1] > 1).sort((a, b) => b[1] - a[1]).slice(0, 5);
+  const P = PAGES().map(([h, t, w]) => [h, t, Math.max(hit(t, q), hit(w, q))]).concat(Object.keys(GT).map(k => ["gear/" + k, GT[k], hit(GT[k], q)])).filter(x => x[2]).sort((a, b) => b[2] - a[2]).slice(0, 4), I = nrm(q).length > 2 ? gearIx().map(x => [...x, hit(x[1], q)]).filter(x => x[4] > 1).sort((a, b) => b[4] - a[4]).slice(0, 4) : [];
+  const top = Math.max(mx, ...P.map(x => x[2]), 0), mh = mon.filter(x => x[1] === top || x[1] > 1).map(([m]) => `<a href="#/mon/${m.id}" style="--c:${col(m)}"><img src="${face(m)}" alt=""><b>${esc(m.ru)}<small>${esc(m.role || "")}</small></b>${chip(m)}</a>`), ph = P.filter(x => x[2] === top || x[2] > 1).map(([h, t]) => `<a class="pg" href="#/${h}"><i aria-hidden="true">›</i><b>${esc(t)}<small>раздел</small></b></a>`), ih = I.map(([h, t, g, img]) => `<a class="pg" href="#/${h}">${img ? `<img src="${img}" alt="">` : "<i>›</i>"}<b>${esc(t)}<small>${esc(g)}</small></b></a>`);
+  const pf = P.length && P[0][2] >= mx, L = (pf ? [...ph, ...mh, ...ih] : [...mh, ...ph, ...ih]).slice(0, 7);
+  return L.join("") || `<p>Ничего не нашлось. Попробуй имя покемона, тип, роль или раздел: «башня», «плиты», «донат».</p>`; };
+
+const DAYL = [
+  ["ball", "Бесплатные ловли", 0, "весь день", 1, "catch", "Покебол и ультра-бол раз в сутки"],
+  ["night", "Кошмар: синие кубики", 0, "в 0:00 и в 12:00", 20, "nightmare", "По 5 штук, копится не больше 20"],
+  ["guild", "Босс гильдии", 0, "с 0:00 до 12:00", 0, "bosses", "Пять попыток, нужна гильдия 3 уровня"],
+  ["cup", "Турнир, матч на очки", 0, "до 21:00", 15, "pvp", "Три бесплатные попытки"],
+  ["ray", "Испытание Рейквазы", 0, "весь день", 40, "bosses", "Удержи место и титул"],
+  ["cave", "Пещера", 0, "до 0:00", 50, "cave", "Попытки сгорают в полночь"],
+  ["ruin", "Руины Соласеона", 0, "итоги в 12:00", 60, "bosses", "Награда за урон и последний удар"],
+  ["calm", "Безмятежная серия", 0, "до 23:00", 65, "pvp", "Одна попытка, до 20 побед"],
+  ["world", "Матч мирового рейтинга", 0, "до 23:30", 95, "pvp", "Три бесплатные попытки"],
+  ["raid", "Тера-рейды", 0, "до 0:00", 120, "coronet", "Забери награды до полуночи"],
+  ["eter", "Этернатус", [2, 4, 6], "до 22:00", 50, "bosses", "Две бесплатные попытки"],
+  ["gw", "Соревнования гильдий", [1, 3, 5], "с 12:00", 0, "pvp", "Две попытки, договорись с гильдией"],
+  ["def", "Оборонительный бой", [1, 2, 3, 4, 5], {1: "с 5:00", 5: "до 23:00"}, 50, "pvp", "Отражения пяти лучших"],
+  ["king", "Звёздное пришествие", [1, 2, 3, 4], {1: "с 12:00", 4: "до 22:00"}, 130, "pvp", "Награда за этаж в 22:00"],
+  ["wc", "Чемпионат мира", [2, 3, 4, 5, 6], {6: "до 23:00"}, 0, "pvp", "С 77-го дня сервера"],
+  ["sign", "Запись на Сбор лиги", [5], "до 24:00", 75, "pvp", "Не запишешься, останутся только ставки"],
+  ["lig", "Сбор лиги", [6, 7], {7: "итоги в 20:00"}, 75, "pvp", "Сервер против сервера"],
+  ["star", "Матч звёздных команд", [5, 6, 7], {7: "до 23:00"}, 75, "pvp", "Попытка раз в 2 часа"],
+  ["sevi", "Острова Севии", 0, "весь день", 27, "open", "До 30 этапов в день"],
+  ["arena", "Бой на Арене", 0, "итоги в 0:00", 0, "pvp", "Награда за место каждую полночь"],
+  ["obs", "Защита обсерватории", 0, {1: "с 5:00", 7: "до 22:00"}, 110, "open", "Считаются только звёзды"]];
+const LASTS = {7: "Последний день недели: в 23:00 закрываются Кошмар и Матч звёздных команд, в 22:00 Защита обсерватории.", 4: "Последний день Звёздного пришествия, до 22:00.", 1: "Новая неделя: в 5:00 снова открывается Кошмар, этажи откатились."};
+const wday = () => new Date().getDay() || 7, dkey = () => new Date().toDateString(), doneGet = () => { try { const x = JSON.parse(store.get("pk-done") || "{}"); return x.d === dkey() ? x.l : []; } catch (e) { return []; } };
+const dayT = x => typeof x[3] === "string" ? x[3] : x[3][wday()] || "весь день", gone = x => { const m = /(?:^|\s)(?:до|итоги в) (\d+):(\d+)/.exec(dayT(x)), d = new Date(); return !!m && +m[1] > 0 && d.getHours() * 60 + d.getMinutes() >= m[1] * 60 + +m[2]; };
+function todayHtml(short) { const w = wday(), dn = doneGet(), L = DAYL.filter(x => (!x[2] || x[2].includes(w))).sort((a, b) => gone(a) - gone(b) || !!b[2] - !!a[2] || a[4] - b[4]), S = short ? L.filter(x => !dn.includes(x[0])).slice(0, 5) : L;
+  return `<section class="tdy" data-short="${short ? 1 : ""}"><div class="tdh"><h2>Сегодня, ${WDF[w - 1]}</h2><b>${dn.filter(i => L.some(x => x[0] === i)).length} из ${L.length}</b></div>${LASTS[w] && !short ? `<p class="tdl">${LASTS[w]}</p>` : ""}${S.length ? `<ul>${S.map(X => [X, ...X]).map(([X, i, n, d, t, l, h, x]) => `<li class="${dn.includes(i) ? "ok" : ""}${gone(X) ? " gone" : ""}${d ? " rare" : ""}"><button data-td="${i}" role="checkbox" aria-checked="${dn.includes(i)}" aria-label="Сделано: ${n}"></button><a href="#/${h}"><b>${n}</b><small>${x}${!short && l > 1 ? `. С ${l} уровня` : ""}</small></a><span>${gone(X) ? "закрыто" : dayT(X)}</span></li>`).join("")}</ul>` : `<p class="tdl">На сегодня всё сделано.</p>`}${short ? `<p class="none">Время серверное</p><a class="pill" href="#/events">Весь список на сегодня</a>` : `<p class="none">Время серверное, оно может отличаться от твоего. Жёлтая черта: бывает не каждый день.</p>`}</section>`; }
+document.addEventListener("click", e => { const b = e.target.closest && e.target.closest("[data-td]"); if (!b) return; const L = doneGet(), i = b.dataset.td, s = b.closest(".tdy"); store.set("pk-done", JSON.stringify({d: dkey(), l: L.includes(i) ? L.filter(x => x !== i) : L.concat(i)})); s.outerHTML = todayHtml(!!s.dataset.short); });
+
+
+document.addEventListener("keydown", e => { if (e.key === "Escape") { const p = document.querySelector(".pick"); if (p) { (p.closest(".chw") || p).remove(); } } });

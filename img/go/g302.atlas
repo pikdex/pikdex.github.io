@@ -1,0 +1,47 @@
+g302.webp
+size: 638,638
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lihe_a
+  rotate: true
+  xy: 559, 248
+  size: 96, 68
+  orig: 98, 70
+  offset: 1, 1
+  index: -1
+lihe_b
+  rotate: true
+  xy: 559, 542
+  size: 96, 79
+  orig: 98, 81
+  offset: 1, 1
+  index: -1
+lihe_c
+  rotate: true
+  xy: 559, 444
+  size: 96, 79
+  orig: 98, 81
+  offset: 1, 1
+  index: -1
+lihe_d
+  rotate: true
+  xy: 559, 346
+  size: 96, 79
+  orig: 96, 96
+  offset: 0, 8
+  index: -1
+sanguang_008
+  rotate: false
+  xy: 0, 100
+  size: 557, 538
+  orig: 623, 608
+  offset: 35, 35
+  index: -1
+star
+  rotate: false
+  xy: 559, 202
+  size: 42, 44
+  orig: 62, 62
+  offset: 10, 9
+  index: -1

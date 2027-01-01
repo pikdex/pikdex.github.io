@@ -1,0 +1,89 @@
+sbody_1720801.png
+size: 173,76
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cb1
+  rotate: true
+  xy: 84, 33
+  size: 43, 72
+  orig: 43, 72
+  offset: 0, 0
+  index: -1
+cb2
+  rotate: true
+  xy: 0, 29
+  size: 47, 82
+  orig: 47, 82
+  offset: 0, 0
+  index: -1
+jiao1
+  rotate: true
+  xy: 158, 33
+  size: 9, 13
+  orig: 9, 13
+  offset: 0, 0
+  index: -1
+jiao2
+  rotate: false
+  xy: 111, 5
+  size: 8, 13
+  orig: 8, 13
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: true
+  xy: 158, 60
+  size: 16, 15
+  orig: 16, 15
+  offset: 0, 0
+  index: -1
+shou2
+  rotate: false
+  xy: 82, 6
+  size: 12, 12
+  orig: 12, 12
+  offset: 0, 0
+  index: -1
+shou3
+  rotate: false
+  xy: 96, 7
+  size: 13, 11
+  orig: 13, 11
+  offset: 0, 0
+  index: -1
+shou4
+  rotate: false
+  xy: 158, 44
+  size: 13, 14
+  orig: 13, 14
+  offset: 0, 0
+  index: -1
+st
+  rotate: false
+  xy: 149, 10
+  size: 23, 21
+  orig: 23, 21
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 123, 10
+  size: 24, 21
+  orig: 24, 21
+  offset: 0, 0
+  index: -1
+wb
+  rotate: true
+  xy: 84, 20
+  size: 11, 37
+  orig: 11, 37
+  offset: 0, 0
+  index: -1
+yy
+  rotate: false
+  xy: 0, 0
+  size: 80, 27
+  orig: 80, 27
+  offset: 0, 0
+  index: -1

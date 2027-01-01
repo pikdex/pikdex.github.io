@@ -1,0 +1,54 @@
+g331.webp
+size: 550,550
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/g3_00000
+  rotate: false
+  xy: 2, 248
+  size: 300, 300
+  orig: 300, 300
+  offset: 0, 0
+  index: -1
+images/g_00000
+  rotate: true
+  xy: 2, 2
+  size: 244, 248
+  orig: 400, 400
+  offset: 78, 76
+  index: -1
+images/sang
+  rotate: false
+  xy: 252, 46
+  size: 206, 200
+  orig: 232, 232
+  offset: 9, 24
+  index: -1
+images/zs1_00000
+  rotate: true
+  xy: 304, 365
+  size: 71, 74
+  orig: 110, 110
+  offset: 21, 17
+  index: -1
+images/zs1b_00000
+  rotate: false
+  xy: 304, 438
+  size: 110, 110
+  orig: 110, 110
+  offset: 0, 0
+  index: -1
+images/zs2_00000
+  rotate: false
+  xy: 380, 371
+  size: 64, 65
+  orig: 100, 100
+  offset: 19, 18
+  index: -1
+images/zs2b_00000
+  rotate: true
+  xy: 416, 496
+  size: 52, 56
+  orig: 100, 100
+  offset: 24, 22
+  index: -1

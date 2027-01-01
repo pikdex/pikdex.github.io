@@ -1,0 +1,138 @@
+sstay_124032.png
+size: 1913,938
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Yshou
+  rotate: false
+  xy: 1690, 245
+  size: 119, 102
+  orig: 119, 102
+  offset: 0, 0
+  index: -1
+Zshou
+  rotate: false
+  xy: 1690, 131
+  size: 103, 112
+  orig: 103, 112
+  offset: 0, 0
+  index: -1
+biyan
+  rotate: false
+  xy: 1706, 429
+  size: 203, 90
+  orig: 203, 90
+  offset: 0, 0
+  index: -1
+outputs-2/yan_1
+  rotate: false
+  xy: 1353, 702
+  size: 557, 234
+  orig: 680, 252
+  offset: 71, 0
+  index: -1
+outputs-2/yan_2
+  rotate: false
+  xy: 256, 176
+  size: 642, 252
+  orig: 680, 252
+  offset: 29, 0
+  index: -1
+outputs-2/yan_3
+  rotate: false
+  xy: 684, 684
+  size: 667, 252
+  orig: 680, 252
+  offset: 0, 0
+  index: -1
+outputs-2/yan_4
+  rotate: false
+  xy: 2, 684
+  size: 680, 252
+  orig: 680, 252
+  offset: 0, 0
+  index: -1
+outputs-2/yan_5
+  rotate: true
+  xy: 2, 2
+  size: 680, 252
+  orig: 680, 252
+  offset: 0, 0
+  index: -1
+outputs-2/yan_6
+  rotate: false
+  xy: 256, 430
+  size: 644, 252
+  orig: 680, 252
+  offset: 25, 0
+  index: -1
+outputs-2/yan_7
+  rotate: false
+  xy: 256, 43
+  size: 633, 131
+  orig: 680, 252
+  offset: 35, 35
+  index: -1
+shenti1
+  rotate: false
+  xy: 1461, 29
+  size: 266, 95
+  orig: 266, 95
+  offset: 0, 0
+  index: -1
+shenti1YY
+  rotate: true
+  xy: 1811, 83
+  size: 264, 99
+  orig: 264, 99
+  offset: 0, 0
+  index: -1
+shenti2
+  rotate: false
+  xy: 900, 73
+  size: 283, 220
+  orig: 284, 220
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 902, 295
+  size: 440, 387
+  orig: 440, 387
+  offset: 0, 0
+  index: -1
+touyezi1
+  rotate: true
+  xy: 1344, 351
+  size: 168, 360
+  orig: 168, 360
+  offset: 0, 0
+  index: -1
+touyezi2
+  rotate: false
+  xy: 1185, 35
+  size: 274, 258
+  orig: 274, 258
+  offset: 0, 0
+  index: -1
+touyezi3
+  rotate: false
+  xy: 1461, 126
+  size: 227, 223
+  orig: 227, 223
+  offset: 0, 0
+  index: -1
+yan
+  rotate: false
+  xy: 1706, 349
+  size: 178, 78
+  orig: 178, 78
+  offset: 0, 0
+  index: -1
+yinying
+  rotate: false
+  xy: 1353, 521
+  size: 558, 179
+  orig: 558, 179
+  offset: 0, 0
+  index: -1

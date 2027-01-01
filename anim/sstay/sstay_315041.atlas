@@ -1,0 +1,145 @@
+sstay_315041.png
+size: 1273,1045
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+WXYS_ST
+  rotate: false
+  xy: 2, 471
+  size: 566, 572
+  orig: 576, 572
+  offset: 7, 0
+  index: -1
+WXYS_YY
+  rotate: false
+  xy: 2, 174
+  size: 558, 295
+  orig: 558, 295
+  offset: 0, 0
+  index: -1
+WXYS_Yshou1
+  rotate: true
+  xy: 888, 517
+  size: 209, 271
+  orig: 209, 271
+  offset: 0, 0
+  index: -1
+WXYS_Yshou2
+  rotate: true
+  xy: 878, 337
+  size: 178, 350
+  orig: 178, 350
+  offset: 0, 0
+  index: -1
+WXYS_Ytui1
+  rotate: true
+  xy: 1137, 813
+  size: 230, 108
+  orig: 230, 108
+  offset: 0, 0
+  index: -1
+WXYS_Ytui2
+  rotate: false
+  xy: 1098, 130
+  size: 133, 205
+  orig: 133, 205
+  offset: 0, 0
+  index: -1
+WXYS_Yyan1
+  rotate: true
+  xy: 466, 74
+  size: 98, 88
+  orig: 98, 88
+  offset: 0, 0
+  index: -1
+WXYS_Yyan2
+  rotate: false
+  xy: 840, 402
+  size: 19, 49
+  orig: 19, 49
+  offset: 0, 0
+  index: -1
+WXYS_Yyan3
+  rotate: false
+  xy: 1161, 529
+  size: 106, 139
+  orig: 106, 139
+  offset: 0, 0
+  index: -1
+WXYS_Zshou1
+  rotate: false
+  xy: 570, 669
+  size: 316, 374
+  orig: 316, 374
+  offset: 0, 0
+  index: -1
+WXYS_Zshou2
+  rotate: false
+  xy: 870, 60
+  size: 226, 275
+  orig: 226, 275
+  offset: 0, 0
+  index: -1
+WXYS_Zshou3
+  rotate: false
+  xy: 888, 728
+  size: 247, 315
+  orig: 247, 315
+  offset: 0, 0
+  index: -1
+WXYS_Ztui1
+  rotate: false
+  xy: 2, 8
+  size: 250, 164
+  orig: 250, 164
+  offset: 0, 0
+  index: -1
+WXYS_Ztui2
+  rotate: true
+  xy: 254, 3
+  size: 169, 210
+  orig: 169, 210
+  offset: 0, 0
+  index: -1
+WXYS_Zyan1
+  rotate: true
+  xy: 1161, 670
+  size: 141, 110
+  orig: 141, 110
+  offset: 0, 0
+  index: -1
+WXYS_Zyan2
+  rotate: false
+  xy: 870, 14
+  size: 20, 44
+  orig: 20, 44
+  offset: 0, 0
+  index: -1
+WXYS_Zyan3
+  rotate: false
+  xy: 1098, 2
+  size: 142, 126
+  orig: 142, 126
+  offset: 0, 0
+  index: -1
+WXYS_taishou1
+  rotate: false
+  xy: 562, 185
+  size: 276, 266
+  orig: 276, 266
+  offset: 0, 0
+  index: -1
+WXYS_taishou2
+  rotate: true
+  xy: 562, 2
+  size: 181, 306
+  orig: 194, 306
+  offset: 13, 0
+  index: -1
+WXYS_taishou3
+  rotate: false
+  xy: 570, 453
+  size: 306, 214
+  orig: 306, 214
+  offset: 0, 0
+  index: -1

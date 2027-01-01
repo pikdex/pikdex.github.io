@@ -1,0 +1,194 @@
+sanim_215083.png
+size: 405,205
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+attack/glow1/glow1_0
+  rotate: false
+  xy: 2, 54
+  size: 147, 149
+  orig: 250, 250
+  offset: 50, 50
+  index: -1
+attack/yan1/by_058
+  rotate: true
+  xy: 300, 8
+  size: 87, 34
+  orig: 120, 50
+  offset: 19, 0
+  index: -1
+attack/yan1/by_059
+  rotate: true
+  xy: 261, 4
+  size: 90, 37
+  orig: 120, 50
+  offset: 17, 0
+  index: -1
+attack/yan1/by_060
+  rotate: true
+  xy: 363, 106
+  size: 97, 40
+  orig: 120, 50
+  offset: 13, 2
+  index: -1
+attack/yan1/by_061
+  rotate: true
+  xy: 317, 98
+  size: 105, 44
+  orig: 120, 50
+  offset: 7, 3
+  index: -1
+attack/yan1/by_062
+  rotate: true
+  xy: 271, 97
+  size: 106, 44
+  orig: 120, 50
+  offset: 6, 3
+  index: -1
+attack/yan1/by_063
+  rotate: false
+  xy: 2, 7
+  size: 107, 45
+  orig: 120, 50
+  offset: 4, 3
+  index: -1
+attack/yan1/by_064
+  rotate: true
+  xy: 196, 95
+  size: 108, 44
+  orig: 120, 50
+  offset: 3, 4
+  index: -1
+attack/yan1/by_065
+  rotate: false
+  xy: 111, 8
+  size: 109, 44
+  orig: 120, 50
+  offset: 2, 4
+  index: -1
+attack/yan1/by_066
+  rotate: true
+  xy: 151, 94
+  size: 109, 43
+  orig: 120, 50
+  offset: 2, 5
+  index: -1
+attack/yan1/by_067
+  rotate: false
+  xy: 151, 55
+  size: 108, 37
+  orig: 120, 50
+  offset: 3, 11
+  index: -1
+attack/yan1/by_068
+  rotate: true
+  xy: 242, 96
+  size: 107, 27
+  orig: 120, 50
+  offset: 4, 21
+  index: -1
+attack/yan1/by_069
+  rotate: false
+  xy: 222, 29
+  size: 36, 24
+  orig: 120, 50
+  offset: 6, 24
+  index: -1
+attack/yan1/by_070
+  rotate: true
+  xy: 365, 64
+  size: 32, 23
+  orig: 120, 50
+  offset: 9, 25
+  index: -1
+body
+  rotate: false
+  xy: 365, 21
+  size: 21, 15
+  orig: 21, 15
+  offset: 0, 0
+  index: -1
+c_tou
+  rotate: true
+  xy: 222, 2
+  size: 25, 21
+  orig: 25, 21
+  offset: 0, 0
+  index: -1
+l_chi
+  rotate: false
+  xy: 362, 5
+  size: 13, 9
+  orig: 13, 9
+  offset: 0, 0
+  index: -1
+l_jiao
+  rotate: true
+  xy: 336, 3
+  size: 11, 7
+  orig: 11, 7
+  offset: 0, 0
+  index: -1
+l_jiao2
+  rotate: true
+  xy: 363, 98
+  size: 6, 7
+  orig: 6, 7
+  offset: 0, 0
+  index: -1
+mao
+  rotate: false
+  xy: 245, 10
+  size: 13, 17
+  orig: 13, 17
+  offset: 0, 0
+  index: -1
+mao1
+  rotate: false
+  xy: 377, 6
+  size: 8, 13
+  orig: 8, 13
+  offset: 0, 0
+  index: -1
+mao2
+  rotate: false
+  xy: 345, 5
+  size: 15, 9
+  orig: 15, 9
+  offset: 0, 0
+  index: -1
+r_chi
+  rotate: false
+  xy: 387, 10
+  size: 7, 9
+  orig: 7, 9
+  offset: 0, 0
+  index: -1
+r_jiao
+  rotate: false
+  xy: 245, 2
+  size: 9, 6
+  orig: 9, 6
+  offset: 0, 0
+  index: -1
+r_jiao2
+  rotate: false
+  xy: 372, 98
+  size: 5, 6
+  orig: 5, 6
+  offset: 0, 0
+  index: -1
+tou
+  rotate: true
+  xy: 365, 38
+  size: 24, 23
+  orig: 24, 23
+  offset: 0, 0
+  index: -1
+yinying
+  rotate: true
+  xy: 336, 16
+  size: 80, 27
+  orig: 80, 27
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,75 @@
+sanim_315062.png
+size: 123,140
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Front
+  rotate: false
+  xy: 66, 40
+  size: 53, 50
+  orig: 53, 50
+  offset: 0, 0
+  index: -1
+Side
+  rotate: true
+  xy: 2, 2
+  size: 46, 51
+  orig: 46, 51
+  offset: 0, 0
+  index: -1
+liyuwang_0
+  rotate: false
+  xy: 55, 5
+  size: 11, 33
+  orig: 11, 33
+  offset: 0, 0
+  index: -1
+liyuwang_1
+  rotate: false
+  xy: 80, 18
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+liyuwang_2
+  rotate: true
+  xy: 84, 92
+  size: 46, 33
+  orig: 47, 33
+  offset: 0, 0
+  index: -1
+liyuwang_3
+  rotate: true
+  xy: 66, 92
+  size: 17, 14
+  orig: 18, 14
+  offset: 0, 0
+  index: -1
+liyuwang_4
+  rotate: true
+  xy: 102, 20
+  size: 18, 19
+  orig: 18, 19
+  offset: 0, 0
+  index: -1
+liyuwang_5
+  rotate: false
+  xy: 68, 8
+  size: 10, 30
+  orig: 10, 30
+  offset: 0, 0
+  index: -1
+liyuwang_6
+  rotate: false
+  xy: 2, 50
+  size: 62, 59
+  orig: 63, 59
+  offset: 0, 0
+  index: -1
+yinying
+  rotate: false
+  xy: 2, 111
+  size: 80, 27
+  orig: 80, 27
+  offset: 0, 0
+  index: -1

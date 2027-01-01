@@ -1,0 +1,26 @@
+g210.webp
+size: 647,224
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/shou/shou
+  rotate: false
+  xy: 526, 102
+  size: 119, 120
+  orig: 220, 260
+  offset: 63, 0
+  index: -1
+image/shou/shou2
+  rotate: true
+  xy: 2, 2
+  size: 220, 260
+  orig: 220, 260
+  offset: 0, 0
+  index: -1
+image/shou/shou3
+  rotate: true
+  xy: 264, 2
+  size: 220, 260
+  orig: 220, 260
+  offset: 0, 0
+  index: -1

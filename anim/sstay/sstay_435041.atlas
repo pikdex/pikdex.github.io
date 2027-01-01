@@ -1,0 +1,145 @@
+sstay_435041.png
+size: 1954,1002
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_01
+  rotate: false
+  xy: 0, 6
+  size: 744, 292
+  orig: 746, 298
+  offset: 2, 3
+  index: -1
+1_02
+  rotate: false
+  xy: 0, 300
+  size: 821, 429
+  orig: 821, 429
+  offset: 0, 0
+  index: -1
+1_03
+  rotate: true
+  xy: 1880, 572
+  size: 430, 74
+  orig: 431, 77
+  offset: 0, 3
+  index: -1
+1_04
+  rotate: true
+  xy: 1845, 398
+  size: 172, 79
+  orig: 172, 79
+  offset: 0, 0
+  index: -1
+1_05
+  rotate: false
+  xy: 1068, 661
+  size: 82, 68
+  orig: 82, 68
+  offset: 0, 0
+  index: -1
+1_06
+  rotate: false
+  xy: 1068, 661
+  size: 82, 68
+  orig: 82, 68
+  offset: 0, 0
+  index: -1
+1_07
+  rotate: true
+  xy: 1696, 354
+  size: 302, 66
+  orig: 302, 66
+  offset: 0, 0
+  index: -1
+1_08
+  rotate: true
+  xy: 1460, 213
+  size: 443, 234
+  orig: 443, 234
+  offset: 0, 0
+  index: -1
+1_09
+  rotate: false
+  xy: 1068, 267
+  size: 390, 389
+  orig: 390, 389
+  offset: 0, 0
+  index: -1
+1_10
+  rotate: false
+  xy: 1186, 658
+  size: 692, 344
+  orig: 692, 344
+  offset: 0, 0
+  index: -1
+1_11
+  rotate: true
+  xy: 1085, 9
+  size: 256, 260
+  orig: 256, 355
+  offset: 0, 95
+  index: -1
+1_12
+  rotate: true
+  xy: 823, 212
+  size: 517, 243
+  orig: 616, 293
+  offset: 70, 9
+  index: -1
+1_13
+  rotate: true
+  xy: 1347, 0
+  size: 211, 217
+  orig: 384, 273
+  offset: 22, 40
+  index: -1
+1_14
+  rotate: false
+  xy: 746, 14
+  size: 337, 196
+  orig: 488, 400
+  offset: 54, 93
+  index: -1
+1_15
+  rotate: true
+  xy: 1566, 53
+  size: 158, 144
+  orig: 158, 144
+  offset: 0, 0
+  index: -1
+1_16
+  rotate: true
+  xy: 1712, 76
+  size: 148, 140
+  orig: 315, 274
+  offset: 0, 102
+  index: -1
+1_17
+  rotate: true
+  xy: 1696, 226
+  size: 126, 112
+  orig: 126, 131
+  offset: 0, 19
+  index: -1
+1_18
+  rotate: false
+  xy: 1810, 275
+  size: 102, 120
+  orig: 1504, 1326
+  offset: 439, 0
+  index: -1
+1_19
+  rotate: false
+  xy: 1764, 397
+  size: 79, 259
+  orig: 79, 259
+  offset: 0, 0
+  index: -1
+1_20
+  rotate: false
+  xy: 0, 731
+  size: 1184, 271
+  orig: 1184, 293
+  offset: 0, 22
+  index: -1

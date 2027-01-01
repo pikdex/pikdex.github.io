@@ -1,0 +1,75 @@
+rtm.webp
+size: 1050,1050
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+S1
+  rotate: true
+  xy: 0, 92
+  size: 260, 205
+  orig: 260, 205
+  offset: 0, 0
+  index: -1
+S10
+  rotate: true
+  xy: 298, 24
+  size: 84, 138
+  orig: 84, 138
+  offset: 0, 0
+  index: -1
+S2
+  rotate: false
+  xy: 438, 63
+  size: 82, 93
+  orig: 82, 93
+  offset: 0, 0
+  index: -1
+S3
+  rotate: true
+  xy: 379, 257
+  size: 95, 91
+  orig: 113, 91
+  offset: 0, 0
+  index: -1
+S4
+  rotate: true
+  xy: 0, 0
+  size: 90, 155
+  orig: 90, 155
+  offset: 0, 0
+  index: -1
+S5
+  rotate: true
+  xy: 207, 110
+  size: 242, 170
+  orig: 242, 170
+  offset: 0, 0
+  index: -1
+S6
+  rotate: true
+  xy: 465, 163
+  size: 92, 77
+  orig: 92, 77
+  offset: 0, 0
+  index: -1
+S7
+  rotate: false
+  xy: 0, 354
+  size: 551, 696
+  orig: 551, 696
+  offset: 0, 0
+  index: -1
+S8
+  rotate: true
+  xy: 379, 158
+  size: 97, 84
+  orig: 103, 84
+  offset: 6, 0
+  index: -1
+S9
+  rotate: true
+  xy: 157, 1
+  size: 89, 139
+  orig: 89, 139
+  offset: 0, 0
+  index: -1

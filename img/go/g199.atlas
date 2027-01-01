@@ -1,0 +1,12 @@
+g199.webp
+size: 107,107
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sjs
+  rotate: false
+  xy: 0, 0
+  size: 94, 107
+  orig: 94, 107
+  offset: 0, 0
+  index: -1

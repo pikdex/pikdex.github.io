@@ -1,0 +1,166 @@
+sstay_445082.png
+size: 2005,1568
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+A_L_chibang
+  rotate: true
+  xy: 1722, 882
+  size: 684, 281
+  orig: 684, 306
+  offset: 0, 25
+  index: -1
+A_L_eyes
+  rotate: true
+  xy: 1287, 884
+  size: 47, 113
+  orig: 47, 113
+  offset: 0, 0
+  index: -1
+A_L_foot
+  rotate: true
+  xy: 977, 914
+  size: 247, 308
+  orig: 247, 308
+  offset: 0, 0
+  index: -1
+A_L_hand
+  rotate: false
+  xy: 1116, 64
+  size: 327, 146
+  orig: 327, 146
+  offset: 0, 0
+  index: -1
+A_L_hand_yz
+  rotate: false
+  xy: 1485, 2
+  size: 233, 128
+  orig: 233, 128
+  offset: 0, 0
+  index: -1
+A_L_leg
+  rotate: true
+  xy: 677, 368
+  size: 142, 254
+  orig: 152, 254
+  offset: 0, 0
+  index: -1
+A_R_chibang
+  rotate: false
+  xy: 1541, 132
+  size: 455, 309
+  orig: 455, 309
+  offset: 0, 0
+  index: -1
+A_R_eyes
+  rotate: false
+  xy: 1662, 1054
+  size: 36, 107
+  orig: 36, 107
+  offset: 0, 0
+  index: -1
+A_R_foot
+  rotate: false
+  xy: 1287, 933
+  size: 373, 228
+  orig: 373, 228
+  offset: 0, 0
+  index: -1
+A_R_hand
+  rotate: false
+  xy: 1116, 212
+  size: 330, 135
+  orig: 330, 135
+  offset: 0, 0
+  index: -1
+A_R_leg
+  rotate: false
+  xy: 1887, 660
+  size: 115, 220
+  orig: 115, 220
+  offset: 0, 0
+  index: -1
+A_body
+  rotate: true
+  xy: 2, 512
+  size: 649, 973
+  orig: 649, 977
+  offset: 0, 0
+  index: -1
+A_face
+  rotate: false
+  xy: 977, 349
+  size: 562, 531
+  orig: 562, 555
+  offset: 0, 24
+  index: -1
+A_head
+  rotate: false
+  xy: 2, 37
+  size: 673, 473
+  orig: 674, 473
+  offset: 0, 0
+  index: -1
+A_meimao
+  rotate: false
+  xy: 1402, 896
+  size: 313, 35
+  orig: 313, 35
+  offset: 0, 0
+  index: -1
+A_mouth
+  rotate: true
+  xy: 1887, 556
+  size: 102, 89
+  orig: 102, 89
+  offset: 0, 0
+  index: -1
+D_meimao
+  rotate: true
+  xy: 1448, 34
+  size: 313, 35
+  orig: 313, 35
+  offset: 0, 0
+  index: -1
+D_zui
+  rotate: false
+  xy: 977, 886
+  size: 81, 26
+  orig: 81, 26
+  offset: 0, 0
+  index: -1
+biyan
+  rotate: false
+  xy: 1116, 42
+  size: 271, 20
+  orig: 272, 21
+  offset: 0, 0
+  index: -1
+bizui
+  rotate: false
+  xy: 1060, 896
+  size: 77, 16
+  orig: 78, 16
+  offset: 0, 0
+  index: -1
+idle_qipao
+  rotate: true
+  xy: 1541, 443
+  size: 437, 344
+  orig: 437, 344
+  offset: 0, 0
+  index: -1
+weiqu_qipao
+  rotate: false
+  xy: 677, 3
+  size: 437, 344
+  orig: 437, 344
+  offset: 0, 0
+  index: -1
+yz
+  rotate: false
+  xy: 2, 1163
+  size: 1718, 403
+  orig: 1718, 403
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,411 @@
+sstay_315082.png
+size: 1731,777
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1ql/1ql_0
+  rotate: true
+  xy: 1356, 140
+  size: 135, 104
+  orig: 400, 400
+  offset: 66, 147
+  index: -1
+1ql/1ql_1
+  rotate: false
+  xy: 1200, 277
+  size: 179, 124
+  orig: 400, 400
+  offset: 79, 149
+  index: -1
+1ql/1ql_2
+  rotate: false
+  xy: 1231, 639
+  size: 256, 136
+  orig: 400, 400
+  offset: 82, 150
+  index: -1
+1ql/1ql_3
+  rotate: true
+  xy: 345, 14
+  size: 218, 137
+  orig: 400, 400
+  offset: 96, 150
+  index: -1
+1ql/1ql_4
+  rotate: true
+  xy: 345, 14
+  size: 218, 137
+  orig: 400, 400
+  offset: 96, 150
+  index: -1
+1ql/1ql_5
+  rotate: false
+  xy: 1008, 454
+  size: 219, 147
+  orig: 400, 400
+  offset: 118, 151
+  index: -1
+1ql/1ql_6
+  rotate: true
+  xy: 484, 48
+  size: 216, 145
+  orig: 400, 400
+  offset: 142, 162
+  index: -1
+1ql/1ql_7
+  rotate: false
+  xy: 993, 313
+  size: 205, 139
+  orig: 400, 400
+  offset: 172, 173
+  index: -1
+LOL_YY
+  rotate: false
+  xy: 2, 599
+  size: 682, 176
+  orig: 682, 176
+  offset: 0, 0
+  index: -1
+LOL_YY1
+  rotate: false
+  xy: 2, 473
+  size: 638, 124
+  orig: 660, 124
+  offset: 0, 0
+  index: -1
+LOL_Yer
+  rotate: false
+  xy: 1357, 9
+  size: 109, 129
+  orig: 109, 129
+  offset: 0, 0
+  index: -1
+LOL_Yerduo
+  rotate: false
+  xy: 942, 135
+  size: 141, 171
+  orig: 141, 171
+  offset: 0, 0
+  index: -1
+LOL_Yshou1
+  rotate: false
+  xy: 990, 3
+  size: 106, 130
+  orig: 106, 130
+  offset: 0, 0
+  index: -1
+LOL_Yshou2
+  rotate: true
+  xy: 484, 16
+  size: 30, 109
+  orig: 30, 109
+  offset: 0, 0
+  index: -1
+LOL_Yshou3
+  rotate: false
+  xy: 1416, 395
+  size: 74, 140
+  orig: 74, 140
+  offset: 0, 0
+  index: -1
+LOL_Yshou4
+  rotate: true
+  xy: 1615, 435
+  size: 120, 93
+  orig: 120, 93
+  offset: 0, 0
+  index: -1
+LOL_YshouYY
+  rotate: false
+  xy: 631, 2
+  size: 87, 125
+  orig: 87, 134
+  offset: 0, 9
+  index: -1
+LOL_Ytui1
+  rotate: false
+  xy: 181, 12
+  size: 162, 220
+  orig: 162, 220
+  offset: 0, 0
+  index: -1
+LOL_Ytui2
+  rotate: false
+  xy: 1492, 354
+  size: 145, 78
+  orig: 145, 78
+  offset: 0, 0
+  index: -1
+LOL_Ytui3
+  rotate: true
+  xy: 592, 317
+  size: 150, 210
+  orig: 156, 210
+  offset: 6, 0
+  index: -1
+LOL_Yyan1
+  rotate: true
+  xy: 1626, 270
+  size: 60, 103
+  orig: 60, 103
+  offset: 0, 0
+  index: -1
+LOL_Yyan2
+  rotate: true
+  xy: 1611, 221
+  size: 47, 99
+  orig: 50, 99
+  offset: 3, 0
+  index: -1
+LOL_Yyan3
+  rotate: false
+  xy: 1648, 571
+  size: 32, 68
+  orig: 32, 68
+  offset: 0, 0
+  index: -1
+LOL_Yyan4
+  rotate: false
+  xy: 1670, 64
+  size: 51, 98
+  orig: 57, 98
+  offset: 6, 0
+  index: -1
+LOL_Zer
+  rotate: false
+  xy: 1235, 9
+  size: 120, 127
+  orig: 120, 127
+  offset: 0, 0
+  index: -1
+LOL_Zerduo
+  rotate: false
+  xy: 1008, 603
+  size: 221, 172
+  orig: 221, 172
+  offset: 0, 0
+  index: -1
+LOL_ZerduoYY
+  rotate: false
+  xy: 642, 485
+  size: 36, 112
+  orig: 36, 112
+  offset: 0, 0
+  index: -1
+LOL_Zshou1
+  rotate: false
+  xy: 1562, 48
+  size: 49, 110
+  orig: 49, 110
+  offset: 0, 0
+  index: -1
+LOL_Zshou2
+  rotate: false
+  xy: 1098, 15
+  size: 135, 121
+  orig: 138, 123
+  offset: 3, 2
+  index: -1
+LOL_Zshou3
+  rotate: true
+  xy: 1489, 557
+  size: 82, 157
+  orig: 85, 157
+  offset: 0, 0
+  index: -1
+LOL_Zshou4
+  rotate: true
+  xy: 1468, 30
+  size: 128, 92
+  orig: 128, 92
+  offset: 0, 0
+  index: -1
+LOL_ZshouYY
+  rotate: true
+  xy: 720, 3
+  size: 124, 127
+  orig: 129, 127
+  offset: 5, 0
+  index: -1
+LOL_Ztui1
+  rotate: false
+  xy: 2, 11
+  size: 177, 221
+  orig: 177, 221
+  offset: 0, 0
+  index: -1
+LOL_Ztui2
+  rotate: true
+  xy: 1381, 277
+  size: 116, 85
+  orig: 116, 85
+  offset: 0, 0
+  index: -1
+LOL_Ztui3
+  rotate: true
+  xy: 1231, 537
+  size: 100, 208
+  orig: 100, 208
+  offset: 0, 0
+  index: -1
+LOL_Zyan1
+  rotate: false
+  xy: 1229, 403
+  size: 185, 132
+  orig: 185, 132
+  offset: 0, 0
+  index: -1
+LOL_Zyan2
+  rotate: false
+  xy: 804, 308
+  size: 187, 159
+  orig: 187, 159
+  offset: 0, 0
+  index: -1
+LOL_Zyan3
+  rotate: false
+  xy: 1613, 67
+  size: 55, 95
+  orig: 55, 95
+  offset: 0, 0
+  index: -1
+LOL_Zyan4
+  rotate: false
+  xy: 849, 2
+  size: 139, 131
+  orig: 139, 131
+  offset: 0, 0
+  index: -1
+LOL_biyan1
+  rotate: false
+  xy: 592, 294
+  size: 37, 21
+  orig: 37, 21
+  offset: 0, 0
+  index: -1
+LOL_biyan2
+  rotate: false
+  xy: 1468, 2
+  size: 107, 26
+  orig: 107, 26
+  offset: 0, 0
+  index: -1
+LOL_bizi
+  rotate: false
+  xy: 1492, 434
+  size: 121, 121
+  orig: 121, 121
+  offset: 0, 0
+  index: -1
+LOL_bizui
+  rotate: false
+  xy: 181, 2
+  size: 59, 8
+  orig: 59, 8
+  offset: 0, 0
+  index: -1
+LOL_bozi
+  rotate: true
+  xy: 1639, 332
+  size: 101, 70
+  orig: 101, 70
+  offset: 0, 0
+  index: -1
+LOL_shenti1
+  rotate: true
+  xy: 1177, 138
+  size: 137, 177
+  orig: 137, 177
+  offset: 0, 0
+  index: -1
+LOL_shenti2
+  rotate: false
+  xy: 407, 266
+  size: 183, 205
+  orig: 183, 205
+  offset: 0, 0
+  index: -1
+LOL_tou
+  rotate: false
+  xy: 686, 469
+  size: 320, 306
+  orig: 320, 306
+  offset: 0, 0
+  index: -1
+LOL_weiba
+  rotate: false
+  xy: 2, 234
+  size: 403, 237
+  orig: 403, 237
+  offset: 0, 0
+  index: -1
+LOL_zui1
+  rotate: false
+  xy: 1613, 14
+  size: 92, 48
+  orig: 92, 48
+  offset: 0, 0
+  index: -1
+LOL_zui2
+  rotate: true
+  xy: 1441, 561
+  size: 76, 45
+  orig: 76, 47
+  offset: 0, 2
+  index: -1
+Y_shou1
+  rotate: true
+  xy: 631, 129
+  size: 186, 142
+  orig: 186, 142
+  offset: 0, 0
+  index: -1
+Y_shou2
+  rotate: false
+  xy: 1592, 164
+  size: 135, 55
+  orig: 135, 55
+  offset: 0, 0
+  index: -1
+Y_shou3
+  rotate: false
+  xy: 1462, 160
+  size: 128, 65
+  orig: 128, 65
+  offset: 0, 0
+  index: -1
+Y_shou4
+  rotate: true
+  xy: 1085, 138
+  size: 173, 90
+  orig: 173, 91
+  offset: 0, 1
+  index: -1
+Z_shou1
+  rotate: false
+  xy: 775, 146
+  size: 165, 160
+  orig: 165, 160
+  offset: 0, 0
+  index: -1
+Z_shou2
+  rotate: false
+  xy: 1468, 227
+  size: 141, 63
+  orig: 141, 63
+  offset: 0, 0
+  index: -1
+Z_shou3
+  rotate: false
+  xy: 1489, 641
+  size: 223, 134
+  orig: 223, 134
+  offset: 0, 0
+  index: -1
+Z_shou4
+  rotate: false
+  xy: 1468, 292
+  size: 156, 60
+  orig: 158, 60
+  offset: 0, 0
+  index: -1

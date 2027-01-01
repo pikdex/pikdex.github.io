@@ -1,0 +1,96 @@
+sbody_1720201.png
+size: 136,78
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cb1
+  rotate: true
+  xy: 82, 40
+  size: 38, 53
+  orig: 38, 53
+  offset: 0, 0
+  index: -1
+cb2
+  rotate: false
+  xy: 59, 23
+  size: 20, 26
+  orig: 20, 26
+  offset: 0, 0
+  index: -1
+cb3
+  rotate: false
+  xy: 59, 0
+  size: 16, 21
+  orig: 16, 21
+  offset: 0, 0
+  index: -1
+cb4
+  rotate: false
+  xy: 59, 0
+  size: 16, 21
+  orig: 16, 21
+  offset: 0, 0
+  index: -1
+cb5
+  rotate: false
+  xy: 39, 7
+  size: 18, 42
+  orig: 18, 42
+  offset: 0, 0
+  index: -1
+jiao1
+  rotate: false
+  xy: 81, 23
+  size: 12, 15
+  orig: 12, 15
+  offset: 0, 0
+  index: -1
+jiao3
+  rotate: false
+  xy: 81, 23
+  size: 12, 15
+  orig: 12, 15
+  offset: 0, 0
+  index: -1
+jiao2
+  rotate: false
+  xy: 92, 8
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+jiao4
+  rotate: false
+  xy: 95, 27
+  size: 10, 11
+  orig: 10, 11
+  offset: 0, 0
+  index: -1
+st
+  rotate: false
+  xy: 0, 11
+  size: 37, 38
+  orig: 37, 38
+  offset: 0, 0
+  index: -1
+tou
+  rotate: true
+  xy: 107, 14
+  size: 24, 29
+  orig: 24, 29
+  offset: 0, 0
+  index: -1
+weiba
+  rotate: true
+  xy: 77, 2
+  size: 19, 13
+  orig: 19, 13
+  offset: 0, 0
+  index: -1
+yy
+  rotate: false
+  xy: 0, 51
+  size: 80, 27
+  orig: 80, 27
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,75 @@
+g300.webp
+size: 386,386
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gy_0
+  rotate: true
+  xy: 0, 48
+  size: 100, 98
+  orig: 102, 102
+  offset: 1, 2
+  index: -1
+gy_0_r
+  rotate: true
+  xy: 100, 48
+  size: 100, 98
+  orig: 102, 102
+  offset: 1, 2
+  index: -1
+quanquan
+  rotate: false
+  xy: 118, 298
+  size: 88, 88
+  orig: 100, 100
+  offset: 6, 6
+  index: -1
+quanquan_r
+  rotate: false
+  xy: 118, 208
+  size: 88, 88
+  orig: 100, 100
+  offset: 6, 6
+  index: -1
+txtu
+  rotate: false
+  xy: 0, 269
+  size: 116, 117
+  orig: 128, 128
+  offset: 8, 6
+  index: -1
+txtu_r
+  rotate: false
+  xy: 0, 150
+  size: 116, 117
+  orig: 128, 128
+  offset: 8, 6
+  index: -1
+xing
+  rotate: false
+  xy: 0, 0
+  size: 46, 46
+  orig: 56, 56
+  offset: 5, 5
+  index: -1
+xing_r
+  rotate: false
+  xy: 48, 0
+  size: 46, 46
+  orig: 56, 56
+  offset: 5, 5
+  index: -1
+yuan
+  rotate: false
+  xy: 96, 33
+  size: 13, 13
+  orig: 16, 16
+  offset: 2, 2
+  index: -1
+yuan_r
+  rotate: false
+  xy: 96, 18
+  size: 13, 13
+  orig: 16, 16
+  offset: 2, 2
+  index: -1

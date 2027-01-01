@@ -1,0 +1,19 @@
+g47.webp
+size: 247,247
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+LPLS_biyan
+  rotate: false
+  xy: 223, 220
+  size: 22, 25
+  orig: 22, 25
+  offset: 0, 0
+  index: -1
+LPLS_body
+  rotate: false
+  xy: 2, 30
+  size: 219, 215
+  orig: 219, 223
+  offset: 0, 8
+  index: -1

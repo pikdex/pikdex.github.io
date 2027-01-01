@@ -1,0 +1,61 @@
+g95.webp
+size: 623,623
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+SHOU1
+  rotate: false
+  xy: 349, 129
+  size: 274, 222
+  orig: 274, 222
+  offset: 0, 0
+  index: -1
+SHOU2
+  rotate: false
+  xy: 269, 72
+  size: 43, 126
+  orig: 43, 126
+  offset: 0, 0
+  index: -1
+SHOU3
+  rotate: false
+  xy: 0, 22
+  size: 132, 176
+  orig: 132, 176
+  offset: 0, 0
+  index: -1
+SHOU4
+  rotate: false
+  xy: 134, 61
+  size: 133, 137
+  orig: 133, 137
+  offset: 0, 0
+  index: -1
+SHOU5
+  rotate: false
+  xy: 349, 353
+  size: 272, 270
+  orig: 272, 270
+  offset: 0, 0
+  index: -1
+ST
+  rotate: false
+  xy: 0, 200
+  size: 347, 423
+  orig: 350, 423
+  offset: 3, 0
+  index: -1
+YAN1
+  rotate: true
+  xy: 448, 32
+  size: 95, 131
+  orig: 95, 131
+  offset: 0, 0
+  index: -1
+YAN2
+  rotate: true
+  xy: 314, 33
+  size: 94, 132
+  orig: 94, 132
+  offset: 0, 0
+  index: -1

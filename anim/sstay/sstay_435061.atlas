@@ -1,0 +1,194 @@
+sstay_435061.png
+size: 1933,861
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Yer1
+  rotate: false
+  xy: 2, 309
+  size: 113, 157
+  orig: 113, 157
+  offset: 0, 0
+  index: -1
+Yshou1
+  rotate: true
+  xy: 1698, 4
+  size: 215, 232
+  orig: 215, 232
+  offset: 0, 0
+  index: -1
+Ytui1
+  rotate: true
+  xy: 1209, 36
+  size: 226, 219
+  orig: 226, 219
+  offset: 0, 0
+  index: -1
+Ytui2
+  rotate: false
+  xy: 414, 6
+  size: 203, 179
+  orig: 203, 179
+  offset: 0, 0
+  index: -1
+Yyan
+  rotate: false
+  xy: 71, 845
+  size: 96, 14
+  orig: 96, 14
+  offset: 0, 0
+  index: -1
+Zer1
+  rotate: false
+  xy: 546, 294
+  size: 113, 156
+  orig: 113, 157
+  offset: 0, 0
+  index: -1
+Zshou1
+  rotate: 180
+  xy: 1639, 133
+  size: 269, 263
+  orig: 269, 263
+  offset: 0, 0
+  index: -1
+Ztui1
+  rotate: false
+  xy: 2, 43
+  size: 220, 227
+  orig: 220, 227
+  offset: 0, 0
+  index: -1
+Ztui2
+  rotate: 270
+  xy: 215, 26
+  size: 199, 206
+  orig: 200, 215
+  offset: 0, 0
+  index: -1
+Zyan
+  rotate: false
+  xy: 2, 283
+  size: 96, 14
+  orig: 96, 14
+  offset: 0, 0
+  index: -1
+bizui1
+  rotate: false
+  xy: 231, 223
+  size: 117, 20
+  orig: 117, 20
+  offset: 0, 0
+  index: -1
+dupi
+  rotate: true
+  xy: 666, 325
+  size: 534, 406
+  orig: 534, 406
+  offset: 0, 0
+  index: -1
+lianYY
+  rotate: true
+  xy: 1074, 264
+  size: 595, 326
+  orig: 595, 326
+  offset: 0, 0
+  index: -1
+qipao1
+  rotate: false
+  xy: 2, 481
+  size: 58, 36
+  orig: 58, 36
+  offset: 0, 0
+  index: -1
+qipao2
+  rotate: false
+  xy: 2, 809
+  size: 74, 50
+  orig: 74, 50
+  offset: 0, 0
+  index: -1
+qipao3
+  rotate: false
+  xy: 607, 792
+  size: 95, 67
+  orig: 95, 67
+  offset: 0, 0
+  index: -1
+qipao4
+  rotate: false
+  xy: 2, 771
+  size: 36, 36
+  orig: 36, 36
+  offset: 0, 0
+  index: -1
+qipao5
+  rotate: false
+  xy: 702, 809
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+qipao6
+  rotate: true
+  xy: 1399, 499
+  size: 342, 215
+  orig: 342, 215
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 2, 292
+  size: 665, 567
+  orig: 665, 567
+  offset: 0, 0
+  index: -1
+tou
+  rotate: true
+  xy: 1362, 144
+  size: 354, 321
+  orig: 358, 321
+  offset: 0, 0
+  index: -1
+touYY1
+  rotate: false
+  xy: 23, 299
+  size: 166, 21
+  orig: 166, 21
+  offset: 0, 0
+  index: -1
+touYY2
+  rotate: true
+  xy: 1616, 351
+  size: 460, 171
+  orig: 497, 171
+  offset: 0, 0
+  index: -1
+yachi1
+  rotate: false
+  xy: 54, 787
+  size: 11, 20
+  orig: 11, 20
+  offset: 0, 0
+  index: -1
+yachi2
+  rotate: false
+  xy: 40, 786
+  size: 12, 21
+  orig: 12, 21
+  offset: 0, 0
+  index: -1
+yinying
+  rotate: false
+  xy: 107, 130
+  size: 1101, 167
+  orig: 1101, 167
+  offset: 0, 0
+  index: -1
+zui1
+  rotate: false
+  xy: 577, 11
+  size: 132, 65
+  orig: 132, 65
+  offset: 0, 0
+  index: -1

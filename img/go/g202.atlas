@@ -1,0 +1,89 @@
+g202.webp
+size: 674,674
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xiaor_bo
+  rotate: false
+  xy: 411, 59
+  size: 117, 177
+  orig: 117, 177
+  offset: 0, 0
+  index: -1
+xiaor_f1
+  rotate: false
+  xy: 578, 577
+  size: 89, 97
+  orig: 89, 97
+  offset: 0, 0
+  index: -1
+xiaor_f2
+  rotate: true
+  xy: 530, 26
+  size: 108, 107
+  orig: 108, 107
+  offset: 0, 0
+  index: -1
+xiaor_fYY
+  rotate: false
+  xy: 530, 136
+  size: 141, 100
+  orig: 141, 100
+  offset: 0, 0
+  index: -1
+xiaor_st
+  rotate: false
+  xy: 0, 347
+  size: 576, 327
+  orig: 933, 877
+  offset: 161, 59
+  index: -1
+xiaor_tou
+  rotate: true
+  xy: 0, 33
+  size: 312, 409
+  orig: 312, 409
+  offset: 0, 0
+  index: -1
+xiaor_yan1
+  rotate: true
+  xy: 644, 552
+  size: 23, 30
+  orig: 23, 30
+  offset: 0, 0
+  index: -1
+xiaor_yan2
+  rotate: true
+  xy: 634, 386
+  size: 51, 34
+  orig: 51, 34
+  offset: 0, 0
+  index: -1
+xiaor_yan3
+  rotate: false
+  xy: 644, 518
+  size: 26, 32
+  orig: 26, 32
+  offset: 0, 0
+  index: -1
+xiaor_yan4
+  rotate: false
+  xy: 578, 401
+  size: 54, 36
+  orig: 54, 36
+  offset: 0, 0
+  index: -1
+xiaor_yf1
+  rotate: true
+  xy: 578, 439
+  size: 136, 64
+  orig: 136, 64
+  offset: 0, 0
+  index: -1
+xiaor_yf2
+  rotate: false
+  xy: 411, 238
+  size: 182, 107
+  orig: 182, 107
+  offset: 0, 0
+  index: -1

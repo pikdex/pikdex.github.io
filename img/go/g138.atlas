@@ -1,0 +1,75 @@
+g138.webp
+size: 1508,1508
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huan_1
+  rotate: false
+  xy: 0, 459
+  size: 1050, 1049
+  orig: 1050, 1049
+  offset: 0, 0
+  index: -1
+huan_di
+  rotate: true
+  xy: 1281, 447
+  size: 186, 187
+  orig: 186, 187
+  offset: 0, 0
+  index: -1
+qiu_1
+  rotate: false
+  xy: 1052, 1283
+  size: 227, 225
+  orig: 227, 225
+  offset: 0, 0
+  index: -1
+qiu_2
+  rotate: false
+  xy: 1281, 1283
+  size: 227, 225
+  orig: 227, 225
+  offset: 0, 0
+  index: -1
+qiu_3
+  rotate: false
+  xy: 1052, 1056
+  size: 227, 225
+  orig: 227, 225
+  offset: 0, 0
+  index: -1
+qiu_4
+  rotate: false
+  xy: 1281, 1056
+  size: 227, 225
+  orig: 227, 225
+  offset: 0, 0
+  index: -1
+qiu_5
+  rotate: false
+  xy: 1052, 829
+  size: 227, 225
+  orig: 227, 225
+  offset: 0, 0
+  index: -1
+qiu_6
+  rotate: false
+  xy: 1281, 829
+  size: 227, 225
+  orig: 227, 225
+  offset: 0, 0
+  index: -1
+qiu_7
+  rotate: false
+  xy: 1052, 602
+  size: 227, 225
+  orig: 227, 225
+  offset: 0, 0
+  index: -1
+qiu_quan_1
+  rotate: true
+  xy: 1281, 635
+  size: 192, 193
+  orig: 192, 193
+  offset: 0, 0
+  index: -1

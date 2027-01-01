@@ -1,0 +1,12 @@
+"use strict";
+if (!window.PHONE) {
+  const A = document.getElementById("app"), calm9 = matchMedia("(prefers-reduced-motion:reduce)");
+  const night = M => { const lm = M.querySelector(".lmp"), sl = M.querySelector(".msr"), nf = M.querySelector("#nmi"); if (!lm || document.getElementById("scn")) return; if (sl) sl.remove(); if (nf) nf.remove(); M.querySelectorAll(".g8d").forEach(x => x.remove()); const s = document.createElement("section"), f = NM.f; s.id = "scn"; s.innerHTML = `<i class="sc-mn"></i><img src="img/hg/id/darkrai.webp" alt="Даркрай" onerror="this.onerror=null;this.src='img/id/darkrai.webp'"><div><h2>Выбери этаж</h2><div class="sc-fl"><b>${f}</b><span>этаж</span></div><input type="range" min="1" max="800" value="${f}" id="nmr" aria-label="Этаж"><div class="sc-gd">${nmInfo()}</div></div>`; (M.querySelector(".sc-k") || M.querySelector("header")).after(s); };
+  document.addEventListener("input", e => { if (e.target.id !== "nmr" || !e.target.closest("#scn")) return; NM.f = +e.target.value; const s = document.getElementById("scn"); s.querySelector(".sc-fl b").textContent = NM.f; s.querySelector(".sc-gd").innerHTML = nmInfo(); });
+  const go = () => { if (innerWidth < 1024) return; const M = A.querySelector("main.tpage"); if (!M || M.classList.contains("nv9") || M.querySelector(".nv,.vt")) return; const k = route()[0]; if (/^(go|mon|zz)$/.test(k) || (!M.classList.contains("sc9") && !M.classList.contains("nw9"))) return;
+    if (!M.classList.contains("sc9")) { M.classList.add("sc9", "s-" + k); }
+    const t = M.querySelector(".p5-su"), H = M.querySelector("header"); if (t && H) { const c = t.cloneNode(true); c.querySelectorAll(".g8,.g8pl").forEach(x => x.remove()); const tx = c.textContent.trim().replace(/^Главное/, "").trim(); t.remove(); if (tx && !M.querySelector(".sc-k")) { const p = document.createElement("p"); p.className = "sc-k"; p.textContent = tx; H.after(p); } }
+    if (k === "nightmare" && !document.getElementById("scn")) night(M); };
+  let tm9 = 0; new MutationObserver(() => { if (!tm9) tm9 = requestAnimationFrame(() => { tm9 = 0; try { go(); } catch (e) { console.warn("scena", e); } }); }).observe(A, {childList: true, subtree: true}); go();
+}
+if (typeof a5New !== "undefined" && !window.PHONE) a5New.unshift(["start", "«Я только начал»: дорога по уровням, команды крупно"], ["nightmare", "Кошмар: новый вид и ползунок этажа"], ["bosses", "Боссы: выбор крупными полосами"], ["gear/plates", "Снаряжение: витрины с живыми сценами"], ["catch", "Ловля, красные нити, донат, башня: новый вид"]);

@@ -1,0 +1,12 @@
+sstay_1825604.png
+size: 1048,1048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+idle
+  rotate: false
+  xy: 2, 11
+  size: 1044, 1035
+  orig: 1044, 1035
+  offset: 0, 0
+  index: -1

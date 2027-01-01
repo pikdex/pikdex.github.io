@@ -1,0 +1,306 @@
+sstay_215103.png
+size: 1817,1288
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+L_arms
+  rotate: false
+  xy: 1188, 746
+  size: 252, 193
+  orig: 252, 193
+  offset: 0, 0
+  index: -1
+L_armsA
+  rotate: true
+  xy: 1043, 8
+  size: 163, 191
+  orig: 163, 192
+  offset: 0, 1
+  index: -1
+L_armsB
+  rotate: true
+  xy: 894, 14
+  size: 161, 147
+  orig: 161, 147
+  offset: 0, 0
+  index: -1
+L_biyan2
+  rotate: false
+  xy: 1242, 156
+  size: 139, 77
+  orig: 139, 77
+  offset: 0, 0
+  index: -1
+L_eyes
+  rotate: false
+  xy: 1723, 323
+  size: 84, 144
+  orig: 84, 144
+  offset: 0, 0
+  index: -1
+L_foot
+  rotate: true
+  xy: 1592, 239
+  size: 205, 129
+  orig: 205, 129
+  offset: 0, 0
+  index: -1
+L_hand
+  rotate: false
+  xy: 1391, 30
+  size: 163, 124
+  orig: 163, 124
+  offset: 0, 0
+  index: -1
+L_hand2
+  rotate: true
+  xy: 1236, 22
+  size: 132, 153
+  orig: 132, 163
+  offset: 0, 0
+  index: -1
+L_leg
+  rotate: false
+  xy: 1635, 726
+  size: 180, 248
+  orig: 180, 248
+  offset: 0, 0
+  index: -1
+L_meimao
+  rotate: true
+  xy: 1626, 446
+  size: 21, 38
+  orig: 21, 38
+  offset: 0, 0
+  index: -1
+L_syp
+  rotate: false
+  xy: 766, 193
+  size: 148, 216
+  orig: 148, 216
+  offset: 0, 0
+  index: -1
+L_xyp
+  rotate: false
+  xy: 1383, 156
+  size: 132, 95
+  orig: 132, 95
+  offset: 0, 0
+  index: -1
+R_arms
+  rotate: false
+  xy: 726, 21
+  size: 166, 170
+  orig: 166, 170
+  offset: 0, 0
+  index: -1
+R_biyan2
+  rotate: false
+  xy: 1517, 181
+  size: 66, 70
+  orig: 66, 70
+  offset: 0, 0
+  index: -1
+R_eyes
+  rotate: true
+  xy: 2, 20
+  size: 31, 133
+  orig: 31, 133
+  offset: 0, 0
+  index: -1
+R_foot
+  rotate: true
+  xy: 1626, 469
+  size: 238, 119
+  orig: 238, 119
+  offset: 0, 0
+  index: -1
+R_hand
+  rotate: true
+  xy: 1585, 132
+  size: 105, 111
+  orig: 105, 111
+  offset: 0, 0
+  index: -1
+R_leg
+  rotate: true
+  xy: 1377, 253
+  size: 191, 213
+  orig: 191, 213
+  offset: 0, 0
+  index: -1
+R_meimao
+  rotate: true
+  xy: 2, 2
+  size: 16, 25
+  orig: 16, 25
+  offset: 0, 0
+  index: -1
+R_syp
+  rotate: false
+  xy: 1747, 531
+  size: 65, 193
+  orig: 65, 193
+  offset: 0, 0
+  index: -1
+R_xyp
+  rotate: false
+  xy: 1723, 255
+  size: 54, 66
+  orig: 54, 66
+  offset: 0, 0
+  index: -1
+arms_yy
+  rotate: false
+  xy: 1242, 235
+  size: 133, 231
+  orig: 133, 231
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 2, 301
+  size: 448, 571
+  orig: 448, 571
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 452, 411
+  size: 397, 461
+  orig: 435, 468
+  offset: 31, 4
+  index: -1
+huoyan
+  rotate: true
+  xy: 2, 53
+  size: 246, 433
+  orig: 246, 433
+  offset: 0, 0
+  index: -1
+mouth
+  rotate: true
+  xy: 916, 177
+  size: 271, 129
+  orig: 271, 129
+  offset: 0, 0
+  index: -1
+neck_yy
+  rotate: true
+  xy: 1046, 457
+  size: 285, 168
+  orig: 285, 168
+  offset: 0, 0
+  index: -1
+sya
+  rotate: false
+  xy: 1747, 496
+  size: 35, 33
+  orig: 35, 33
+  offset: 0, 0
+  index: -1
+syb
+  rotate: false
+  xy: 851, 848
+  size: 19, 24
+  orig: 19, 24
+  offset: 0, 0
+  index: -1
+weiba
+  rotate: false
+  xy: 881, 941
+  size: 532, 345
+  orig: 532, 345
+  offset: 0, 0
+  index: -1
+weibaTX/weibaTX (1)
+  rotate: true
+  xy: 437, 2
+  size: 196, 287
+  orig: 500, 500
+  offset: 145, 124
+  index: -1
+weibaTX/weibaTX (10)
+  rotate: false
+  xy: 1047, 173
+  size: 193, 282
+  orig: 500, 500
+  offset: 146, 133
+  index: -1
+weibaTX/weibaTX (2)
+  rotate: false
+  xy: 1442, 709
+  size: 191, 262
+  orig: 500, 500
+  offset: 144, 139
+  index: -1
+weibaTX/weibaTX (3)
+  rotate: false
+  xy: 851, 450
+  size: 193, 292
+  orig: 500, 500
+  offset: 142, 130
+  index: -1
+weibaTX/weibaTX (4)
+  rotate: true
+  xy: 881, 744
+  size: 195, 305
+  orig: 500, 500
+  offset: 154, 133
+  index: -1
+weibaTX/weibaTX (5)
+  rotate: false
+  xy: 1628, 976
+  size: 185, 310
+  orig: 500, 500
+  offset: 157, 132
+  index: -1
+weibaTX/weibaTX (6)
+  rotate: true
+  xy: 452, 200
+  size: 209, 312
+  orig: 500, 500
+  offset: 136, 132
+  index: -1
+weibaTX/weibaTX (7)
+  rotate: false
+  xy: 1415, 973
+  size: 211, 313
+  orig: 500, 500
+  offset: 134, 127
+  index: -1
+weibaTX/weibaTX (8)
+  rotate: false
+  xy: 1216, 468
+  size: 209, 276
+  orig: 500, 500
+  offset: 135, 136
+  index: -1
+weibaTX/weibaTX (9)
+  rotate: false
+  xy: 1427, 446
+  size: 197, 261
+  orig: 500, 500
+  offset: 142, 140
+  index: -1
+xya
+  rotate: true
+  xy: 851, 418
+  size: 30, 41
+  orig: 30, 41
+  offset: 0, 0
+  index: -1
+xyb
+  rotate: true
+  xy: 1747, 469
+  size: 25, 38
+  orig: 25, 38
+  offset: 0, 0
+  index: -1
+yz
+  rotate: false
+  xy: 2, 874
+  size: 877, 412
+  orig: 1068, 412
+  offset: 0, 0
+  index: -1

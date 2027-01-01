@@ -1,0 +1,145 @@
+g254.webp
+size: 1414,1414
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/bao1/bao1_0
+  rotate: false
+  xy: 978, 466
+  size: 284, 286
+  orig: 450, 450
+  offset: 82, 82
+  index: -1
+images/bao1/bao1_1
+  rotate: true
+  xy: 694, 1131
+  size: 281, 282
+  orig: 450, 450
+  offset: 84, 86
+  index: -1
+images/bao1/bao1_10
+  rotate: true
+  xy: 349, 714
+  size: 344, 343
+  orig: 450, 450
+  offset: 41, 71
+  index: -1
+images/bao1/bao1_11
+  rotate: true
+  xy: 355, 1071
+  size: 341, 337
+  orig: 450, 450
+  offset: 39, 71
+  index: -1
+images/bao1/bao1_12
+  rotate: false
+  xy: 658, 382
+  size: 318, 330
+  orig: 450, 450
+  offset: 55, 72
+  index: -1
+images/bao1/bao1_13
+  rotate: false
+  xy: 975, 53
+  size: 317, 327
+  orig: 450, 450
+  offset: 57, 74
+  index: -1
+images/bao1/bao1_14
+  rotate: true
+  xy: 1046, 900
+  size: 185, 303
+  orig: 450, 450
+  offset: 142, 98
+  index: -1
+images/bao1/bao1_15
+  rotate: true
+  xy: 1046, 754
+  size: 144, 300
+  orig: 450, 450
+  offset: 143, 99
+  index: -1
+images/bao1/bao1_16
+  rotate: true
+  xy: 694, 991
+  size: 138, 273
+  orig: 450, 450
+  offset: 145, 100
+  index: -1
+images/bao1/bao1_17
+  rotate: false
+  xy: 694, 720
+  size: 137, 269
+  orig: 450, 450
+  offset: 144, 102
+  index: -1
+images/bao1/bao1_18
+  rotate: false
+  xy: 1294, 1144
+  size: 83, 268
+  orig: 450, 450
+  offset: 195, 102
+  index: -1
+images/bao1/bao1_2
+  rotate: true
+  xy: 978, 1087
+  size: 325, 311
+  orig: 450, 450
+  offset: 62, 77
+  index: -1
+images/bao1/bao1_3
+  rotate: true
+  xy: 658, 51
+  size: 329, 315
+  orig: 450, 450
+  offset: 56, 77
+  index: -1
+images/bao1/bao1_4
+  rotate: true
+  xy: 335, 18
+  size: 337, 321
+  orig: 450, 450
+  offset: 51, 73
+  index: -1
+images/bao1/bao1_5
+  rotate: true
+  xy: 333, 357
+  size: 348, 323
+  orig: 450, 450
+  offset: 45, 71
+  index: -1
+images/bao1/bao1_6
+  rotate: true
+  xy: 2, 354
+  size: 351, 329
+  orig: 450, 450
+  offset: 42, 69
+  index: -1
+images/bao1/bao1_7
+  rotate: true
+  xy: 2, 2
+  size: 350, 331
+  orig: 450, 450
+  offset: 38, 67
+  index: -1
+images/bao1/bao1_8
+  rotate: false
+  xy: 2, 1060
+  size: 351, 352
+  orig: 450, 450
+  offset: 36, 69
+  index: -1
+images/bao1/bao1_9
+  rotate: false
+  xy: 2, 707
+  size: 345, 351
+  orig: 450, 450
+  offset: 42, 69
+  index: -1
+images/glow1_0
+  rotate: false
+  xy: 833, 778
+  size: 211, 211
+  orig: 300, 300
+  offset: 45, 45
+  index: -1

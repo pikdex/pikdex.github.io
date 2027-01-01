@@ -1,0 +1,166 @@
+sanim_115042.png
+size: 173,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bc_chibh
+  rotate: false
+  xy: 117, 49
+  size: 30, 28
+  orig: 30, 28
+  offset: 0, 0
+  index: -1
+bc_jiaoh
+  rotate: true
+  xy: 108, 2
+  size: 17, 13
+  orig: 17, 13
+  offset: 0, 0
+  index: -1
+bc_jiaoq
+  rotate: true
+  xy: 76, 2
+  size: 17, 14
+  orig: 17, 14
+  offset: 0, 0
+  index: -1
+bc_shouq
+  rotate: false
+  xy: 41, 16
+  size: 30, 28
+  orig: 30, 28
+  offset: 0, 0
+  index: -1
+bc_st
+  rotate: false
+  xy: 124, 79
+  size: 42, 32
+  orig: 42, 32
+  offset: 0, 0
+  index: -1
+bc_tou
+  rotate: true
+  xy: 77, 51
+  size: 27, 38
+  orig: 27, 38
+  offset: 0, 0
+  index: -1
+bc_zui
+  rotate: true
+  xy: 123, 3
+  size: 16, 14
+  orig: 16, 14
+  offset: 0, 0
+  index: -1
+cm_jiao
+  rotate: false
+  xy: 149, 28
+  size: 19, 14
+  orig: 19, 14
+  offset: 0, 0
+  index: -1
+cm_shou
+  rotate: true
+  xy: 51, 46
+  size: 34, 24
+  orig: 34, 24
+  offset: 0, 0
+  index: -1
+cm_st
+  rotate: false
+  xy: 2, 49
+  size: 47, 31
+  orig: 47, 31
+  offset: 0, 0
+  index: -1
+cm_tou
+  rotate: false
+  xy: 2, 8
+  size: 37, 39
+  orig: 37, 39
+  offset: 0, 0
+  index: -1
+wuqi
+  rotate: false
+  xy: 2, 82
+  size: 75, 58
+  orig: 75, 58
+  offset: 0, 0
+  index: -1
+yinying
+  rotate: false
+  xy: 79, 113
+  size: 80, 27
+  orig: 80, 27
+  offset: 0, 0
+  index: -1
+zc_bihou
+  rotate: false
+  xy: 149, 44
+  size: 22, 33
+  orig: 22, 33
+  offset: 0, 0
+  index: -1
+zc_jiaoh
+  rotate: false
+  xy: 41, 2
+  size: 17, 12
+  orig: 17, 12
+  offset: 0, 0
+  index: -1
+zc_jiaoq
+  rotate: true
+  xy: 92, 2
+  size: 17, 14
+  orig: 17, 14
+  offset: 0, 0
+  index: -1
+zc_shou1
+  rotate: false
+  xy: 109, 21
+  size: 25, 26
+  orig: 25, 26
+  offset: 0, 0
+  index: -1
+zc_shouh
+  rotate: false
+  xy: 139, 11
+  size: 16, 15
+  orig: 16, 15
+  offset: 0, 0
+  index: -1
+zc_st
+  rotate: false
+  xy: 79, 80
+  size: 43, 31
+  orig: 43, 31
+  offset: 0, 0
+  index: -1
+zc_tou2
+  rotate: false
+  xy: 77, 21
+  size: 30, 28
+  orig: 30, 28
+  offset: 0, 0
+  index: -1
+zc_toumao1
+  rotate: true
+  xy: 136, 35
+  size: 12, 11
+  orig: 12, 11
+  offset: 0, 0
+  index: -1
+zc_toumao2
+  rotate: true
+  xy: 60, 2
+  size: 12, 14
+  orig: 12, 14
+  offset: 0, 0
+  index: -1
+zc_toumao3
+  rotate: false
+  xy: 157, 13
+  size: 14, 13
+  orig: 14, 13
+  offset: 0, 0
+  index: -1

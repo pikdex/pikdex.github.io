@@ -1,0 +1,82 @@
+g39.webp
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Pasted_f
+  rotate: false
+  xy: 216, 189
+  size: 25, 21
+  orig: 27, 23
+  offset: 1, 1
+  index: -1
+Pasted_h
+  rotate: false
+  xy: 182, 172
+  size: 22, 18
+  orig: 24, 20
+  offset: 1, 1
+  index: -1
+Pasted_l
+  rotate: true
+  xy: 108, 94
+  size: 22, 19
+  orig: 25, 22
+  offset: 1, 1
+  index: -1
+motianlunA
+  rotate: false
+  xy: 108, 118
+  size: 72, 72
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+motianlunB
+  rotate: false
+  xy: 182, 98
+  size: 72, 72
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+pixian_ai1
+  rotate: false
+  xy: 129, 14
+  size: 58, 82
+  orig: 58, 82
+  offset: 0, 0
+  index: -1
+pixian_ai2
+  rotate: false
+  xy: 189, 16
+  size: 58, 80
+  orig: 58, 80
+  offset: 0, 0
+  index: -1
+zhijiaA
+  rotate: false
+  xy: 108, 192
+  size: 106, 62
+  orig: 109, 64
+  offset: 1, 1
+  index: -1
+zhijiaB
+  rotate: true
+  xy: 2, 4
+  size: 88, 108
+  orig: 91, 111
+  offset: 2, 1
+  index: -1
+zhijiaC
+  rotate: false
+  xy: 2, 94
+  size: 104, 160
+  orig: 106, 162
+  offset: 1, 1
+  index: -1
+zhijiaD
+  rotate: false
+  xy: 216, 212
+  size: 37, 42
+  orig: 39, 45
+  offset: 1, 2
+  index: -1

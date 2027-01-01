@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="ru"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pikdex: как на телефоне</title><link rel="icon" href="img/ikon.png"><link rel="stylesheet" href="fonts.css?v=d5e43f7a">
+<script>if (matchMedia("(pointer:coarse)").matches) location.replace("phone.html?phone" + location.hash);</script>
+<style>
+*{box-sizing:border-box}body{margin:0;height:100vh;overflow:hidden;background:#141b2b;color:#fff;font:500 16px/1.5 "Golos Text",system-ui,sans-serif;display:grid;grid-template-rows:58px 1fr}
+header{position:relative;z-index:1;display:flex;align-items:center;gap:24px;padding:0 18px;background:#141b2b}header a.logo{font:800 20px Unbounded,sans-serif;color:#fff;text-decoration:none}
+.vsw{margin-left:auto;display:flex;gap:3px;padding:3px;border-radius:22px;background:#ffffff1a}.vsw>*{display:flex;align-items:center;min-height:36px;padding:0 15px;border-radius:18px;color:#c6d0e4;text-decoration:none;font-weight:600;font-size:15px}.vsw a:hover{color:#fff}.vsw .on{background:#ffc02e;color:#141b2b}
+main{position:relative;min-height:0;display:grid;place-items:center;overflow:hidden}main:before{content:"";position:absolute;inset:-40px;background:url(img/home.jpg) 50% 60%/cover;filter:blur(16px) brightness(.62)}
+.ph{position:relative;--h:min(calc(100vh - 92px),892px);height:var(--h);width:calc(var(--h)*.4686);min-width:340px;border-radius:52px;background:#05070d;padding:12px;box-shadow:0 0 0 2px #3a4358,0 40px 90px #000b,inset 0 0 0 1px #56617a}
+.ph:before,.ph:after{content:"";position:absolute;background:#2b3347;border-radius:3px}.ph:before{left:-5px;top:21%;width:4px;height:58px;box-shadow:0 74px 0 #2b3347}.ph:after{right:-5px;top:25%;width:4px;height:88px}
+.sc{position:relative;height:100%;border-radius:41px;overflow:hidden;background:#141b2b;display:grid;grid-template-rows:30px 1fr}.st{display:flex;justify-content:space-between;align-items:center;padding:0 26px;font-size:13px;font-weight:600}.st i{position:absolute;left:50%;top:9px;width:13px;height:13px;margin-left:-7px;border-radius:50%;background:#000;box-shadow:0 0 0 2px #1f2940}
+.bx{min-height:0;overflow:hidden;position:relative}iframe{border:0;display:block;width:412px;transform-origin:0 0;background:#e9eef5}
+</style></head><body>
+<header><a class="logo" href="desk.html?desk#/"><img src="img/logo.svg" alt="Pikdex" width="130" height="25"></a><div class="vsw" role="group" aria-label="Версия"><a href="desk.html?desk" id="pc">Компьютер</a><span class="on">Телефон</span></div></header>
+<main><div class="ph"><div class="sc"><div class="st"><span id="tm"></span><i></i><span>Pikdex</span></div><div class="bx" id="bx"><iframe id="f" title="Телефонная версия"></iframe></div></div></div></main>
+<script>
+const f = document.getElementById("f"), bx = document.getElementById("bx"), fit = () => { const k = bx.clientWidth / 412; f.style.transform = `scale(${k})`; f.style.height = Math.ceil(bx.clientHeight / k) + "px"; }; fit(); addEventListener("resize", fit);
+f.src = "phone.html?phone" + (location.hash || "#/"); const h = () => { try { return f.contentWindow.location.hash || "#/"; } catch (e) { return "#/"; } };
+setInterval(() => { const x = h(); if (x !== location.hash) history.replaceState(null, "", x); }, 400); document.getElementById("pc").onclick = e => { e.preventDefault(); location.href = "desk.html?desk" + h(); };
+const t = () => { document.getElementById("tm").textContent = new Date().toLocaleTimeString("ru-RU", {hour: "2-digit", minute: "2-digit"}); }; t(); setInterval(t, 10000);
+f.addEventListener("load", () => { try { const s = f.contentDocument.createElement("style"); s.textContent = "html{scrollbar-width:none}"; f.contentDocument.head.append(s); } catch (e) { /* чужая страница */ } });
+</script></body></html>

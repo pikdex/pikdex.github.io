@@ -1,0 +1,145 @@
+sstay_445083.png
+size: 1950,657
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_L_hand
+  rotate: true
+  xy: 1714, 406
+  size: 249, 234
+  orig: 249, 234
+  offset: 0, 0
+  index: -1
+B_R_hand
+  rotate: true
+  xy: 758, 165
+  size: 260, 244
+  orig: 260, 244
+  offset: 0, 0
+  index: -1
+B_eyes
+  rotate: true
+  xy: 1880, 13
+  size: 192, 30
+  orig: 192, 30
+  offset: 0, 0
+  index: -1
+D_L_foot
+  rotate: true
+  xy: 1146, 4
+  size: 173, 149
+  orig: 173, 149
+  offset: 0, 0
+  index: -1
+D_L_hand
+  rotate: false
+  xy: 1297, 145
+  size: 178, 140
+  orig: 178, 140
+  offset: 0, 0
+  index: -1
+D_L_yandai
+  rotate: true
+  xy: 645, 3
+  size: 18, 57
+  orig: 18, 57
+  offset: 0, 0
+  index: -1
+D_L_yanzhu
+  rotate: false
+  xy: 1912, 128
+  size: 35, 77
+  orig: 35, 77
+  offset: 0, 0
+  index: -1
+D_R_foot
+  rotate: false
+  xy: 758, 21
+  size: 201, 142
+  orig: 201, 142
+  offset: 0, 0
+  index: -1
+D_R_hand
+  rotate: true
+  xy: 1248, 287
+  size: 138, 185
+  orig: 138, 185
+  offset: 0, 0
+  index: -1
+D_R_yandai
+  rotate: true
+  xy: 704, 7
+  size: 14, 52
+  orig: 25, 52
+  offset: 0, 0
+  index: -1
+D_R_yanzhu
+  rotate: false
+  xy: 1912, 52
+  size: 33, 74
+  orig: 38, 74
+  offset: 5, 0
+  index: -1
+D_body
+  rotate: false
+  xy: 2, 5
+  size: 641, 650
+  orig: 641, 650
+  offset: 0, 0
+  index: -1
+D_hand_yz
+  rotate: true
+  xy: 1494, 23
+  size: 632, 218
+  orig: 632, 218
+  offset: 0, 0
+  index: -1
+D_mouth
+  rotate: false
+  xy: 645, 363
+  size: 64, 62
+  orig: 64, 62
+  offset: 0, 0
+  index: -1
+D_touHA
+  rotate: true
+  xy: 961, 10
+  size: 153, 183
+  orig: 153, 183
+  offset: 0, 0
+  index: -1
+D_touHB
+  rotate: true
+  xy: 1297, 2
+  size: 141, 151
+  orig: 141, 151
+  offset: 0, 0
+  index: -1
+D_touQA
+  rotate: false
+  xy: 1714, 20
+  size: 164, 185
+  orig: 164, 186
+  offset: 0, 1
+  index: -1
+D_touQB
+  rotate: false
+  xy: 1004, 179
+  size: 242, 246
+  orig: 242, 246
+  offset: 0, 0
+  index: -1
+D_touQC
+  rotate: false
+  xy: 1714, 207
+  size: 206, 197
+  orig: 206, 197
+  offset: 0, 0
+  index: -1
+yz
+  rotate: false
+  xy: 645, 427
+  size: 847, 228
+  orig: 847, 228
+  offset: 0, 0
+  index: -1

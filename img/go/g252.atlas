@@ -1,0 +1,40 @@
+g252.webp
+size: 582,159
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+C_box1
+  rotate: false
+  xy: 174, 4
+  size: 159, 153
+  orig: 194, 179
+  offset: 17, 6
+  index: -1
+C_box2
+  rotate: false
+  xy: 335, 12
+  size: 145, 145
+  orig: 148, 154
+  offset: 2, 1
+  index: -1
+C_box3
+  rotate: false
+  xy: 482, 32
+  size: 98, 125
+  orig: 105, 127
+  offset: 3, 1
+  index: -1
+box1
+  rotate: true
+  xy: 118, 2
+  size: 155, 54
+  orig: 155, 54
+  offset: 0, 0
+  index: -1
+box2
+  rotate: true
+  xy: 2, 2
+  size: 155, 114
+  orig: 156, 114
+  offset: 1, 0
+  index: -1

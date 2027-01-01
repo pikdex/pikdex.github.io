@@ -1,0 +1,131 @@
+sanim_145073.png
+size: 142,46
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b_toufa
+  rotate: false
+  xy: 84, 22
+  size: 28, 22
+  orig: 28, 22
+  offset: 0, 0
+  index: -1
+b_youerduo
+  rotate: true
+  xy: 107, 5
+  size: 15, 19
+  orig: 15, 19
+  offset: 0, 0
+  index: -1
+b_zuoerduo
+  rotate: false
+  xy: 16, 2
+  size: 11, 13
+  orig: 11, 13
+  offset: 0, 0
+  index: -1
+yinzi
+  rotate: false
+  xy: 2, 17
+  size: 80, 27
+  orig: 80, 27
+  offset: 0, 0
+  index: -1
+z_shenti
+  rotate: false
+  xy: 128, 9
+  size: 8, 11
+  orig: 8, 11
+  offset: 0, 0
+  index: -1
+z_tou
+  rotate: true
+  xy: 114, 22
+  size: 22, 24
+  orig: 22, 24
+  offset: 0, 0
+  index: -1
+z_yanjing
+  rotate: false
+  xy: 58, 8
+  size: 16, 7
+  orig: 16, 7
+  offset: 0, 0
+  index: -1
+z_youdabi
+  rotate: false
+  xy: 65, 2
+  size: 4, 4
+  orig: 6, 6
+  offset: 1, 1
+  index: -1
+z_yougebo
+  rotate: true
+  xy: 29, 2
+  size: 13, 11
+  orig: 13, 11
+  offset: 0, 0
+  index: -1
+z_youshou
+  rotate: false
+  xy: 136, 2
+  size: 4, 5
+  orig: 6, 7
+  offset: 1, 1
+  index: -1
+z_youtui
+  rotate: false
+  xy: 84, 3
+  size: 21, 17
+  orig: 21, 17
+  offset: 0, 0
+  index: -1
+z_youxiaobi
+  rotate: true
+  xy: 128, 2
+  size: 5, 6
+  orig: 7, 8
+  offset: 1, 1
+  index: -1
+z_zuodabi
+  rotate: false
+  xy: 71, 2
+  size: 3, 4
+  orig: 5, 6
+  offset: 1, 1
+  index: -1
+z_zuogebo
+  rotate: true
+  xy: 2, 2
+  size: 13, 12
+  orig: 13, 12
+  offset: 0, 0
+  index: -1
+z_zuoshou
+  rotate: true
+  xy: 58, 2
+  size: 4, 5
+  orig: 6, 7
+  offset: 1, 1
+  index: -1
+z_zuotui
+  rotate: true
+  xy: 42, 3
+  size: 12, 14
+  orig: 13, 14
+  offset: 1, 0
+  index: -1
+z_zuoxiaobi
+  rotate: false
+  xy: 76, 8
+  size: 6, 7
+  orig: 8, 9
+  offset: 1, 1
+  index: -1
+zui
+  rotate: false
+  xy: 138, 18
+  size: 2, 2
+  orig: 4, 4
+  offset: 1, 1
+  index: -1

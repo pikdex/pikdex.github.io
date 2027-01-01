@@ -1,0 +1,138 @@
+zcr.webp
+size: 445,445
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jsq1_0
+  rotate: false
+  xy: 298, 31
+  size: 124, 58
+  orig: 200, 100
+  offset: 38, 22
+  index: -1
+lx
+  rotate: false
+  xy: 311, 237
+  size: 28, 39
+  orig: 29, 39
+  offset: 0, 0
+  index: -1
+mh2_0
+  rotate: false
+  xy: 273, 229
+  size: 36, 47
+  orig: 70, 70
+  offset: 17, 12
+  index: -1
+mh_0
+  rotate: false
+  xy: 146, 288
+  size: 136, 67
+  orig: 200, 200
+  offset: 32, 67
+  index: -1
+wl/wl_0
+  rotate: false
+  xy: 0, 357
+  size: 140, 88
+  orig: 200, 200
+  offset: 24, 52
+  index: -1
+wl/wl_10
+  rotate: true
+  xy: 81, 3
+  size: 132, 63
+  orig: 200, 200
+  offset: 33, 71
+  index: -1
+wl/wl_12
+  rotate: false
+  xy: 146, 228
+  size: 125, 58
+  orig: 200, 200
+  offset: 38, 70
+  index: -1
+wl/wl_14
+  rotate: false
+  xy: 214, 155
+  size: 125, 71
+  orig: 200, 200
+  offset: 38, 57
+  index: -1
+wl/wl_16
+  rotate: true
+  xy: 239, 23
+  size: 125, 57
+  orig: 200, 200
+  offset: 38, 71
+  index: -1
+wl/wl_18
+  rotate: true
+  xy: 87, 228
+  size: 127, 57
+  orig: 200, 200
+  offset: 36, 71
+  index: -1
+wl/wl_2
+  rotate: false
+  xy: 142, 357
+  size: 140, 88
+  orig: 200, 200
+  offset: 25, 50
+  index: -1
+wl/wl_20
+  rotate: false
+  xy: 298, 91
+  size: 125, 57
+  orig: 200, 200
+  offset: 38, 71
+  index: -1
+wl/wl_22
+  rotate: true
+  xy: 341, 150
+  size: 126, 90
+  orig: 200, 200
+  offset: 37, 50
+  index: -1
+wl/wl_24
+  rotate: false
+  xy: 87, 146
+  size: 125, 80
+  orig: 200, 200
+  offset: 38, 53
+  index: -1
+wl/wl_26
+  rotate: true
+  xy: 0, 0
+  size: 135, 79
+  orig: 200, 200
+  offset: 28, 56
+  index: -1
+wl/wl_28
+  rotate: true
+  xy: 0, 137
+  size: 139, 85
+  orig: 200, 200
+  offset: 24, 54
+  index: -1
+wl/wl_4
+  rotate: false
+  xy: 284, 359
+  size: 140, 86
+  orig: 200, 200
+  offset: 27, 50
+  index: -1
+wl/wl_6
+  rotate: true
+  xy: 146, 7
+  size: 137, 91
+  orig: 200, 200
+  offset: 29, 50
+  index: -1
+wl/wl_8
+  rotate: false
+  xy: 284, 278
+  size: 140, 79
+  orig: 200, 200
+  offset: 28, 63
+  index: -1

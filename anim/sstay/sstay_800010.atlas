@@ -1,0 +1,180 @@
+sstay_800010.png
+size: 1353,1022
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_01
+  rotate: false
+  xy: 1254, 219
+  size: 79, 85
+  orig: 82, 87
+  offset: 2, 1
+  index: -1
+1_02
+  rotate: false
+  xy: 1254, 306
+  size: 84, 84
+  orig: 84, 84
+  offset: 0, 0
+  index: -1
+1_03
+  rotate: true
+  xy: 0, 0
+  size: 92, 240
+  orig: 94, 246
+  offset: 1, 5
+  index: -1
+1_04
+  rotate: false
+  xy: 903, 734
+  size: 251, 288
+  orig: 251, 288
+  offset: 0, 0
+  index: -1
+1_05
+  rotate: false
+  xy: 968, 172
+  size: 152, 167
+  orig: 155, 167
+  offset: 1, 0
+  index: -1
+1_06
+  rotate: false
+  xy: 968, 12
+  size: 143, 158
+  orig: 144, 159
+  offset: 0, 0
+  index: -1
+1_07
+  rotate: false
+  xy: 903, 596
+  size: 63, 65
+  orig: 66, 67
+  offset: 3, 1
+  index: -1
+1_08
+  rotate: true
+  xy: 1156, 691
+  size: 331, 184
+  orig: 342, 185
+  offset: 11, 1
+  index: -1
+1_09
+  rotate: true
+  xy: 587, 8
+  size: 55, 118
+  orig: 57, 120
+  offset: 1, 1
+  index: -1
+1_10
+  rotate: false
+  xy: 1254, 96
+  size: 41, 121
+  orig: 41, 121
+  offset: 0, 0
+  index: -1
+1_11
+  rotate: false
+  xy: 588, 567
+  size: 313, 455
+  orig: 313, 456
+  offset: 0, 0
+  index: -1
+1_12
+  rotate: false
+  xy: 707, 26
+  size: 47, 37
+  orig: 47, 37
+  offset: 0, 0
+  index: -1
+1_13
+  rotate: false
+  xy: 1113, 10
+  size: 116, 96
+  orig: 117, 101
+  offset: 1, 1
+  index: -1
+1_14
+  rotate: true
+  xy: 820, 28
+  size: 143, 146
+  orig: 143, 147
+  offset: 0, 0
+  index: -1
+1_15
+  rotate: true
+  xy: 430, 0
+  size: 92, 155
+  orig: 127, 175
+  offset: 34, 2
+  index: -1
+1_16
+  rotate: true
+  xy: 242, 14
+  size: 78, 186
+  orig: 78, 189
+  offset: 0, 1
+  index: -1
+1_17
+  rotate: true
+  xy: 903, 663
+  size: 69, 63
+  orig: 69, 63
+  offset: 0, 0
+  index: -1
+1_18
+  rotate: false
+  xy: 1115, 395
+  size: 149, 294
+  orig: 151, 295
+  offset: 1, 1
+  index: -1
+1_19
+  rotate: false
+  xy: 968, 341
+  size: 145, 391
+  orig: 147, 439
+  offset: 1, 48
+  index: -1
+1_20
+  rotate: false
+  xy: 1266, 540
+  size: 87, 149
+  orig: 90, 152
+  offset: 1, 1
+  index: -1
+1_21
+  rotate: false
+  xy: 1122, 108
+  size: 130, 285
+  orig: 132, 302
+  offset: 1, 16
+  index: -1
+1_22
+  rotate: false
+  xy: 820, 173
+  size: 146, 392
+  orig: 148, 410
+  offset: 2, 0
+  index: -1
+1_23
+  rotate: false
+  xy: 1266, 392
+  size: 76, 146
+  orig: 78, 148
+  offset: 1, 2
+  index: -1
+1_24
+  rotate: false
+  xy: 0, 94
+  size: 586, 928
+  orig: 587, 951
+  offset: 0, 23
+  index: -1
+lushaminai_yy
+  rotate: true
+  xy: 588, 65
+  size: 500, 230
+  orig: 500, 230
+  offset: 0, 0
+  index: -1

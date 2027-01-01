@@ -1,0 +1,61 @@
+g305.webp
+size: 532,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+A_suo_1
+  rotate: true
+  xy: 470, 462
+  size: 68, 60
+  orig: 70, 62
+  offset: 1, 1
+  index: -1
+A_suo_2
+  rotate: false
+  xy: 363, 60
+  size: 85, 79
+  orig: 87, 81
+  offset: 1, 1
+  index: -1
+A_xing
+  rotate: false
+  xy: 470, 404
+  size: 56, 56
+  orig: 84, 83
+  offset: 13, 14
+  index: -1
+quan1
+  rotate: false
+  xy: 2, 35
+  size: 223, 223
+  orig: 223, 224
+  offset: 0, 1
+  index: -1
+quan2
+  rotate: false
+  xy: 273, 336
+  size: 195, 194
+  orig: 223, 224
+  offset: 14, 16
+  index: -1
+quan3
+  rotate: false
+  xy: 273, 141
+  size: 193, 193
+  orig: 223, 224
+  offset: 15, 16
+  index: -1
+quan4
+  rotate: false
+  xy: 227, 5
+  size: 134, 134
+  orig: 223, 224
+  offset: 45, 46
+  index: -1
+quan5_0
+  rotate: false
+  xy: 2, 260
+  size: 269, 270
+  orig: 350, 350
+  offset: 40, 40
+  index: -1

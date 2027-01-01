@@ -1,0 +1,33 @@
+g291.webp
+size: 568,568
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/baoxiang
+  rotate: true
+  xy: 0, 0
+  size: 128, 124
+  orig: 128, 124
+  offset: 0, 0
+  index: -1
+images/glow1_0
+  rotate: false
+  xy: 0, 130
+  size: 184, 184
+  orig: 300, 300
+  offset: 58, 58
+  index: -1
+images/guang1_0
+  rotate: false
+  xy: 0, 316
+  size: 252, 252
+  orig: 300, 300
+  offset: 25, 23
+  index: -1
+images/xx3_0
+  rotate: false
+  xy: 126, 44
+  size: 84, 84
+  orig: 100, 100
+  offset: 8, 8
+  index: -1

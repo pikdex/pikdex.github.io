@@ -1,0 +1,1272 @@
+sanim_225051.png
+size: 1999,1634
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1zs1
+  rotate: true
+  xy: 899, 168
+  size: 28, 14
+  orig: 28, 14
+  offset: 0, 0
+  index: -1
+1zs2
+  rotate: true
+  xy: 1349, 276
+  size: 26, 20
+  orig: 26, 20
+  offset: 0, 0
+  index: -1
+1zs3
+  rotate: true
+  xy: 994, 707
+  size: 20, 22
+  orig: 21, 22
+  offset: 0, 0
+  index: -1
+1zxb
+  rotate: false
+  xy: 878, 948
+  size: 28, 21
+  orig: 28, 21
+  offset: 0, 0
+  index: -1
+TJH/1_00000
+  rotate: true
+  xy: 744, 823
+  size: 123, 126
+  orig: 150, 150
+  offset: 13, 10
+  index: -1
+TJH/1_00001
+  rotate: true
+  xy: 749, 948
+  size: 124, 127
+  orig: 150, 150
+  offset: 13, 9
+  index: -1
+TJH/1_00002
+  rotate: false
+  xy: 175, 164
+  size: 124, 126
+  orig: 150, 150
+  offset: 13, 9
+  index: -1
+TJH/1_00003
+  rotate: false
+  xy: 743, 695
+  size: 124, 126
+  orig: 150, 150
+  offset: 13, 9
+  index: -1
+TJH/1_00004
+  rotate: false
+  xy: 1864, 1014
+  size: 123, 125
+  orig: 150, 150
+  offset: 14, 9
+  index: -1
+TJH/1_00005
+  rotate: false
+  xy: 872, 821
+  size: 124, 125
+  orig: 150, 150
+  offset: 13, 9
+  index: -1
+TJH/1_00006
+  rotate: false
+  xy: 869, 695
+  size: 123, 124
+  orig: 150, 150
+  offset: 14, 9
+  index: -1
+TJH/1_00007
+  rotate: false
+  xy: 896, 445
+  size: 122, 122
+  orig: 150, 150
+  offset: 14, 10
+  index: -1
+TJH/1_00008
+  rotate: false
+  xy: 998, 729
+  size: 121, 122
+  orig: 150, 150
+  offset: 14, 10
+  index: -1
+TJH/1_00009
+  rotate: false
+  xy: 1020, 357
+  size: 122, 120
+  orig: 150, 150
+  offset: 13, 11
+  index: -1
+TJH/1_00010
+  rotate: false
+  xy: 1003, 114
+  size: 122, 120
+  orig: 150, 150
+  offset: 13, 11
+  index: -1
+TJH/1_00011
+  rotate: false
+  xy: 1127, 114
+  size: 122, 120
+  orig: 150, 150
+  offset: 12, 11
+  index: -1
+TJH/1_00012
+  rotate: false
+  xy: 1138, 236
+  size: 120, 119
+  orig: 150, 150
+  offset: 12, 12
+  index: -1
+TJH/1_00013
+  rotate: true
+  xy: 1473, 1012
+  size: 121, 119
+  orig: 150, 150
+  offset: 11, 12
+  index: -1
+TJH/1_00014
+  rotate: false
+  xy: 1251, 114
+  size: 122, 120
+  orig: 150, 150
+  offset: 11, 12
+  index: -1
+TJH/1_00015
+  rotate: true
+  xy: 896, 569
+  size: 124, 120
+  orig: 150, 150
+  offset: 11, 12
+  index: -1
+TJH/1_00016
+  rotate: true
+  xy: 1018, 604
+  size: 123, 119
+  orig: 150, 150
+  offset: 12, 13
+  index: -1
+TJH/1_00017
+  rotate: false
+  xy: 1472, 893
+  size: 121, 117
+  orig: 150, 150
+  offset: 14, 14
+  index: -1
+TJH/1_00018
+  rotate: true
+  xy: 1139, 643
+  size: 118, 117
+  orig: 150, 150
+  offset: 16, 14
+  index: -1
+TJH/1_00019
+  rotate: true
+  xy: 1121, 763
+  size: 121, 117
+  orig: 150, 150
+  offset: 14, 14
+  index: -1
+TJH/1_00020
+  rotate: false
+  xy: 1837, 774
+  size: 120, 117
+  orig: 150, 150
+  offset: 15, 14
+  index: -1
+TJH/1_00021
+  rotate: true
+  xy: 1595, 893
+  size: 118, 119
+  orig: 150, 150
+  offset: 17, 14
+  index: -1
+TJH/1_00022
+  rotate: false
+  xy: 1595, 771
+  size: 119, 120
+  orig: 150, 150
+  offset: 16, 14
+  index: -1
+TJH/1_00023
+  rotate: false
+  xy: 1716, 894
+  size: 119, 121
+  orig: 150, 150
+  offset: 16, 14
+  index: -1
+TJH/1_00024
+  rotate: true
+  xy: 1837, 893
+  size: 119, 121
+  orig: 150, 150
+  offset: 15, 14
+  index: -1
+TJH/1_00025
+  rotate: false
+  xy: 1240, 765
+  size: 119, 121
+  orig: 150, 150
+  offset: 15, 14
+  index: -1
+TJH/1_00026
+  rotate: false
+  xy: 1020, 479
+  size: 119, 123
+  orig: 150, 150
+  offset: 15, 13
+  index: -1
+TJH/1_00027
+  rotate: false
+  xy: 880, 198
+  size: 121, 123
+  orig: 150, 150
+  offset: 15, 13
+  index: -1
+TJH/1_00028
+  rotate: false
+  xy: 1226, 1012
+  size: 121, 121
+  orig: 150, 150
+  offset: 15, 13
+  index: -1
+TJH/1_00029
+  rotate: false
+  xy: 1472, 772
+  size: 121, 119
+  orig: 150, 150
+  offset: 15, 13
+  index: -1
+TJH/1_00030
+  rotate: false
+  xy: 1594, 1013
+  size: 120, 121
+  orig: 150, 150
+  offset: 15, 13
+  index: -1
+TJH/1_00031
+  rotate: true
+  xy: 1013, 236
+  size: 119, 123
+  orig: 150, 150
+  offset: 17, 12
+  index: -1
+TJH/1_00032
+  rotate: false
+  xy: 1107, 1010
+  size: 117, 122
+  orig: 150, 150
+  offset: 18, 13
+  index: -1
+TJH/1_00033
+  rotate: false
+  xy: 1119, 886
+  size: 117, 122
+  orig: 150, 150
+  offset: 17, 13
+  index: -1
+TJH/1_00034
+  rotate: false
+  xy: 1716, 771
+  size: 119, 121
+  orig: 150, 150
+  offset: 15, 13
+  index: -1
+TJH/1_00035
+  rotate: true
+  xy: 1349, 1013
+  size: 120, 122
+  orig: 150, 150
+  offset: 14, 12
+  index: -1
+TJH/1_00036
+  rotate: false
+  xy: 1238, 888
+  size: 119, 122
+  orig: 150, 150
+  offset: 14, 12
+  index: -1
+TJH/1_00037
+  rotate: false
+  xy: 998, 853
+  size: 119, 124
+  orig: 150, 150
+  offset: 14, 11
+  index: -1
+TJH/1_00038
+  rotate: true
+  xy: 887, 323
+  size: 120, 124
+  orig: 150, 150
+  offset: 14, 11
+  index: -1
+TJH/1_00039
+  rotate: true
+  xy: 1736, 1017
+  size: 122, 126
+  orig: 150, 150
+  offset: 13, 10
+  index: -1
+TJH/2_00000
+  rotate: true
+  xy: 992, 2
+  size: 110, 115
+  orig: 150, 150
+  offset: 20, 15
+  index: -1
+TJH/2_00001
+  rotate: false
+  xy: 1359, 896
+  size: 111, 115
+  orig: 150, 150
+  offset: 19, 15
+  index: -1
+TJH/2_00002
+  rotate: false
+  xy: 1141, 527
+  size: 111, 114
+  orig: 150, 150
+  offset: 19, 15
+  index: -1
+TJH/2_00003
+  rotate: false
+  xy: 1144, 411
+  size: 111, 114
+  orig: 150, 150
+  offset: 19, 15
+  index: -1
+TJH/2_00004
+  rotate: false
+  xy: 1371, 611
+  size: 112, 113
+  orig: 150, 150
+  offset: 19, 15
+  index: -1
+TJH/2_00005
+  rotate: false
+  xy: 1371, 382
+  size: 112, 112
+  orig: 150, 150
+  offset: 19, 15
+  index: -1
+TJH/2_00006
+  rotate: false
+  xy: 1371, 268
+  size: 112, 112
+  orig: 150, 150
+  offset: 19, 15
+  index: -1
+TJH/2_00007
+  rotate: true
+  xy: 1258, 534
+  size: 112, 111
+  orig: 150, 150
+  offset: 19, 15
+  index: -1
+TJH/2_00008
+  rotate: false
+  xy: 1488, 89
+  size: 112, 110
+  orig: 150, 150
+  offset: 19, 15
+  index: -1
+TJH/2_00009
+  rotate: true
+  xy: 1601, 257
+  size: 112, 110
+  orig: 150, 150
+  offset: 19, 15
+  index: -1
+TJH/2_00010
+  rotate: true
+  xy: 1602, 143
+  size: 112, 109
+  orig: 150, 150
+  offset: 19, 15
+  index: -1
+TJH/2_00011
+  rotate: false
+  xy: 1602, 32
+  size: 112, 109
+  orig: 150, 150
+  offset: 19, 15
+  index: -1
+TJH/2_00012
+  rotate: true
+  xy: 1821, 544
+  size: 111, 109
+  orig: 150, 150
+  offset: 20, 15
+  index: -1
+TJH/2_00013
+  rotate: true
+  xy: 1821, 431
+  size: 111, 110
+  orig: 150, 150
+  offset: 20, 15
+  index: -1
+TJH/2_00014
+  rotate: true
+  xy: 1826, 318
+  size: 111, 110
+  orig: 150, 150
+  offset: 20, 15
+  index: -1
+TJH/2_00015
+  rotate: false
+  xy: 1827, 205
+  size: 111, 111
+  orig: 150, 150
+  offset: 21, 15
+  index: -1
+TJH/2_00016
+  rotate: false
+  xy: 1830, 92
+  size: 111, 111
+  orig: 150, 150
+  offset: 21, 15
+  index: -1
+TJH/2_00017
+  rotate: false
+  xy: 1709, 542
+  size: 110, 112
+  orig: 150, 150
+  offset: 22, 15
+  index: -1
+TJH/2_00018
+  rotate: false
+  xy: 1709, 428
+  size: 110, 112
+  orig: 150, 150
+  offset: 22, 15
+  index: -1
+TJH/2_00019
+  rotate: false
+  xy: 1361, 781
+  size: 109, 113
+  orig: 150, 150
+  offset: 23, 15
+  index: -1
+TJH/2_00020
+  rotate: false
+  xy: 1260, 304
+  size: 109, 113
+  orig: 150, 150
+  offset: 23, 15
+  index: -1
+TJH/2_00021
+  rotate: false
+  xy: 1485, 546
+  size: 109, 113
+  orig: 150, 150
+  offset: 23, 15
+  index: -1
+TJH/2_00022
+  rotate: false
+  xy: 1485, 431
+  size: 109, 113
+  orig: 150, 150
+  offset: 23, 15
+  index: -1
+TJH/2_00023
+  rotate: false
+  xy: 1485, 316
+  size: 109, 113
+  orig: 150, 150
+  offset: 23, 15
+  index: -1
+TJH/2_00024
+  rotate: true
+  xy: 1226, 2
+  size: 110, 113
+  orig: 150, 150
+  offset: 23, 15
+  index: -1
+TJH/2_00025
+  rotate: true
+  xy: 1341, 2
+  size: 110, 113
+  orig: 150, 150
+  offset: 23, 15
+  index: -1
+TJH/2_00026
+  rotate: false
+  xy: 1488, 201
+  size: 111, 113
+  orig: 150, 150
+  offset: 23, 15
+  index: -1
+TJH/2_00027
+  rotate: false
+  xy: 1596, 541
+  size: 111, 113
+  orig: 150, 150
+  offset: 23, 15
+  index: -1
+TJH/2_00028
+  rotate: false
+  xy: 1713, 314
+  size: 111, 112
+  orig: 150, 150
+  offset: 23, 15
+  index: -1
+TJH/2_00029
+  rotate: false
+  xy: 1710, 657
+  size: 112, 112
+  orig: 150, 150
+  offset: 23, 15
+  index: -1
+TJH/2_00030
+  rotate: false
+  xy: 1713, 200
+  size: 112, 112
+  orig: 150, 150
+  offset: 23, 15
+  index: -1
+TJH/2_00031
+  rotate: false
+  xy: 1716, 86
+  size: 112, 112
+  orig: 150, 150
+  offset: 23, 15
+  index: -1
+TJH/2_00032
+  rotate: true
+  xy: 1257, 419
+  size: 113, 112
+  orig: 150, 150
+  offset: 22, 15
+  index: -1
+TJH/2_00033
+  rotate: false
+  xy: 1371, 496
+  size: 112, 113
+  orig: 150, 150
+  offset: 22, 15
+  index: -1
+TJH/2_00034
+  rotate: false
+  xy: 1596, 656
+  size: 112, 113
+  orig: 150, 150
+  offset: 22, 15
+  index: -1
+TJH/2_00035
+  rotate: false
+  xy: 1596, 426
+  size: 111, 113
+  orig: 150, 150
+  offset: 22, 15
+  index: -1
+TJH/2_00036
+  rotate: false
+  xy: 1375, 152
+  size: 111, 114
+  orig: 150, 150
+  offset: 21, 15
+  index: -1
+TJH/2_00037
+  rotate: true
+  xy: 1837, 661
+  size: 111, 114
+  orig: 150, 150
+  offset: 21, 15
+  index: -1
+TJH/2_00038
+  rotate: false
+  xy: 1258, 648
+  size: 111, 115
+  orig: 150, 150
+  offset: 20, 15
+  index: -1
+TJH/2_00039
+  rotate: true
+  xy: 1109, 2
+  size: 110, 115
+  orig: 150, 150
+  offset: 20, 15
+  index: -1
+TJH/3_00000
+  rotate: true
+  xy: 819, 4
+  size: 162, 171
+  orig: 205, 231
+  offset: 28, 33
+  index: -1
+TJH/3_00001
+  rotate: true
+  xy: 328, 2
+  size: 164, 174
+  orig: 205, 231
+  offset: 27, 32
+  index: -1
+TJH/3_00002
+  rotate: true
+  xy: 541, 168
+  size: 166, 176
+  orig: 205, 231
+  offset: 26, 31
+  index: -1
+TJH/3_00003
+  rotate: true
+  xy: 361, 183
+  size: 168, 178
+  orig: 205, 231
+  offset: 25, 30
+  index: -1
+TJH/3_00004
+  rotate: true
+  xy: 364, 353
+  size: 170, 179
+  orig: 205, 231
+  offset: 24, 30
+  index: -1
+TJH/3_00005
+  rotate: true
+  xy: 367, 525
+  size: 171, 181
+  orig: 205, 231
+  offset: 23, 29
+  index: -1
+TJH/3_00006
+  rotate: true
+  xy: 177, 292
+  size: 173, 182
+  orig: 205, 231
+  offset: 22, 29
+  index: -1
+TJH/3_00007
+  rotate: true
+  xy: 181, 648
+  size: 175, 184
+  orig: 205, 231
+  offset: 21, 28
+  index: -1
+TJH/3_00008
+  rotate: true
+  xy: 368, 698
+  size: 177, 186
+  orig: 205, 231
+  offset: 20, 27
+  index: -1
+TJH/3_00009
+  rotate: true
+  xy: 559, 1069
+  size: 179, 188
+  orig: 205, 231
+  offset: 19, 26
+  index: -1
+TJH/3_00010
+  rotate: true
+  xy: 369, 877
+  size: 181, 189
+  orig: 205, 231
+  offset: 18, 26
+  index: -1
+TJH/3_00011
+  rotate: false
+  xy: 560, 876
+  size: 182, 191
+  orig: 205, 231
+  offset: 17, 25
+  index: -1
+TJH/3_00012
+  rotate: false
+  xy: 184, 1022
+  size: 183, 194
+  orig: 205, 231
+  offset: 17, 24
+  index: -1
+TJH/3_00013
+  rotate: true
+  xy: 749, 1074
+  size: 185, 196
+  orig: 205, 231
+  offset: 16, 23
+  index: -1
+TJH/3_00014
+  rotate: false
+  xy: 560, 1434
+  size: 187, 198
+  orig: 205, 231
+  offset: 15, 22
+  index: -1
+TJH/3_00015
+  rotate: false
+  xy: 369, 1432
+  size: 189, 200
+  orig: 205, 231
+  offset: 14, 21
+  index: -1
+TJH/3_00016
+  rotate: true
+  xy: 1368, 1459
+  size: 173, 202
+  orig: 205, 231
+  offset: 13, 20
+  index: -1
+TJH/3_00017
+  rotate: true
+  xy: 1162, 1457
+  size: 175, 204
+  orig: 205, 231
+  offset: 12, 19
+  index: -1
+TJH/3_00018
+  rotate: true
+  xy: 954, 1456
+  size: 176, 206
+  orig: 205, 231
+  offset: 11, 18
+  index: -1
+TJH/3_00019
+  rotate: false
+  xy: 2, 787
+  size: 177, 207
+  orig: 205, 231
+  offset: 11, 18
+  index: -1
+TJH/3_00020
+  rotate: false
+  xy: 2, 1207
+  size: 180, 211
+  orig: 205, 231
+  offset: 9, 16
+  index: -1
+TJH/3_00021
+  rotate: false
+  xy: 2, 1420
+  size: 180, 212
+  orig: 205, 231
+  offset: 9, 16
+  index: -1
+TJH/3_00022
+  rotate: true
+  xy: 749, 1450
+  size: 182, 203
+  orig: 205, 231
+  offset: 8, 15
+  index: -1
+TJH/3_00023
+  rotate: false
+  xy: 184, 1218
+  size: 183, 205
+  orig: 205, 231
+  offset: 7, 13
+  index: -1
+TJH/3_00024
+  rotate: false
+  xy: 184, 1425
+  size: 183, 207
+  orig: 205, 231
+  offset: 6, 12
+  index: -1
+TJH/3_00025
+  rotate: false
+  xy: 181, 825
+  size: 185, 195
+  orig: 205, 231
+  offset: 5, 11
+  index: -1
+TJH/3_00026
+  rotate: true
+  xy: 749, 1261
+  size: 187, 197
+  orig: 205, 231
+  offset: 4, 10
+  index: -1
+TJH/3_00027
+  rotate: false
+  xy: 369, 1231
+  size: 188, 199
+  orig: 205, 231
+  offset: 3, 9
+  index: -1
+TJH/3_00028
+  rotate: true
+  xy: 1776, 1465
+  size: 167, 201
+  orig: 205, 231
+  offset: 25, 8
+  index: -1
+TJH/3_00029
+  rotate: true
+  xy: 1572, 1463
+  size: 169, 202
+  orig: 205, 231
+  offset: 24, 7
+  index: -1
+TJH/3_00030
+  rotate: false
+  xy: 2, 164
+  size: 171, 204
+  orig: 205, 231
+  offset: 23, 6
+  index: -1
+TJH/3_00031
+  rotate: false
+  xy: 2, 370
+  size: 173, 206
+  orig: 205, 231
+  offset: 22, 5
+  index: -1
+TJH/3_00032
+  rotate: false
+  xy: 2, 578
+  size: 175, 207
+  orig: 205, 231
+  offset: 21, 5
+  index: -1
+TJH/3_00033
+  rotate: false
+  xy: 2, 996
+  size: 177, 209
+  orig: 205, 231
+  offset: 20, 4
+  index: -1
+TJH/3_00034
+  rotate: false
+  xy: 545, 336
+  size: 179, 176
+  orig: 205, 231
+  offset: 19, 38
+  index: -1
+TJH/3_00035
+  rotate: false
+  xy: 550, 514
+  size: 181, 178
+  orig: 205, 231
+  offset: 18, 37
+  index: -1
+TJH/3_00036
+  rotate: false
+  xy: 179, 467
+  size: 183, 179
+  orig: 205, 231
+  offset: 17, 36
+  index: -1
+TJH/3_00037
+  rotate: false
+  xy: 556, 694
+  size: 185, 180
+  orig: 205, 231
+  offset: 16, 36
+  index: -1
+TJH/3_00038
+  rotate: false
+  xy: 560, 1250
+  size: 187, 182
+  orig: 205, 231
+  offset: 15, 35
+  index: -1
+TJH/3_00039
+  rotate: false
+  xy: 369, 1060
+  size: 188, 169
+  orig: 205, 231
+  offset: 14, 34
+  index: -1
+TJH/4_00001
+  rotate: false
+  xy: 726, 343
+  size: 159, 169
+  orig: 176, 178
+  offset: 11, 5
+  index: -1
+TJH/4_00002
+  rotate: false
+  xy: 733, 522
+  size: 161, 170
+  orig: 176, 178
+  offset: 12, 3
+  index: -1
+TJH/4_00003
+  rotate: false
+  xy: 719, 168
+  size: 159, 166
+  orig: 176, 178
+  offset: 13, 5
+  index: -1
+TJH/4_00004
+  rotate: true
+  xy: 2, 2
+  size: 160, 161
+  orig: 176, 178
+  offset: 13, 9
+  index: -1
+TJH/4_00005
+  rotate: true
+  xy: 1118, 1293
+  size: 161, 159
+  orig: 176, 178
+  offset: 12, 9
+  index: -1
+TJH/4_00006
+  rotate: true
+  xy: 1279, 1294
+  size: 161, 158
+  orig: 176, 178
+  offset: 11, 9
+  index: -1
+TJH/4_00007
+  rotate: false
+  xy: 165, 2
+  size: 161, 160
+  orig: 176, 178
+  offset: 11, 9
+  index: -1
+TJH/4_00008
+  rotate: false
+  xy: 954, 1293
+  size: 162, 161
+  orig: 176, 178
+  offset: 8, 9
+  index: -1
+TJH/4_00009
+  rotate: true
+  xy: 947, 979
+  size: 153, 158
+  orig: 176, 178
+  offset: 11, 12
+  index: -1
+TJH/4_00010
+  rotate: false
+  xy: 1756, 1303
+  size: 150, 158
+  orig: 176, 178
+  offset: 12, 11
+  index: -1
+TJH/4_00011
+  rotate: false
+  xy: 1270, 1135
+  size: 153, 156
+  orig: 176, 178
+  offset: 11, 11
+  index: -1
+TJH/4_00012
+  rotate: false
+  xy: 1425, 1135
+  size: 153, 157
+  orig: 176, 178
+  offset: 13, 9
+  index: -1
+TJH/4_00013
+  rotate: true
+  xy: 1110, 1136
+  size: 155, 158
+  orig: 176, 178
+  offset: 13, 9
+  index: -1
+TJH/4_00014
+  rotate: false
+  xy: 1580, 1136
+  size: 154, 158
+  orig: 176, 178
+  offset: 12, 9
+  index: -1
+TJH/4_00015
+  rotate: false
+  xy: 1736, 1141
+  size: 154, 158
+  orig: 176, 178
+  offset: 12, 10
+  index: -1
+TJH/4_00016
+  rotate: true
+  xy: 948, 1134
+  size: 157, 160
+  orig: 176, 178
+  offset: 12, 10
+  index: -1
+TJH/4_00017
+  rotate: false
+  xy: 504, 2
+  size: 156, 164
+  orig: 176, 178
+  offset: 14, 9
+  index: -1
+TJH/4_00018
+  rotate: false
+  xy: 1596, 1301
+  size: 158, 160
+  orig: 176, 178
+  offset: 12, 9
+  index: -1
+TJH/4_00019
+  rotate: false
+  xy: 1439, 1296
+  size: 155, 161
+  orig: 176, 178
+  offset: 11, 8
+  index: -1
+TJH/4_00020
+  rotate: false
+  xy: 662, 2
+  size: 155, 164
+  orig: 176, 178
+  offset: 10, 9
+  index: -1
+c1
+  rotate: false
+  xy: 1121, 743
+  size: 16, 18
+  orig: 16, 18
+  offset: 0, 0
+  index: -1
+c2
+  rotate: false
+  xy: 1824, 758
+  size: 11, 11
+  orig: 11, 11
+  offset: 0, 0
+  index: -1
+c3
+  rotate: false
+  xy: 1979, 1617
+  size: 18, 15
+  orig: 18, 15
+  offset: 0, 0
+  index: -1
+c4
+  rotate: true
+  xy: 1716, 1115
+  size: 19, 12
+  orig: 19, 12
+  offset: 0, 0
+  index: -1
+c5
+  rotate: true
+  xy: 948, 1435
+  size: 13, 4
+  orig: 15, 6
+  offset: 1, 1
+  index: -1
+c6
+  rotate: false
+  xy: 1830, 76
+  size: 15, 14
+  orig: 17, 16
+  offset: 1, 1
+  index: -1
+c7
+  rotate: false
+  xy: 1716, 32
+  size: 46, 52
+  orig: 46, 52
+  offset: 0, 0
+  index: -1
+effect/skill_c2/0_00001
+  rotate: true
+  xy: 301, 213
+  size: 77, 58
+  orig: 300, 300
+  offset: 67, 94
+  index: -1
+effect/skill_c2/0_00002
+  rotate: false
+  xy: 1144, 358
+  size: 103, 51
+  orig: 300, 300
+  offset: 85, 109
+  index: -1
+effect/skill_c2/0_00003
+  rotate: true
+  xy: 1908, 1289
+  size: 119, 57
+  orig: 300, 300
+  offset: 85, 105
+  index: -1
+effect/skill_c2/0_00004
+  rotate: true
+  xy: 1892, 1179
+  size: 108, 55
+  orig: 300, 300
+  offset: 95, 109
+  index: -1
+effect/skill_c2/0_00005
+  rotate: true
+  xy: 878, 971
+  size: 101, 60
+  orig: 300, 300
+  offset: 83, 106
+  index: -1
+effect/skill_c2/0_00006
+  rotate: false
+  xy: 1371, 726
+  size: 93, 53
+  orig: 300, 300
+  offset: 92, 113
+  index: -1
+effect/skill_c2/0_00007
+  rotate: false
+  xy: 1908, 1410
+  size: 89, 53
+  orig: 300, 300
+  offset: 95, 114
+  index: -1
+effect/skill_c2/0_00008
+  rotate: false
+  xy: 1260, 248
+  size: 87, 54
+  orig: 300, 300
+  offset: 96, 114
+  index: -1
+effect/skill_c2/0_00009
+  rotate: false
+  xy: 1596, 371
+  size: 84, 53
+  orig: 300, 300
+  offset: 98, 115
+  index: -1
+effect/skill_c2/0_00010
+  rotate: true
+  xy: 301, 170
+  size: 41, 52
+  orig: 300, 300
+  offset: 141, 115
+  index: -1
+effect/skill_c2/0_00011
+  rotate: false
+  xy: 1466, 726
+  size: 33, 44
+  orig: 300, 300
+  offset: 150, 120
+  index: -1
+effect/skill_c2/0_00012
+  rotate: true
+  xy: 1892, 1146
+  size: 31, 43
+  orig: 300, 300
+  offset: 152, 120
+  index: -1
+effect/skill_c2/0_00013
+  rotate: true
+  xy: 1375, 119
+  size: 31, 39
+  orig: 300, 300
+  offset: 153, 121
+  index: -1
+effect/skill_c2/0_00014
+  rotate: false
+  xy: 550, 694
+  size: 2, 2
+  orig: 300, 300
+  offset: 182, 156
+  index: -1
+yinying
+  rotate: true
+  xy: 1967, 1337
+  size: 71, 20
+  orig: 80, 27
+  offset: 5, 3
+  index: -1
+z1
+  rotate: false
+  xy: 1003, 312
+  size: 8, 9
+  orig: 10, 11
+  offset: 1, 1
+  index: -1
+z10
+  rotate: false
+  xy: 1813, 68
+  size: 15, 16
+  orig: 15, 16
+  offset: 0, 0
+  index: -1
+z2
+  rotate: false
+  xy: 1949, 1271
+  size: 16, 16
+  orig: 16, 16
+  offset: 0, 0
+  index: -1
+z3
+  rotate: true
+  xy: 1249, 397
+  size: 12, 9
+  orig: 12, 9
+  offset: 0, 0
+  index: -1
+z4
+  rotate: false
+  xy: 1960, 997
+  size: 16, 15
+  orig: 16, 15
+  offset: 0, 0
+  index: -1
+z5
+  rotate: false
+  xy: 1764, 33
+  size: 47, 51
+  orig: 47, 51
+  offset: 0, 0
+  index: -1
+z6
+  rotate: false
+  xy: 1978, 1000
+  size: 19, 12
+  orig: 19, 12
+  offset: 0, 0
+  index: -1
+z7
+  rotate: true
+  xy: 1121, 729
+  size: 12, 7
+  orig: 12, 7
+  offset: 0, 0
+  index: -1
+z8
+  rotate: false
+  xy: 1682, 408
+  size: 15, 16
+  orig: 15, 16
+  offset: 0, 0
+  index: -1
+z9
+  rotate: false
+  xy: 1249, 386
+  size: 9, 9
+  orig: 11, 11
+  offset: 1, 1
+  index: -1
+zy
+  rotate: true
+  xy: 545, 516
+  size: 7, 3
+  orig: 9, 5
+  offset: 1, 1
+  index: -1
+zy11
+  rotate: false
+  xy: 1130, 733
+  size: 7, 8
+  orig: 9, 10
+  offset: 1, 1
+  index: -1
+zy2
+  rotate: true
+  xy: 355, 203
+  size: 8, 4
+  orig: 10, 6
+  offset: 1, 1
+  index: -1
+zy22
+  rotate: false
+  xy: 1249, 375
+  size: 9, 9
+  orig: 11, 11
+  offset: 1, 1
+  index: -1
+zzb
+  rotate: true
+  xy: 880, 168
+  size: 28, 17
+  orig: 28, 17
+  offset: 0, 0
+  index: -1

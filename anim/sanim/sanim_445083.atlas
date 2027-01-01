@@ -1,0 +1,96 @@
+sanim_445083.png
+size: 156,110
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+danke
+  rotate: false
+  xy: 104, 2
+  size: 30, 24
+  orig: 30, 24
+  offset: 0, 0
+  index: -1
+houfa
+  rotate: false
+  xy: 136, 10
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+houjian
+  rotate: true
+  xy: 147, 74
+  size: 8, 7
+  orig: 8, 7
+  offset: 0, 0
+  index: -1
+tou
+  rotate: true
+  xy: 133, 84
+  size: 24, 18
+  orig: 25, 18
+  offset: 1, 0
+  index: -1
+ulskill/glow3/glow3_00
+  rotate: false
+  xy: 2, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+yinzi
+  rotate: true
+  xy: 104, 28
+  size: 80, 27
+  orig: 80, 27
+  offset: 0, 0
+  index: -1
+youer
+  rotate: false
+  xy: 133, 56
+  size: 9, 12
+  orig: 9, 12
+  offset: 0, 0
+  index: -1
+youjiao
+  rotate: true
+  xy: 143, 32
+  size: 10, 7
+  orig: 10, 7
+  offset: 0, 0
+  index: -1
+youshou
+  rotate: false
+  xy: 144, 60
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+zhongjian
+  rotate: false
+  xy: 133, 70
+  size: 12, 12
+  orig: 12, 12
+  offset: 0, 0
+  index: -1
+zuoer
+  rotate: false
+  xy: 133, 44
+  size: 9, 10
+  orig: 9, 10
+  offset: 0, 0
+  index: -1
+zuojiao
+  rotate: true
+  xy: 133, 31
+  size: 11, 8
+  orig: 11, 8
+  offset: 0, 0
+  index: -1
+zuoshou
+  rotate: true
+  xy: 136, 20
+  size: 9, 8
+  orig: 9, 8
+  offset: 0, 0
+  index: -1

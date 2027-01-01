@@ -1,0 +1,61 @@
+ship.webp
+size: 2014,2014
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 1017, 169
+  size: 349, 347
+  orig: 349, 347
+  offset: 0, 0
+  index: -1
+2
+  rotate: false
+  xy: 515, 9
+  size: 500, 492
+  orig: 500, 492
+  offset: 0, 0
+  index: -1
+3
+  rotate: true
+  xy: 13, 3
+  size: 499, 500
+  orig: 499, 500
+  offset: 0, 0
+  index: -1
+Afengshan1
+  rotate: false
+  xy: 1017, 43
+  size: 151, 124
+  orig: 151, 124
+  offset: 0, 0
+  index: -1
+Afengshan2
+  rotate: false
+  xy: 1086, 520
+  size: 132, 193
+  orig: 132, 193
+  offset: 0, 0
+  index: -1
+feichuan
+  rotate: false
+  xy: 2, 1316
+  size: 1082, 696
+  orig: 1082, 696
+  offset: 0, 0
+  index: -1
+houyun
+  rotate: false
+  xy: 2, 894
+  size: 1082, 420
+  orig: 1082, 420
+  offset: 0, 0
+  index: -1
+yun
+  rotate: false
+  xy: 2, 502
+  size: 1082, 390
+  orig: 1082, 398
+  offset: 0, 0
+  index: -1

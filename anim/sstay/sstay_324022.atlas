@@ -1,0 +1,152 @@
+sstay_324022.png
+size: 1983,1468
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+KDY_YY
+  rotate: true
+  xy: 2, 217
+  size: 1249, 542
+  orig: 1249, 542
+  offset: 0, 0
+  index: -1
+KDY_Yjiao
+  rotate: true
+  xy: 838, 236
+  size: 347, 196
+  orig: 347, 206
+  offset: 0, 0
+  index: -1
+KDY_Yshou1
+  rotate: true
+  xy: 611, 2
+  size: 228, 275
+  orig: 228, 275
+  offset: 0, 0
+  index: -1
+KDY_Yshou2
+  rotate: true
+  xy: 1121, 18
+  size: 256, 285
+  orig: 256, 285
+  offset: 0, 0
+  index: -1
+KDY_Yshou3
+  rotate: true
+  xy: 1204, 277
+  size: 145, 122
+  orig: 145, 122
+  offset: 0, 0
+  index: -1
+KDY_Zjiao
+  rotate: true
+  xy: 1036, 276
+  size: 307, 166
+  orig: 307, 166
+  offset: 0, 0
+  index: -1
+KDY_Zshou1
+  rotate: true
+  xy: 1204, 424
+  size: 159, 146
+  orig: 159, 146
+  offset: 0, 0
+  index: -1
+KDY_Zshou2
+  rotate: true
+  xy: 2, 2
+  size: 213, 292
+  orig: 213, 292
+  offset: 0, 0
+  index: -1
+KDY_Zshou3
+  rotate: false
+  xy: 546, 232
+  size: 290, 351
+  orig: 290, 351
+  offset: 0, 0
+  index: -1
+KDY_shenti
+  rotate: true
+  xy: 546, 585
+  size: 881, 805
+  orig: 881, 805
+  offset: 0, 0
+  index: -1
+KDY_tou
+  rotate: true
+  xy: 1353, 301
+  size: 753, 546
+  orig: 764, 546
+  offset: 0, 0
+  index: -1
+KDY_toufa1
+  rotate: false
+  xy: 888, 30
+  size: 86, 204
+  orig: 86, 204
+  offset: 0, 0
+  index: -1
+KDY_toufa2
+  rotate: false
+  xy: 480, 7
+  size: 129, 208
+  orig: 129, 208
+  offset: 0, 0
+  index: -1
+KDY_toufa3
+  rotate: true
+  xy: 976, 33
+  size: 201, 143
+  orig: 201, 143
+  offset: 0, 0
+  index: -1
+KDY_weiba
+  rotate: false
+  xy: 296, 6
+  size: 182, 209
+  orig: 182, 209
+  offset: 0, 0
+  index: -1
+KDY_yan1
+  rotate: false
+  xy: 1962, 1447
+  size: 19, 19
+  orig: 19, 19
+  offset: 0, 0
+  index: -1
+KDY_yan2
+  rotate: false
+  xy: 888, 8
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+KDY_yanbai1
+  rotate: false
+  xy: 1780, 161
+  size: 200, 138
+  orig: 200, 138
+  offset: 0, 0
+  index: -1
+KDY_yanbai2
+  rotate: false
+  xy: 1780, 26
+  size: 171, 133
+  orig: 171, 133
+  offset: 0, 0
+  index: -1
+KDY_yazui
+  rotate: false
+  xy: 1353, 1056
+  size: 607, 410
+  orig: 607, 410
+  offset: 0, 0
+  index: -1
+wenhao
+  rotate: true
+  xy: 1408, 45
+  size: 254, 370
+  orig: 254, 370
+  offset: 0, 0
+  index: -1
