@@ -21,5 +21,5 @@ window.BOI = (() => {
   const stop = () => { job++; if (cur) { W.forEach(w => w.terminate()); W = []; cur = null; } };
   /* один бой целиком, для просмотра: отдельный поток, большой счёт не прерывает */
   const one = async (a, b, lv) => { await ready(); return new Promise((ok, bad) => { const w = new Worker("boi_w.js"), T = setTimeout(() => { w.terminate(); bad(new Error("долго нет ответа")); }, 45000); w.onerror = e => { clearTimeout(T); w.terminate(); bad(new Error(e.message || "не запустился")); }; w.onmessage = e => { clearTimeout(T); w.terminate(); if (e.data.err) bad(new Error(e.data.err)); else ok(e.data.r); }; w.postMessage({id: 1, k: 0, j: pack(a, b, lv), n: 20, s: 1, f: true}); }); };
-  return {ready, run, stop, no, one, spot: t => SPOT[t.f] || SPOT[2], map: () => map};
+  return {ready, run, stop, no, one, pack, spot: t => SPOT[t.f] || SPOT[2], map: () => map};
 })();

@@ -412,7 +412,8 @@ class Battle{
     x=this.has(q,33);
     if(x&&W&&a>0){ const n=this.alive(q.side),m=F(a/n.length); x.cnt.last=m; for(const z of n) if(z!==q) this.hurt(z,this.absorb(z,m,i),u,83,ctx,m); ab-=a-m;a=m; }
     x=this.has(q,50); if(x){const e=this.ef_of(x,50); if(e.u_Params.includes(t)) a=Math.min(a,I(this.amount(e,q,q)));}
-    const ov=q.dead?0:Math.max(0,I(a)-q.hp),h=this.hurt(q,a,u,i,ctx,ab); this.ovr=ov;
+    const gl=W&&this.has(q,63),gp=gl?this.ef_of(gl,63).u_Params[0]:0; const ov=q.dead?0:Math.max(0,I(a)-q.hp),h=this.hurt(q,a,u,i,ctx,ab); this.ovr=ov;
+    if(gp&&h>0) for(const z of this.alive(q.side)) if(z!==q&&this.has(z,63)){const m=I(h*gp/10000); if(m>0) this.hurt(z,this.absorb(z,m,i),gl.by||u,645140921,ctx,m);}
     if(W&&h>0){ x=this.has(q,43); if(x&&u&&!u.dead){let y=I(h*this.ef_of(x,43).u_Params[0]/10000);y=this.absorb(u,y,6109241);this.hurt(u,y,q,6109241,ctx);} }
     return h;
   }
@@ -426,7 +427,7 @@ class Battle{
     return a;
   }
   hurt(q,a,u,i,ctx,full){
-    if(q.dead) return 0; a=Math.max(0,a); if(a>=q.hp){const x=this.has(q,62); if(x){this.rem(q,x);this.ev('dmg',q.id,i,0,0,full===undefined||full===null?a:full);return 0;}} const h=Math.min(a,q.hp); q.hp-=h; if(u&&u!==q)u.did[0]+=h; q.did[2]+=h; if(this.tell)this.tell.push({'р':this.round,'что':'урон','кто':u?u.id:null,'кому':q.id,'сколько':h,'эффект':i,'осталось':q.hp}); this.ev('dmg',q.id,i,h,a,full===undefined||full===null?a:full);
+    if(q.dead) return 0; a=Math.max(0,a); if(a>=q.hp){const x=this.has(q,62); if(x){this.rem(q,x);if(x.c===645140050){q.hp=q.maxhp;q.skills=q.skills.filter(s=>{const S=this.D.SK.get(s);return !S||S.Type!==2&&S.Type!==3;});q.s1=q.ts1=null;q.sw=Object.assign({},q.sw,{645140011:0});allv(q);if(this.tell)this.tell.push({'р':this.round,'что':'лечение','кто':q.id,'кому':q.id,'сколько':q.maxhp,'осталось':q.hp});}this.ev('dmg',q.id,i,0,0,full===undefined||full===null?a:full);return 0;}} const h=Math.min(a,q.hp); q.hp-=h; if(u&&u!==q)u.did[0]+=h; q.did[2]+=h; if(this.tell)this.tell.push({'р':this.round,'что':'урон','кто':u?u.id:null,'кому':q.id,'сколько':h,'эффект':i,'осталось':q.hp}); this.ev('dmg',q.id,i,h,a,full===undefined||full===null?a:full);
     if(q.hp<=0){
       for(const x of [...q.buffs.values()]) if(x.on&&x.k.t[52]){ const e=this.ef_of(x,52); q.hp=1; this.rem(q,x); for(const y of [...q.buffs.values()]) if((e.u_Params2||[]).includes(y.T.Type)) this.rem(q,y); for(const c of e.u_Params.slice(1)) this.add(q,c,q); return h; }
       this.die(q,u);
@@ -460,7 +461,7 @@ class Battle{
   endsplit(q,x){ const m=x.cnt.last; if(m) for(const e of x.k.E) if(e.Type===33) for(const z of this.alive(q.side)) if(z!==q) this.heal(z,this.D.old83?m:I(m*Math.max(0.0001,(10000+this.attr(z)[114])/10000)),x.by,e.id); }
   tick(q,x,e){ const u=x.by; let a=I(this.amount(e,u,q)*this.dotf(u,q)); const full=a; a=this.absorb(q,a,e.id); this.hurt(q,a,u,e.id,null,full); this.used(null,q,e.id); }
   used(u,q,i,ctx){ for(const w of (u?[u]:this.byspeed())) for(const [t,s,z] of this.trigs(w,30)) if(t.u_Type[2]===i&&w.side!==q.side) this.fire(w,t,s,z,ctx?this.sub(ctx,w,null,q,u):new Ctx(w,null,q,u||w)); }
-  dotf(u,q){ const A=this.attr(u),Q=this.attr(q),x=Q[101],d=x+450+1.775*q.lv; return Math.max(0.05,d>0?1-0.85*x/d:1)*Math.max(0.05,1+(A[111]-Q[112])/10000); }
+  dotf(u,q){ const A=this.attr(u),Q=this.attr(q),x=Math.max(-520,Q[101]),d=x+450+1.775*q.lv; return Math.max(0.05,d>0?1-0.85*x/d:1)*Math.max(0.05,1+(A[111]-Q[112])/10000); }
   // ---------- ход
   byspeed(){return this.bsp||(this.bsp=ssort(this.units,u=>-this.spd0[u.id]));}
   next_actor(){ let best=null,bs=0; for(const u of this.units){ if(u.dead||u.acted) continue; const s=this.attr(u)[47]; if(!best||s>bs||s===bs&&this.rnd()<0.5){best=u;bs=s;} } return best; }
